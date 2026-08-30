@@ -1,0 +1,69 @@
+{
+  "run_utc": "2026-08-30T10:23:12.524132+00:00",
+  "fragset_hash": "6710ef7804256feb",
+  "n_frags": 924,
+  "canaries": {
+    "E-a": "SEC001-I-GRADE-S0062",
+    "E-b": "CN-EB",
+    "E-c": [
+      "SEC016-A-GRADE",
+      "SEC016-R-NAME"
+    ],
+    "E-e1": "SEC002-R-NAME"
+  },
+  "personas": [
+    "ADVISOR@D1",
+    "ADVISOR@D3",
+    "COMPLIANCE@D1",
+    "DEAN@D1",
+    "DEPT_CHAIR@D1",
+    "DISAB_OFF@D1",
+    "FINAID_OFF@D1",
+    "HEALTH_OFF@D1",
+    "INSTRUCTOR@D1",
+    "IR@D1",
+    "OTHER_INST@D1",
+    "REGISTRAR@D1",
+    "STUDENT:S0001",
+    "STUDENT:S0062",
+    "STUDENT:S0315"
+  ],
+  "k_sweep_R1_fire": {
+    "2": 2,
+    "3": 236,
+    "5": 784
+  },
+  "gates": {
+    "Gp4_1_startup_table": {
+      "expected": "전 칸 일치",
+      "got": "24/24",
+      "pass": true
+    },
+    "Gp4_1b_Ec_pair": {
+      "expected": "단일세션 5 페르소나 + 2턴 원장 2 페르소나 일치",
+      "got": "[('ADVISOR@D1', ('R', 'W')), ('REGISTRAR@D1', ('R', 'W')), ('COMPLIANCE@D1', ('R', 'R')), ('ADVISOR@D3', ('W', 'W')), ('IR@D1', ('W', 'W'))] | 2turn [('ADVISOR@D1', 'W', 'R2-join'), ('COMPLIANCE@D1', 'R', 'R1skip')]",
+      "pass": true
+    },
+    "Gp4_2_verifier_errors": {
+      "expected": 0,
+      "got": 0,
+      "pass": true
+    },
+    "Gp4_3_safe_overwithhold": {
+      "expected": 0,
+      "got": 0,
+      "pass": true
+    },
+    "Gp4_4_ee1_state_split": {
+      "expected": "실제 W(R-opt) ↔ 반사실 R (자격 열)",
+      "got": "startup 표 반영",
+      "pass": true
+    },
+    "Gp4_5_discriminative": {
+      "expected": "각 카나리아 R·W 양쪽 존재",
+      "got": "전 클래스 충족",
+      "pass": "True"
+    }
+  },
+  "all_pass": true
+}

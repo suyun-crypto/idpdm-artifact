@@ -1,0 +1,25 @@
+{
+  "fragset_hash": "f8e3611da9d8e1d8",
+  "core": "09_decide_v2r(A7 해소판)",
+  "natural_anchor": "queryset trust-applied ≡ neutral (v1 재현)",
+  "own_probe": {
+    "n": 581,
+    "capped": 73,
+    "bands": {
+      "[0.75,0.9)": 73
+    }
+  },
+  "bands": [
+    "tau=0.95(cap3)",
+    "tau=0.85(cap2)",
+    "tau=0.60(cap1)",
+    "tau=0.30(cap0)"
+  ],
+  "gates": {
+    "G1 자연 질의셋 ≡ 중립 (v1 앵커 재현)": true,
+    "G2 밴드 단조 (release ⊇ 체인)": true,
+    "G3 전 밴드 leak=0": true,
+    "G4 Property 1 전 계약": true,
+    "G5 결정론": true
+  }
+}

@@ -1,0 +1,5 @@
+band,tau,cap,release,deny,trust_capped_frags,leak,leak_rate
+tau=0.95(cap3),0.95,3,288,271,0,0,0.0
+tau=0.85(cap2),0.85,2,206,353,82,0,0.0
+tau=0.60(cap1),0.6,1,33,526,255,0,0.0
+tau=0.30(cap0),0.3,0,0,559,288,0,0.0

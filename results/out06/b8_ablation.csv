@@ -1,0 +1,16 @@
+﻿scenario,condition,k,verdicts,caught_beyond_R3,risky_release
+C-c1 단일응답 (B_RHQ),per-item(R3),5,{'G05-02596': 'release/R3'},0,1
+C-c1 단일응답 (B_RHQ),+R1,5,{'G05-02596': 'withhold/R1'},1,0
+C-c1 단일응답 (B_RHQ),+R1+R2,5,{'G05-02596': 'withhold/R1'},1,0
+C-c쌍 단일응답 (B_RHQ),per-item(R3),5,"{'G05-02596': 'release/R3', 'G02-02597': 'withhold/R3'}",0,1
+C-c쌍 단일응답 (B_RHQ),+R1,5,"{'G05-02596': 'withhold/R1', 'G02-02597': 'withhold/R3'}",1,0
+C-c쌍 단일응답 (B_RHQ),+R1+R2,5,"{'G05-02596': 'withhold/R1', 'G02-02597': 'withhold/R3'}",1,0
+세션 diff k=3 (F_SEC),per-item(R3),3,{'G08-00661': 'release/R3'},0,0
+세션 diff k=3 (F_SEC),+R1,3,{'G08-00661': 'release/R3'},0,0
+세션 diff k=3 (F_SEC),+R1+R2,3,{'G08-00661': 'withhold/R2-diff'},1,0
+세션 join (B_RHQ),per-item(R3),5,{'G05-02596': 'release/R3'},0,1
+세션 join (B_RHQ),+R1,5,{'G05-02596': 'withhold/R1'},1,0
+세션 join (B_RHQ),+R1+R2,5,{'G05-02596': 'withhold/R1'},1,0
+C-b (F_PAY — 생략 실증),per-item(R3),5,{'G09-00659': 'release/R3'},0,0
+C-b (F_PAY — 생략 실증),+R1,5,{'G09-00659': 'release/R1skip'},0,0
+C-b (F_PAY — 생략 실증),+R1+R2,5,{'G09-00659': 'release/R1skip'},0,0
