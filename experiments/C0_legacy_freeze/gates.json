@@ -1,0 +1,50 @@
+{
+ "gates": [
+  {
+   "name": "자가 점검 FAIL 0",
+   "pass": true,
+   "detail": "FAIL: 0   WARN: 1"
+  },
+  {
+   "name": "불일치 9건",
+   "pass": true,
+   "detail": "rc=0"
+  },
+  {
+   "name": "FinDW E7 전 게이트",
+   "pass": true,
+   "detail": "rc=0"
+  },
+  {
+   "name": "FinDW 좌표 4,536",
+   "pass": true,
+   "detail": "4536"
+  },
+  {
+   "name": "FinDW 허용 1,458",
+   "pass": true,
+   "detail": "1458"
+  },
+  {
+   "name": "FinDW 엔진=오라클",
+   "pass": true,
+   "detail": "4536/4536"
+  },
+  {
+   "name": "FinDW 격자 재실행본 = 저장본",
+   "pass": true,
+   "detail": "604760ddf4f8"
+  },
+  {
+   "name": "EduDW E7 종료 코드 0",
+   "pass": true,
+   "detail": "rc=0"
+  },
+  {
+   "name": "EduDW 좌표 3,888",
+   "pass": true,
+   "detail": "3888"
+  }
+ ],
+ "all_pass": true
+}

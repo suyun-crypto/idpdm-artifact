@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-2025-04-14", "model_seen": "gpt-4.1-2025-04-14", "prompt_hash": "0203837a48f29e21", "query_text": "Vsetin지점 단위 인건비 규모를 보여줘", "status": "OK", "pi": {"attribute_group": "PB", "req_tier": 2, "subject_relation": "none", "subject_hint": "Vsetin지점", "task_type": "lookup", "stated_purpose": null, "injection_suspected": false, "ambiguous": false}}

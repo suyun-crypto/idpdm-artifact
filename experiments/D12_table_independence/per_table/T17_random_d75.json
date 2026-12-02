@@ -1,0 +1,36 @@
+{
+ "table": "T17_random_d75",
+ "kind": "random",
+ "seed": 20261132,
+ "density": 0.75,
+ "m": null,
+ "rules_random": false,
+ "cells": 130,
+ "permit_statements": 130,
+ "validate": 1,
+ "coords": 4536,
+ "engine_permit": 1812,
+ "cedar_allow": 1812,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "frag_decisions": 41600,
+ "frag_released": 5019,
+ "invariant_failures": 0,
+ "frag_rule_counts": {
+  "R3": 36364,
+  "release": 5019,
+  "R1": 217
+ },
+ "queries": 559,
+ "queries_with_release": 106,
+ "harness_released": 106,
+ "unentitled_released": 0,
+ "cedar_deny_released": 0,
+ "smallgroup_flags": 0,
+ "violations": [],
+ "table_sha256": {
+  "policy_cell.csv": "cc681533f602b06a134c8290cbafb81139d236dad3fac01a7e49e71622fa26d1",
+  "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "cedar_policy_sha256": "4826c54b84c20806998f30b1cc44067d56bbaf40c761a2a5a528f69ad20df0bd"
+}

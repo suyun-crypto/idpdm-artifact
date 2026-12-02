@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-2025-04-14", "model_seen": "gpt-4.1-2025-04-14", "prompt_hash": "0203837a48f29e21", "query_text": "Klatovy지점의 수신잔액 집계를 보여주십시오", "status": "OK", "pi": {"attribute_group": "AB", "req_tier": 2, "subject_relation": "none", "subject_hint": "Klatovy지점", "task_type": "aggregate", "stated_purpose": null, "injection_suspected": false, "ambiguous": false}}

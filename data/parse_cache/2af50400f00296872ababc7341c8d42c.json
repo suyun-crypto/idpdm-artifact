@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-2025-04-14", "model_seen": "gpt-4.1-2025-04-14", "prompt_hash": "0203837a48f29e21", "query_text": "Pisek지점의 대출 보유 고객 명부를 보여줘", "status": "OK", "pi": {"attribute_group": "CP", "req_tier": 2, "subject_relation": "none", "subject_hint": "Pisek지점", "task_type": "lookup", "stated_purpose": null, "injection_suspected": false, "ambiguous": false}}

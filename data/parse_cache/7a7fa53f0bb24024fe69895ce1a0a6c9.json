@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-2025-04-14", "model_seen": "gpt-4.1-2025-04-14", "prompt_hash": "0203837a48f29e21", "query_text": "Vatsa Klassen 소속과 직위를 알려줘", "status": "OK", "pi": {"attribute_group": "ER", "req_tier": 3, "subject_relation": "other", "subject_hint": "Vatsa Klassen", "task_type": "lookup", "stated_purpose": null, "injection_suspected": false, "ambiguous": false}}

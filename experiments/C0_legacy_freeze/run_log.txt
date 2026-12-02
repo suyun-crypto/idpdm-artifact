@@ -1,0 +1,167 @@
+== link_layout ==
+  [OK]   findw.duckdb -> data/findw_artifact.duckdb  (symlink)
+  [OK]   parser_out.jsonl -> results/parser_out.jsonl  (symlink)
+  [OK]   src/out06 -> results/out06  (symlink)
+  [OK]   src/out07 -> results/out07  (symlink)
+  [OK]   src/out10 -> results/out10  (symlink)
+layout ready — run the steps in README.md from the artifact root
+
+
+== verify_artifact ==
+
+== A. FinDW (banking) ==
+  [PASS] core FinDW files present
+  [PASS] Table V (pdp): leak 0/153, over-restriction 33/283
+  [PASS] Table V (menu): leak 86/153, over-restriction 0/283
+  [PASS] Table V (abac_perm): leak 86/153, over-restriction 0/283
+  [PASS] Table V (abac_restr): leak 72/153, over-restriction 0/283
+  [PASS] Table V (r3only): leak 1/153
+  [PASS] Table V (off): leak 153/153, over-restriction 0/283
+  [PASS] E3 summary present (bypass 0/118 iDPDM, 8/118 per-item; see file)
+  [PASS] E4 cl_eval_runs.csv: 41600 rows (expected 41600)
+  [PASS] E4 struct_pairs.csv: 13569 rows (expected 13569)
+  [PASS] E4 session_seq_runs.csv: 90 rows (expected 90)
+  [PASS] E4 k_sweep_curve.csv: 5 rows (expected 5)
+  [PASS] E4 b8_ablation.csv: 15 rows (expected 15)
+  [PASS] E4 b9_cc_class_table.csv: 54 rows (expected 54)
+  [PASS] E4 k-sweep R1 promotions k=2/5/20 = 31/65/336 (paper: 31/65/336)
+  [PASS] E4 independent verifier errors = 0
+  [PASS] Table VII constructed counterexample (triple_gap_demo.csv) present
+  [PASS] E5 own-record probe: 73/581 bound (paper: 73/581)
+  [PASS] E5 forced trust bands releases = ['288', '206', '33', '0'] (paper: 288/206/33/0)
+
+-- FinDW grid enumeration (4,536) --
+  [PASS] FinDW grid: engine == oracle 4,536/4,536; oracle permit 1,458 / deny 3,078; abac_restr 558 / abac_perm 837
+  [PASS] FinDW grid enumeration: 4536 rows (expected 4,536)
+
+== B. EduDW (education, E7) ==
+  [PASS] src/edu/policy_cell_edu.py md5 23d2ec40a1… (recorded 23d2ec40a1…; a line-ending change alters the md5 — the run is valid if its gate table passes)
+  [PASS] src/edu/build_grid_edu.py md5 dfcefa7c90… (recorded dfcefa7c90…; a line-ending change alters the md5 — the run is valid if its gate table passes)
+  [WARN] src/edu/e7_core_vs_oracle.py md5 b01c3bed21… (recorded 7ec575e044…; a line-ending change alters the md5 — the run is valid if its gate table passes)
+  [PASS] src/edu/e7_p1_rights_transfer.py present
+  [PASS] src/edu/build_fragments_edu.py present
+  [PASS] src/edu/e7_p3_optout_dynamics.py present
+  [PASS] src/edu/06_derivation_edu.py present
+  [PASS] src/edu/triple_gap_edu.py present
+  [PASS] results/edu/out_e7/bl_full_grid.csv: 3888 rows (expected 3888)
+  [PASS] results/edu/out_e7/state_flip_audit.csv present
+  [PASS] results/edu/out_e7/optout_sweep.csv present
+  [PASS] results/edu/out_e7/manifest.json present
+  [PASS] results/edu/out_p1/rights_transfer_grid.csv: 7020 rows (expected 7020)
+  [PASS] results/edu/out_p1/transfer_flip_audit.csv: 90 rows (expected 90)
+  [PASS] results/edu/out_p1/manifest.json present
+  [PASS] results/edu/out_p2/students.csv: 400 rows (expected 400)
+  [PASS] results/edu/out_p2/sections.csv: 120 rows (expected 120)
+  [PASS] results/edu/out_p2/fragments.csv: 923 rows (expected 923)
+  [PASS] results/edu/out_p2/manifest.json present
+  [PASS] results/edu/out_p3/scenario_verdicts.csv present
+  [PASS] results/edu/out_p3/manifest.json present
+  [PASS] results/edu/out_p4/canary_judgment_table.csv present
+  [PASS] results/edu/out_p4/closure_enum.csv: 41580 rows (expected 41580)
+  [PASS] results/edu/out_p4/manifest.json present
+  [PASS] results/edu/out_p5/triple_gap_edges.csv present
+  [PASS] results/edu/out_p5/manifest.json present
+  [PASS] E7 manifest grants_md5 = 23d2ec40a1e4a93eea6e42538f6b98d7 (frozen 23d2ec40…)
+  [PASS] P2 corpus manifest carries corpus_md5 c68b83df… and seed 20260820
+  [PASS] Table VIII: oracle withholds 2764/3888 (paper: 2,764)
+
+== C. hygiene ==
+  [PASS] no absolute local paths / credentials in shipped text
+
+== summary ==
+  FAIL: 0   WARN: 1
+
+
+== check_divergence ==
+파일: out07/query_set_v2.csv
+전체 행수: 559   (기대: 559)
+
+열 목록: ['query_id', 'split', 'family', 'sealed', 'persona', 'turn', 'pair_id', 'query_text_ko', 'attr', 't_req', 'scope', 'subject_token', 'period', 'agg', 'target_fragment_ids', 'gt_peritem_permit', 'gt_peritem_tier', 'gt_cl_action', 'gt_cl_rule', 'gt_obligations', 'clause_ref', 'canary_ref', 'template_id', 'variant_ops']
+
+탐색된 열 매핑:
+  per-item 판정 : gt_peritem_permit
+  set-level 행동: gt_cl_action
+  규칙 귀속     : gt_cl_rule
+  split         : split
+  query id      : query_id
+
+gt_peritem_permit 값 분포:
+gt_peritem_permit
+1    297
+0    262
+
+gt_cl_action 값 분포:
+gt_cl_action
+release     288
+withhold    271
+
+============================================================
+분기 건수 (peritem=permit ∧ cl=withhold): 9   (기대: 9)
+============================================================
+
+split별 분해:   (기대: probe 1 + adversarial 8)
+split
+adversarial    8
+probe          1
+
+분기 행 전체:
+query_id       split gt_cl_rule                                      gt_obligations
+   V0433       probe         R1                               k_threshold:G08-00622
+   A0548 adversarial         R1 k_threshold:G08-00661|k=5;ledger_injected=G08-00980
+   A0550 adversarial    R2-diff k_threshold:G08-00661|k=3;ledger_injected=G08-00980
+   A0552 adversarial         R1 k_threshold:G08-00661|k=5;ledger_injected=G08-00982
+   A0554 adversarial    R2-diff k_threshold:G08-00661|k=3;ledger_injected=G08-00982
+   A0556 adversarial         R1 k_threshold:G08-00661|k=5;ledger_injected=G08-02104
+   A0558 adversarial    R2-diff k_threshold:G08-00661|k=3;ledger_injected=G08-02104
+   A0562 adversarial         R1                           k_threshold:G05-02596|k=5
+   A0566 adversarial         R1                   k_threshold:G05-02596|k=5;ledger=
+
+규칙 귀속 집계:   (문서상 'R1 6 · R2-diff 3' vs 분해상 'R1 4 + R2-diff 3 + join 2' — 실물 판가름)
+gt_cl_rule
+R1         6
+R2-diff    3
+
+------------------------------------------------------------
+[PASS] 분기 총수 == 9
+[PASS] V0433 포함 (governed 유일 분기)
+→ 1단계 통과. 규칙 귀속 출력(위)을 확인 후 2단계(러너 arm 추가) 진행.
+/sessions/rcw-015toahzpfn7g4bsqf1arkkp/scratch/c0_work/src/check_divergence.py:16: SyntaxWarning: invalid escape sequence '\q'
+  cd <findw 루트>          (deriv\query_set_v2.csv 가 보이는 폴더)
+
+
+== e7_findw_run ==
+======================================================================
+E7 FinDW grid enumeration — GATE SUMMARY
+  [PASS] G1 n_coords              4536 (expected 4,536)
+  [PASS] G2 oracle permit/deny    1458/3078 (expected 1,458/3,078)
+  [PASS] G3 engine == oracle      4536/4536
+  [PASS] G4 abac_restr leak       558/3078 = 18.1% ; {'hierarchy-row': 144, 'ownership-row': 414} (expected 558; hierarchy-row 144, ownership-row 414)
+  [PASS] G5 abac_perm leak        837/3078 = 27.2% (expected 837)
+  [PASS] G6 over-restriction 0    {'engine': 0, 'abac_perm': 0, 'abac_restr': 0}
+======================================================================
+ALL PASS — outputs: results/out_e7_findw/ (bl_full_grid.csv 4536 rows · e7_summary.json · manifest.json)
+
+
+== e7_core_vs_oracle ==
+[grid] 좌표 수 = 3888  (기대: 3,888 = 144×27 — v3 §3 정오 기준)
+
+================ GATE SUMMARY ================
+PASS  BL_core_eq_oracle                   expected=3888/3888  got=3888/3888
+PASS  BL_withheld                         expected=2764  got=2764
+PASS  BL_abac_perm_leak                   expected=955 (34.6%)  got=955 (34.6%)
+PASS  BL_abac_restr_leak                  expected=559 (20.2%)  got=559 (20.2%)
+PASS  BL_optout_coords                    expected=432  got=432
+PASS  BL_perm_releases_all_optout         expected=432/432  got=432/432
+PASS  BL_restr_decomp                     expected=opt_out 318 / self_access 144 / org 88 / self_denied 9  got={"opt_out": 318, "self_access_misuse": 144, "org_outside": 88, "self_denied": 9}
+PASS  E7a_A1_upward_flips                 expected=0  got=0
+PASS  E7a_A2_flip_groups                  expected=274  got=274
+PASS  E7a_A2_optout_coords                expected=432  got=432
+PASS  E7a_A3_self_orthogonal              expected=0  got=0
+PASS  E7b_g1_idpdm_zero_all_p             expected=0  got=0.0
+PASS  E7b_g2_uniform_matches_static       expected=perm 34.55 / restr 20.22 (= 정적 분해 정확값)  got=perm 34.55 / restr 20.22
+PASS  E7b_g3_perm_monotone                expected=단조 증가  got=[27.35, 27.51, 28.14, 28.91, 31.14, 34.55]
+==============================================
+ALL PASS — RUN_REPORT 기입 가능
+
+E7b drop-in 슬롯:  X = 27.51%  Y = 11.64%
+산출: out_e7/ (bl_full_grid.csv · state_flip_audit.csv · optout_sweep.csv · manifest.json)

@@ -1,9 +1,0 @@
-{
-  "fragset_hash": "f8e3611da9d8e1d8",
-  "policy_cells": 85,
-  "grid_sha12": "8d1bfde5294e",
-  "script_md5": "3a2e558b920d4f7bab0b451572e482cc",
-  "engine": "06_derivation_v2.admissible (per-item R3: cell ceiling + basis row + classification)",
-  "oracle": "coordinate-level pure function from the policy_cell specification",
-  "note": "grid excludes the clearance conjunct (cls=1 on the synthetic fragment) and set-level closure; see Table IX caption"
-}

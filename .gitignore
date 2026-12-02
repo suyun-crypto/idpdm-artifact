@@ -1,10 +1,4 @@
-# created by tools/link_layout.py — never commit
-/findw.duckdb
-/parser_out.jsonl
-/src/out06
-/src/out07
-/src/out10
+.env
 __pycache__/
 *.pyc
-*.tmp
-/results/edu/*.py
+.venv/

@@ -1,0 +1,126 @@
+% Full proofs of the theorems of Section IV (iDPDM, DSN version).
+% Not compiled into the paper: the body gives proof sketches. Intended for the anonymous artifact.
+% Saved 2026-11-25 from sections/4.design.tex before the proofs were shortened. Theorem numbers and
+%   \ref labels are those of the paper; \input this file into a build of the paper to resolve them.
+
+\paragraph{Theorem~\ref{thm:session} (Session invariant).}
+In every reachable ledger state $L$, no two
+fragments of $L$ violate the differencing or the linkage rule, and every
+subset statistic in $L$ satisfies the standalone and the unit-first rule.
+
+\emph{Proof.} By induction on the number of contracts. The empty ledger satisfies the
+claim. When a contract is issued, the engine tests every candidate with the
+standalone and unit-first rules, and every pair drawn from the surviving
+candidates and the ledger with the differencing and linkage rules; of each
+violating pair that contains a candidate it withholds a candidate, never a
+ledger entry. The fragments added to the ledger therefore violate no rule
+among themselves or with the entries already there, and by the induction
+hypothesis the entries already there violate none among themselves. \hfill$\square$
+
+\paragraph{Theorem~\ref{thm:pair} (Pairwise soundness).}
+Under A1--A4, the set $R\cup L$ admitted in a reachable ledger state $L$ is
+2-composition-safe: for any one or two of its fragments,
+$\mathrm{Exc}(u,\cdot)=\emptyset$.
+
+\emph{Proof.} For a set of subjects $S$ write $\nu(S)$ for the number of its
+cells outside $K(u)$. By Theorem~\ref{thm:session} every fragment and every pair in $R\cup L$
+satisfies the rules. An individual-level fragment of $R\cup L$ is in $E(u)$,
+so the cell it gives is in $K(u)$: it determines nothing alone, and it
+removes no assignment from $\mathrm{Cons}$, so a pair that contains it
+determines what its other fragment determines alone. It remains to consider
+aggregates. \emph{One aggregate} over $A$ determines a cell only if
+$\nu(A)=1$. If the aggregate is a whole-unit statistic, that cell is in
+$P(u)$, since every released fragment is in $E(u)$
+(Property~\ref{prop:parse}). If it is a subset statistic, then either
+$|A|<k$, and the standalone rule released it only because the requester is
+entitled to every member's record, so $\nu(A)=0$ by A4; or $|A|\ge k$, and
+$\nu(A)\ge2$ by A3. \emph{Two aggregates} over $A$ and $B$: a combination
+$\alpha\mathbf{1}_A+\beta\mathbf{1}_B$ with $\alpha,\beta\ne0$ is nonzero on
+all of $A\triangle B$, and also on $A\cap B$ unless $\alpha=-\beta$. If
+$\alpha\ne-\beta$ its support is $A\cup B$; a single unknown cell in
+$A\cup B$ lies in $A$ or in $B$, and then that aggregate alone determines
+it, which is the previous case. If $\alpha=-\beta$ the support is
+$A\triangle B$ and the cell is determined only if $\nu(A\triangle B)=1$.
+When $A\cap B=\emptyset$ this is again the case $A\cup B$. Otherwise the
+differencing rule applies: if $|A\triangle B|<k$, both fragments are in
+$R\cup L$ only if the requester is entitled to every record in the
+difference, so $\nu(A\triangle B)=0$ by A4; and if $|A\triangle B|\ge k$ then
+$\nu(A\triangle B)\ge2$ by A3. In no case is a cell outside $P(u)$
+determined. \hfill$\square$
+
+\paragraph{Theorem~\ref{thm:chain} (Nested-composition soundness).}
+Under A1--A4, let $R'\subseteq R\cup L$ be aggregates of the same attribute
+and period whose subject sets are totally ordered by inclusion. Then
+$\mathrm{Exc}(u,R')=\emptyset$, whatever the number of fragments in $R'$.
+
+\emph{Proof.} Let the subject sets be $A_1\subset A_2\subset\dots\subset A_m$ and put
+$B_1=A_1$, $B_i=A_i\setminus A_{i-1}$ for $i>1$. The indicator vectors of
+the $A_i$ and of the blocks $B_i$ span the same space, and the blocks are
+disjoint, so a combination is supported on a union of blocks and determines
+a cell only if exactly one of the blocks in its support has $\nu=1$ and the
+others have $\nu=0$. That cell is then determined by that block alone. For
+$i>1$ the block $B_i$ is $A_i\triangle A_{i-1}$, and the argument for two
+aggregates gives $\nu(B_i)\ne1$. For $i=1$ the block is the subject set of a
+single aggregate, and the argument for one aggregate shows that a cell it
+determines is in $P(u)$. \hfill$\square$
+
+\paragraph{Theorem~\ref{thm:det} (Determinacy soundness).}
+Under A1 and A2, let $L$ be a reachable ledger state, $R$ the set a contract
+admits, and $S\subseteq R\cup L$ the sum aggregates of one attribute group
+and period together with the individual-level fragments of that group. Then
+$\mathrm{Exc}(u,S')=\emptyset$ for every $S'\subseteq S$, whatever the number
+of fragments in $S'$. Conversely, the check withholds a candidate only if
+admitting it would determine a cell outside $P(u)$.
+
+\emph{Proof.} Fix the attribute group and period. An individual-level
+fragment of $S$ is in $E(u)$, so its cell is in $K(u)$ and it removes no
+assignment from $\mathrm{Cons}$. Let $M$ be the matrix whose rows are the
+indicator vectors of the aggregates of $S$, restricted to the cells outside
+$K(u)$. Under A1 and A2 the assignments consistent with $S$ form an affine
+space, so $\mathrm{Det}(u,S)$ is the set of cells whose unit vectors lie in
+the row space of $M$. We show by induction on the releases that this row
+space contains the unit vector of no cell outside $P(u)$. The empty ledger
+satisfies the claim. When a candidate is examined, the engine adds its row
+to those of the aggregates already released and withholds the candidate if
+the enlarged row space contains the unit vector of a cell that no single
+admissible whole-unit aggregate determines. A single sum determines a cell
+exactly when that cell is its only member outside $K(u)$, so these are the
+cells outside $P(u)$. An admitted candidate therefore preserves the claim,
+and a withheld one leaves the row space unchanged. Hence
+$\mathrm{Exc}(u,S)=\emptyset$, and $\mathrm{Exc}(u,S')=\emptyset$ for
+$S'\subseteq S$ because $\mathrm{Exc}$ is monotone
+(Section~\ref{sec:semantics}). The converse is the same
+test read the other way: a withheld candidate is one whose row puts such a
+unit vector in the row space. The test is exact: the row space is kept
+in reduced row echelon form over the rationals. \hfill$\square$
+
+\paragraph{Theorem~\ref{thm:max} (Most detailed releasable tier).}
+Under A1--A4, fix a requester, a request with a single coordinate $(a,t)$ and a resolved
+target, and an empty ledger. Let $N_s$ be the candidates of
+Algorithm~\ref{alg:stepdown} for that coordinate at tier $s$. Call a fragment \emph{releasable}
+if it is admissible (Eq.~\eqref{eq:filter}) and no rule of
+Section~\ref{sec:closure} withholds it when it is the only candidate. The
+issued tier is the largest $s\le t$ for which $N_s$ contains a releasable
+fragment, and the contract is a denial exactly when there is no such $s$.
+
+\emph{Proof.} With an empty ledger, the engine first evaluates the retrieved candidates
+$N_t$. If any is released, the issued tier is $t$. Otherwise it evaluates
+$N_{t-1}, N_{t-2}, \dots$ in this order, skipping tiers at which no
+nearest-unit fragment exists, and stops at the first tier at which a
+candidate is released. The tier at which it stops is therefore the largest
+$s\le t$ with a released fragment in $N_s$, and if it never stops the
+contract admits nothing. It remains to show that a tier has a released
+fragment exactly when it has a releasable one. A released fragment is
+releasable, since the rules applied to a candidate set include those applied
+to the fragment alone. Conversely, the rules that concern one fragment test
+each candidate by itself, and of a pair that violates the differencing or
+the linkage rule the engine withholds one fragment only while the other is
+still released. With an empty ledger, the last candidate withheld in this
+way leaves its partner released, so the pairwise rules never withhold all
+releasable candidates of a tier. The determinacy check then examines the
+survivors one at a time, starting from an empty row space, and a withheld
+candidate leaves the row space unchanged. A survivor determines no cell
+outside $P(u)$ alone (the single-aggregate case of
+Theorem~\ref{thm:pair}), so the check cannot withhold every survivor.
+\hfill$\square$
+

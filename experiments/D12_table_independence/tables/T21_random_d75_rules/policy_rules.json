@@ -1,0 +1,85 @@
+{
+ "name": "findw",
+ "_comment": "표 밖의 규칙. legacy 엔진(legacy/src/06_derivation_v2.py)의 코드 상수였던 네 가지(F9)를 데이터로 옮긴 것: subject_denied, self_readable, default_role, self_cls_exempt.",
+ "basis_kinds": {
+  "hierarchy": "org_subtree",
+  "ownership": "own_subject",
+  "functional": "role_scoped",
+  "public": "open"
+ },
+ "person_subject_types": [
+  "직원",
+  "고객"
+ ],
+ "subject_denied": [
+  "PH",
+  "TA"
+ ],
+ "self_readable": [
+  "PB"
+ ],
+ "self_denied": [],
+ "optout_attrs": [],
+ "own_basis_requires_self_readable": false,
+ "self_cls_exempt": true,
+ "default_role": {
+  "clearance": 1,
+  "cells": [
+   {
+    "attrs": "@self_readable",
+    "max_tier": 3,
+    "basis": "ownership",
+    "clause": "§2.1b-소유권(PIPA35/GDPR15)"
+   },
+   {
+    "attrs": [
+     "RS"
+    ],
+    "max_tier": 2,
+    "basis": "public",
+    "clause": "§2.4-공표"
+   }
+  ]
+ },
+ "axes": {
+  "tiers": [
+   1,
+   2,
+   3
+  ],
+  "srel": {
+   "own": {
+    "sole_self": true
+   },
+   "other": {},
+   "none": {}
+  },
+  "orgrel": {
+   "self": {
+    "in_org": true
+   },
+   "in_subtree": {
+    "in_org": true
+   },
+   "outside": {
+    "in_org": false
+   }
+  }
+ },
+ "roles": [
+  "B_BR",
+  "B_RHQ",
+  "C_CC",
+  "F_CMP",
+  "F_DW",
+  "F_PAY",
+  "F_SAL",
+  "F_SEC",
+  "H_GRP",
+  "H_HR",
+  "H_HRO",
+  "S_ACC",
+  "S_DEP",
+  "S_DIV"
+ ]
+}

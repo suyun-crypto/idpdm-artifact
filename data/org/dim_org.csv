@@ -1,0 +1,116 @@
+org_id,org_name,org_level,parent_id,org_path,district_id
+1,은행,root,,/은행,
+2,재무지원부문,group,1,/은행/재무지원부문,
+3,수신기획부,dept,2,/은행/재무지원부문/수신기획부,
+4,수신팀,team,3,/은행/재무지원부문/수신기획부/수신팀,
+5,수신기획팀,team,3,/은행/재무지원부문/수신기획부/수신기획팀,
+6,인사부,dept,2,/은행/재무지원부문/인사부,
+7,인사운영팀,team,6,/은행/재무지원부문/인사부/인사운영팀,
+8,급여팀,team,6,/은행/재무지원부문/인사부/급여팀,
+9,재무기획부,dept,2,/은행/재무지원부문/재무기획부,
+10,회계팀,team,9,/은행/재무지원부문/재무기획부/회계팀,
+11,전략기획부문,group,1,/은행/전략기획부문,
+12,종합기획부,dept,11,/은행/전략기획부문/종합기획부,
+13,기획팀,team,12,/은행/전략기획부문/종합기획부/기획팀,
+14,리스크관리부문,group,1,/은행/리스크관리부문,
+15,리스크관리부,dept,14,/은행/리스크관리부문/리스크관리부,
+16,신용리스크팀,team,15,/은행/리스크관리부문/리스크관리부/신용리스크팀,
+17,영업본부,group,1,/은행/영업본부,
+18,영업부,dept,17,/은행/영업본부/영업부,
+19,영업관리팀,team,18,/은행/영업본부/영업부/영업관리팀,
+20,고객센터,dept,17,/은행/영업본부/고객센터,
+21,고객상담팀,team,20,/은행/영업본부/고객센터/고객상담팀,
+22,준법감시인,line,1,/은행/준법감시인,
+23,윤리준법부,dept,22,/은행/준법감시인/윤리준법부,
+24,컴플라이언스팀,team,23,/은행/준법감시인/윤리준법부/컴플라이언스팀,
+25,정보보호최고책임자,line,1,/은행/정보보호최고책임자,
+26,정보보호부,dept,25,/은행/정보보호최고책임자/정보보호부,
+27,보안관제팀,team,26,/은행/정보보호최고책임자/정보보호부/보안관제팀,
+28,IT본부,group,1,/은행/IT본부,
+29,IT기획부,dept,28,/은행/IT본부/IT기획부,
+30,DW팀,team,29,/은행/IT본부/IT기획부/DW팀,
+31,Prague지역본부,regionhq,1,/은행/Prague지역본부,
+32,Hl.m. Praha지점,branch,31,/은행/Prague지역본부/Hl.m. Praha지점,1
+33,central Bohemia지역본부,regionhq,1,/은행/central Bohemia지역본부,
+34,Benesov지점,branch,33,/은행/central Bohemia지역본부/Benesov지점,2
+35,Beroun지점,branch,33,/은행/central Bohemia지역본부/Beroun지점,3
+36,Kladno지점,branch,33,/은행/central Bohemia지역본부/Kladno지점,4
+37,Kolin지점,branch,33,/은행/central Bohemia지역본부/Kolin지점,5
+38,Kutna Hora지점,branch,33,/은행/central Bohemia지역본부/Kutna Hora지점,6
+39,Melnik지점,branch,33,/은행/central Bohemia지역본부/Melnik지점,7
+40,Mlada Boleslav지점,branch,33,/은행/central Bohemia지역본부/Mlada Boleslav지점,8
+41,Nymburk지점,branch,33,/은행/central Bohemia지역본부/Nymburk지점,9
+42,Praha - vychod지점,branch,33,/은행/central Bohemia지역본부/Praha - vychod지점,10
+43,Praha - zapad지점,branch,33,/은행/central Bohemia지역본부/Praha - zapad지점,11
+44,Pribram지점,branch,33,/은행/central Bohemia지역본부/Pribram지점,12
+45,Rakovnik지점,branch,33,/은행/central Bohemia지역본부/Rakovnik지점,13
+46,east Bohemia지역본부,regionhq,1,/은행/east Bohemia지역본부,
+47,Havlickuv Brod지점,branch,46,/은행/east Bohemia지역본부/Havlickuv Brod지점,42
+48,Hradec Kralove지점,branch,46,/은행/east Bohemia지역본부/Hradec Kralove지점,43
+49,Chrudim지점,branch,46,/은행/east Bohemia지역본부/Chrudim지점,44
+50,Jicin지점,branch,46,/은행/east Bohemia지역본부/Jicin지점,45
+51,Nachod지점,branch,46,/은행/east Bohemia지역본부/Nachod지점,46
+52,Pardubice지점,branch,46,/은행/east Bohemia지역본부/Pardubice지점,47
+53,Rychnov nad Kneznou지점,branch,46,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,48
+54,Semily지점,branch,46,/은행/east Bohemia지역본부/Semily지점,49
+55,Svitavy지점,branch,46,/은행/east Bohemia지역본부/Svitavy지점,50
+56,Trutnov지점,branch,46,/은행/east Bohemia지역본부/Trutnov지점,51
+57,Usti nad Orlici지점,branch,46,/은행/east Bohemia지역본부/Usti nad Orlici지점,52
+58,north Bohemia지역본부,regionhq,1,/은행/north Bohemia지역본부,
+59,Ceska Lipa지점,branch,58,/은행/north Bohemia지역본부/Ceska Lipa지점,32
+60,Decin지점,branch,58,/은행/north Bohemia지역본부/Decin지점,33
+61,Chomutov지점,branch,58,/은행/north Bohemia지역본부/Chomutov지점,34
+62,Jablonec n. Nisou지점,branch,58,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,35
+63,Liberec지점,branch,58,/은행/north Bohemia지역본부/Liberec지점,36
+64,Litomerice지점,branch,58,/은행/north Bohemia지역본부/Litomerice지점,37
+65,Louny지점,branch,58,/은행/north Bohemia지역본부/Louny지점,38
+66,Most지점,branch,58,/은행/north Bohemia지역본부/Most지점,39
+67,Teplice지점,branch,58,/은행/north Bohemia지역본부/Teplice지점,40
+68,Usti nad Labem지점,branch,58,/은행/north Bohemia지역본부/Usti nad Labem지점,41
+69,north Moravia지역본부,regionhq,1,/은행/north Moravia지역본부,
+70,Bruntal지점,branch,69,/은행/north Moravia지역본부/Bruntal지점,67
+71,Frydek - Mistek지점,branch,69,/은행/north Moravia지역본부/Frydek - Mistek지점,68
+72,Jesenik지점,branch,69,/은행/north Moravia지역본부/Jesenik지점,69
+73,Karvina지점,branch,69,/은행/north Moravia지역본부/Karvina지점,70
+74,Novy Jicin지점,branch,69,/은행/north Moravia지역본부/Novy Jicin지점,71
+75,Olomouc지점,branch,69,/은행/north Moravia지역본부/Olomouc지점,72
+76,Opava지점,branch,69,/은행/north Moravia지역본부/Opava지점,73
+77,Ostrava - mesto지점,branch,69,/은행/north Moravia지역본부/Ostrava - mesto지점,74
+78,Prerov지점,branch,69,/은행/north Moravia지역본부/Prerov지점,75
+79,Sumperk지점,branch,69,/은행/north Moravia지역본부/Sumperk지점,76
+80,Vsetin지점,branch,69,/은행/north Moravia지역본부/Vsetin지점,77
+81,south Bohemia지역본부,regionhq,1,/은행/south Bohemia지역본부,
+82,Ceske Budejovice지점,branch,81,/은행/south Bohemia지역본부/Ceske Budejovice지점,14
+83,Cesky Krumlov지점,branch,81,/은행/south Bohemia지역본부/Cesky Krumlov지점,15
+84,Jindrichuv Hradec지점,branch,81,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,16
+85,Pelhrimov지점,branch,81,/은행/south Bohemia지역본부/Pelhrimov지점,17
+86,Pisek지점,branch,81,/은행/south Bohemia지역본부/Pisek지점,18
+87,Prachatice지점,branch,81,/은행/south Bohemia지역본부/Prachatice지점,19
+88,Strakonice지점,branch,81,/은행/south Bohemia지역본부/Strakonice지점,20
+89,Tabor지점,branch,81,/은행/south Bohemia지역본부/Tabor지점,21
+90,south Moravia지역본부,regionhq,1,/은행/south Moravia지역본부,
+91,Blansko지점,branch,90,/은행/south Moravia지역본부/Blansko지점,53
+92,Brno - mesto지점,branch,90,/은행/south Moravia지역본부/Brno - mesto지점,54
+93,Brno - venkov지점,branch,90,/은행/south Moravia지역본부/Brno - venkov지점,55
+94,Breclav지점,branch,90,/은행/south Moravia지역본부/Breclav지점,56
+95,Hodonin지점,branch,90,/은행/south Moravia지역본부/Hodonin지점,57
+96,Jihlava지점,branch,90,/은행/south Moravia지역본부/Jihlava지점,58
+97,Kromeriz지점,branch,90,/은행/south Moravia지역본부/Kromeriz지점,59
+98,Prostejov지점,branch,90,/은행/south Moravia지역본부/Prostejov지점,60
+99,Trebic지점,branch,90,/은행/south Moravia지역본부/Trebic지점,61
+100,Uherske Hradiste지점,branch,90,/은행/south Moravia지역본부/Uherske Hradiste지점,62
+101,Vyskov지점,branch,90,/은행/south Moravia지역본부/Vyskov지점,63
+102,Zlin지점,branch,90,/은행/south Moravia지역본부/Zlin지점,64
+103,Znojmo지점,branch,90,/은행/south Moravia지역본부/Znojmo지점,65
+104,Zdar nad Sazavou지점,branch,90,/은행/south Moravia지역본부/Zdar nad Sazavou지점,66
+105,west Bohemia지역본부,regionhq,1,/은행/west Bohemia지역본부,
+106,Domazlice지점,branch,105,/은행/west Bohemia지역본부/Domazlice지점,22
+107,Cheb지점,branch,105,/은행/west Bohemia지역본부/Cheb지점,23
+108,Karlovy Vary지점,branch,105,/은행/west Bohemia지역본부/Karlovy Vary지점,24
+109,Klatovy지점,branch,105,/은행/west Bohemia지역본부/Klatovy지점,25
+110,Plzen - mesto지점,branch,105,/은행/west Bohemia지역본부/Plzen - mesto지점,26
+111,Plzen - jih지점,branch,105,/은행/west Bohemia지역본부/Plzen - jih지점,27
+112,Plzen - sever지점,branch,105,/은행/west Bohemia지역본부/Plzen - sever지점,28
+113,Rokycany지점,branch,105,/은행/west Bohemia지역본부/Rokycany지점,29
+114,Sokolov지점,branch,105,/은행/west Bohemia지역본부/Sokolov지점,30
+115,Tachov지점,branch,105,/은행/west Bohemia지역본부/Tachov지점,31

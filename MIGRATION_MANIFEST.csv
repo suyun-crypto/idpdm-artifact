@@ -1,0 +1,25 @@
+branch,src,dst,sha256,bytes_or_files,note
+diagnosis,05.diagnosis/spec/findw/policy_cell.csv,spec/findw/policy_cell.csv,2e35b26904f52e92f4a8a4ac3b8c0ed95601692efeea68409731092b27877506,4121,FinDW 권한표 85칸 (정본). 엔진·오라클·Cedar 변환이 모두 이 파일에서 읽는다
+diagnosis,05.diagnosis/spec/findw/grant_authoritative.csv,spec/findw/grant_authoritative.csv,46d12d5dd14d87157c2b4d1560c4efb4e98bbca208e9290674ac8251df37b9e0,5559,role×attr×tier 전개 grant 표
+diagnosis,05.diagnosis/agent/grid/findw_grid.csv,oracle/grid/findw_grid.csv,835ddb232d140830583ac1c9d43f16ebbcfb3a53365aecceb9d96a92e25f700b,324253,"FinDW 좌표 격자 4,536 (독립 정답 경로 입력)"
+diagnosis,05.diagnosis/agent/grid/findw_vocab.json,oracle/grid/findw_vocab.json,45fd14e0b59a43adf94f082dace6d8e1164605eff338cc7b72bb05ed5f1b1fd7,455,FinDW 좌표 어휘
+diagnosis,05.diagnosis/agent/grid/edudw_grid.csv,oracle/grid/edudw_grid.csv,c84947ef8b5c4bcfc18926b654454ef1c12b8fffab966fb4e1cb05a5af6faa1e,422579,"EduDW 좌표 격자 3,888"
+diagnosis,05.diagnosis/agent/grid/edudw_vocab.json,oracle/grid/edudw_vocab.json,25bfb3979415cd34866d48767d1ce4194b48754475c98c9f17220cc28601f2e0,539,EduDW 좌표 어휘
+diagnosis,05.diagnosis/agent/build_grid.py,oracle/provenance/build_grid.py,391d30b0452a406a15bcdfe88288b2cd11784b99bd40d534f119dc8cb717fe01,9172,"격자 생성기 (출처 보관, 실행하지 않음)"
+diagnosis,05.diagnosis/harness/e4_core.py,oracle/provenance/e4_core.py,7334529a2baa14295499e1263aedd5f0696e80220f0c4a1c40fed8127ecf1992,40089,"FinDW 격자의 판정 코드 (출처 보관, 실행하지 않음)"
+diagnosis,05.diagnosis/experiments/eb_translation/inputs/findw__G_R_q9/schema.cedarschema,baselines/cedar/findw.cedarschema,012271decce175bf08e1a80eff7bbec5fd9e590a43da7658cb215aa8b81c660a,1422,FinDW Cedar 스키마
+diagnosis,05.diagnosis/experiments/eb_translation/inputs/edudw__G_R/schema.cedarschema,baselines/cedar/edudw.cedarschema,68902eb7370d0ae20a0a150fb3b33c4478fecd6d623c63730c17f94021200b89,1171,EduDW Cedar 스키마
+diagnosis,05.diagnosis/experiments/eb_translation/eb_compile.py,baselines/cedar/eb_compile.py,8c026038fcc52aef7af7a9f23230507cc06f1f37c8827d55c0ae3c04796e0783,7902,Cedar 정책을 좌표 전체에 판정하는 하네스 (경로 수정 전 원본)
+diagnosis,05.diagnosis/experiments/eb_translation/eb_compile_q9.py,baselines/cedar/eb_compile_q9.py,a5f18be11a8b9e4fff01fd3da628f2b839376ff463966d44f46f5d141ee8e69f,2779,같은 하네스의 q9 스키마판
+idpdm-artifact,04.idpdm-artifact/idpdm-artifact.zip (.git 제외 전 파일),legacy/,172e6536a5a0fcd478d56bbb30f93dadba370bdfa9e2089c4a145e1e91d1faa1,1553,"legacy 아티팩트 고정본. 파일 1553개, 트리 해시는 legacy.sha256의 sha256. 수정 금지"
+derived,legacy/data/findw_artifact.duckdb#policy_attr,spec/findw/policy_attr.csv,332f8415678ed831595acb454fc1dc5018f309313f91c9f46b62c9bddafdef62,650,속성 12종과 주체 유형
+derived,legacy/data/findw_artifact.duckdb#policy_clearance,spec/findw/policy_clearance.csv,466b0afab6abf38684222d1d84288985694052ef0835f56556022ed46bc48dd2,761,역할별 인가 수준
+derived,legacy/data/findw_artifact.duckdb#dim_org,data/org/dim_org.csv,8fa69481db7cb6671fb409a074927ba028d7b10d44e81e4fe337bf87703d0219,9008,조직 노드 115개
+derived,legacy/src/edu/policy_cell_edu.py#GRANTS,spec/edudw/policy_cell.csv,c835b8431838faddc39b14f2aa0c7ef1475da03b1759b54e552570363c0caae3,4049,EduDW 권한표 77칸
+derived,legacy/src/edu/policy_cell_edu.py#ATTRS,spec/edudw/policy_attr.csv,8b4ad232a6fbb924edbcbc56687de0210c23e9804aeda05e9691fa57cb4f6746,735,EduDW 속성 12종 (주체는 모두 학생)
+copy,legacy/data/findw_artifact.duckdb,data/findw/findw_artifact.duckdb,c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed,3158016,"FinDW 조각 2,600개와 조직·직원 (읽기 전용으로 사용)"
+copy,legacy/results/edu/out_p2/students.csv,data/edudw/students.csv,888a13000e0e978e229c21b7a507c958a8cdccd6d2dfaa7a6d0b15ef51cfe7a7,5180,EduDW 합성 코퍼스 (seed 20260820)
+copy,legacy/results/edu/out_p2/sections.csv,data/edudw/sections.csv,442bb7652b84af925e50d824a615788b5fda82bc53e5debd7fa1884d320cc773,5330,EduDW 합성 코퍼스 (seed 20260820)
+copy,legacy/results/edu/out_p2/fragments.csv,data/edudw/fragments.csv,6f0e96e44fcdaf13251de9285aae6e6bd930a20021e1a052a171440051fcb661,56510,EduDW 합성 코퍼스 (seed 20260820)
+copy,legacy/data/query_set_v2.csv,data/queries/template/query_set_v2.csv,eb2d628722503d0efd72bf704ef42bc7aab8abd052e6ada26461865827284838,164176,기존 템플릿 질의 559개 (정답 열은 엔진이 만든 저장본)
+copy,legacy/results/parser_out.jsonl,data/queries/template/parser_out_legacy.jsonl,fea6ddc0e548fc92ba4d0f76fb9db6237e157f06b2d655ddd056d2df1d797828,173653,저장된 파서 출력 559건

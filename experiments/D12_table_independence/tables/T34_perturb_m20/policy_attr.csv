@@ -1,0 +1,13 @@
+attr,attr_name,subject_type,source
+AB,계좌잔고,고객,trans.balance
+AL,접근로그,직원,trust_signal.*
+CP,고객프로필,고객,client + account + disp + card
+ER,인사명부,직원,dim_employee + dim_org
+FA,재무회계,조직,집계 파생 (원천 테이블 없음)
+LN,여신,고객,loan(amount·duration·payments)
+PB,급여기본,직원,fact_payroll.base_salary
+PH,급여이력,직원,salaries.from_date/to_date
+RM,리스크지표,고객,loan.status 파생
+RS,지역통계,지역,district.* (공표 통계)
+SC,스키마,시스템,information_schema (테이블 아님)
+TA,거래활동,고객,trans(amount·operation·k_symbol) + pay_order

@@ -1,0 +1,36 @@
+{
+ "table": "T00_author",
+ "kind": "author",
+ "seed": 20261115,
+ "density": null,
+ "m": null,
+ "rules_random": false,
+ "cells": 85,
+ "permit_statements": 85,
+ "validate": 1,
+ "coords": 4536,
+ "engine_permit": 1458,
+ "cedar_allow": 1458,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "frag_decisions": 41600,
+ "frag_released": 7956,
+ "invariant_failures": 0,
+ "frag_rule_counts": {
+  "release": 7956,
+  "R3": 33579,
+  "R1": 65
+ },
+ "queries": 559,
+ "queries_with_release": 318,
+ "harness_released": 325,
+ "unentitled_released": 0,
+ "cedar_deny_released": 0,
+ "smallgroup_flags": 0,
+ "violations": [],
+ "table_sha256": {
+  "policy_cell.csv": "9bab4e0a3e841d13e3df8301f8999749e22c5461459ed0892b524e04974f5840",
+  "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "cedar_policy_sha256": "5d16f20839b74af3b5ae318d2c28adc164c65c0a83d5a26d0478e32bb1545db9"
+}

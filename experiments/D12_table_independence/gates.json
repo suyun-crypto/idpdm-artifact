@@ -1,0 +1,40 @@
+{
+ "gates": [
+  {
+   "name": "T1 표 39개 (저자 1, 무작위 21, 섭동 15, 선형 2)",
+   "pass": true,
+   "detail": "{'author': 1, 'random': 21, 'perturb': 15, 'linear': 2}"
+  },
+  {
+   "name": "T2 Cedar 정책 검증 통과, 판정 오류 0",
+   "pass": true,
+   "detail": "오류 0"
+  },
+  {
+   "name": "T3 엔진 = Cedar, 전 표 전 좌표",
+   "pass": true,
+   "detail": "176,904/176,904"
+  },
+  {
+   "name": "T4 조각 판정에서 불변식 단언 실패 0",
+   "pass": true,
+   "detail": "0 / 1,622,400건"
+  },
+  {
+   "name": "T5 자격 없는 조각 공개 0",
+   "pass": true,
+   "detail": "0 / 공개 조각 7,401개 (질의 21,801건)"
+  },
+  {
+   "name": "T6 tier 3 자격 없이 k명 미만 집계 공개 0",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "T7 대조군: 저자 표에서 허용 1,458, 하네스 공개 325",
+   "pass": true,
+   "detail": "1458, 325"
+  }
+ ],
+ "all_pass": true
+}

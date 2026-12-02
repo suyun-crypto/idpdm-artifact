@@ -1,0 +1,53 @@
+{
+ "table": "T38_linear_hierarchy",
+ "kind": "linear",
+ "seed": 20261153,
+ "density": null,
+ "m": null,
+ "rules_random": false,
+ "cells": 120,
+ "level": {
+  "F_SEC": 1,
+  "S_ACC": 1,
+  "H_HR": 1,
+  "B_BR": 1,
+  "C_CC": 2,
+  "H_HRO": 2,
+  "S_DIV": 2,
+  "F_CMP": 3,
+  "F_PAY": 3,
+  "H_GRP": 3,
+  "S_DEP": 3,
+  "F_DW": 4,
+  "F_SAL": 4,
+  "B_RHQ": 4
+ },
+ "basis": "hierarchy",
+ "permit_statements": 120,
+ "validate": 1,
+ "coords": 4536,
+ "engine_permit": 1440,
+ "cedar_allow": 1440,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "frag_decisions": 41600,
+ "frag_released": 227,
+ "invariant_failures": 0,
+ "frag_rule_counts": {
+  "R3": 41353,
+  "release": 227,
+  "R1": 20
+ },
+ "queries": 559,
+ "queries_with_release": 20,
+ "harness_released": 30,
+ "unentitled_released": 0,
+ "cedar_deny_released": 0,
+ "smallgroup_flags": 0,
+ "violations": [],
+ "table_sha256": {
+  "policy_cell.csv": "d418208cb485138d8a1b5e26311db2ba77dea4b78fb78b12b9453ef089a5ca36",
+  "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "cedar_policy_sha256": "fb1a23fcf1ff2ebeaa4dc45fc2288a49dba55644cb54163476bbc9c342890939"
+}

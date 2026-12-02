@@ -1,7 +1,0 @@
-scenario,verdicts,rt_viol
-S1_fwd,"('release', 'deny')",0
-S1_rev,"('deny', 'deny')",0
-S2_fwd,"('release', 'withhold_R2')",0
-S2_rev,"('release', 'release')",0
-S3_fwd,"('release', 'release')",0
-S3_rev,"('release', 'release')",0

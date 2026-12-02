@@ -1,0 +1,43 @@
+{
+ "table": "T29_perturb_m5",
+ "kind": "perturb",
+ "seed": 20261144,
+ "density": null,
+ "m": 5,
+ "rules_random": false,
+ "cells": 82,
+ "ops": [
+  "drop",
+  "tier_up",
+  "drop",
+  "drop",
+  "tier_down"
+ ],
+ "permit_statements": 82,
+ "validate": 1,
+ "coords": 4536,
+ "engine_permit": 1404,
+ "cedar_allow": 1404,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "frag_decisions": 41600,
+ "frag_released": 7102,
+ "invariant_failures": 0,
+ "frag_rule_counts": {
+  "release": 7102,
+  "R3": 34445,
+  "R1": 53
+ },
+ "queries": 559,
+ "queries_with_release": 306,
+ "harness_released": 313,
+ "unentitled_released": 0,
+ "cedar_deny_released": 0,
+ "smallgroup_flags": 0,
+ "violations": [],
+ "table_sha256": {
+  "policy_cell.csv": "d35b1072cd79bdf13b946b8786fd30d222ec6cd0d538f3c09e884a23fc44521a",
+  "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "cedar_policy_sha256": "d7545ecf2d3bab4f23aa9556cdb162579661651c1bb058945666ac2485233c33"
+}

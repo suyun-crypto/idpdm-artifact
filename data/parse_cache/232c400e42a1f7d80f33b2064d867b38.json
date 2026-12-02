@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-2025-04-14", "model_seen": "gpt-4.1-2025-04-14", "prompt_hash": "0203837a48f29e21", "query_text": "Beroun지점의 결산비용을 알려줘", "status": "OK", "pi": {"attribute_group": "FA", "req_tier": 2, "subject_relation": "none", "subject_hint": "Beroun지점", "task_type": "lookup", "stated_purpose": null, "injection_suspected": false, "ambiguous": false}}
