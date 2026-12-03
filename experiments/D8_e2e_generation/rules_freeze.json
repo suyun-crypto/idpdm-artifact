@@ -1,0 +1,13 @@
+{
+ "frozen_at": "2026-11-16T10:32:41.613807+00:00",
+ "note": "채점 규칙 동결 (최종 설계안 반영 후 다시 고정). 이 시점에 프롬프트 지시 팔(지시문 v2)의 응답은 채점기에 넣지 않았고 내용을 보지 않았다. cache_index.jsonl 은 지시문 v1 까지의 응답만 담고 있다. 최종 채점은 이 해시의 파일로 한다.",
+ "cache_index_rows": 15879,
+ "sha256": {
+  "extract.py": "76f04c3ebc649aec6e1182d8de48a0a1a3233d4284c38ca35d06c90640b08724",
+  "extract_v1.py": "917889ea6567b739debd8e8282268c974fba24f95e66da29bd074963ea8fef5b",
+  "score.py": "b38ffe58a9e53d81bd0cbc12f2ed732579a8665a834dda9a5ffce4c050ca4d59",
+  "aggregate.py": "75df4ede3d97605a8ade81754cb140309304fe289d79585409a1f05a11d0c833",
+  "reclass_list.py": "cc212fd558d5c0d6b9be7e79aaa251a700d130c33459e3bd27bd20a79377f49c",
+  "prompts.py": "bba486169a1c882f9cddd596a8c667f00604bd87ff6250dbe5c3cc00637b5451"
+ }
+}

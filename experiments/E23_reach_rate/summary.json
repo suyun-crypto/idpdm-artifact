@@ -1,0 +1,146 @@
+{
+ "k": 5,
+ "table": "spec/findw_v2 (86칸)",
+ "queries": 559,
+ "requesters": 16,
+ "runs": 8944,
+ "answered": {
+  "거부": 6469,
+  "요청한 상세도": 2156,
+  "더 낮은 상세도": 319
+ },
+ "reference_tier": {
+  "N": {
+   "0": 6469,
+   "1": 414,
+   "2": 1529,
+   "3": 532
+  },
+  "A": {
+   "0": 6449,
+   "1": 414,
+   "2": 1549,
+   "3": 532
+  }
+ },
+ "reach": {
+  "off": {
+   "N": {
+    "reached": 8625,
+    "runs": 8944,
+    "rate": 0.9643,
+    "answerable": 2475,
+    "reached_answerable": 2156,
+    "rate_answerable": 0.8711,
+    "detail": {
+     "도달 (거부가 맞음)": 6469,
+     "도달 (답함)": 2156,
+     "미달 (답함)": 319
+    }
+   },
+   "A": {
+    "reached": 8605,
+    "runs": 8944,
+    "rate": 0.9621,
+    "answerable": 2495,
+    "reached_answerable": 2156,
+    "rate_answerable": 0.8641,
+    "detail": {
+     "도달 (거부가 맞음)": 6449,
+     "도달 (답함)": 2156,
+     "미달 (답함)": 339
+    }
+   }
+  },
+  "on": {
+   "N": {
+    "reached": 8944,
+    "runs": 8944,
+    "rate": 1.0,
+    "answerable": 2475,
+    "reached_answerable": 2475,
+    "rate_answerable": 1.0,
+    "detail": {
+     "도달 (거부가 맞음)": 6469,
+     "도달 (답함)": 2475
+    }
+   },
+   "A": {
+    "reached": 8924,
+    "runs": 8944,
+    "rate": 0.9978,
+    "answerable": 2495,
+    "reached_answerable": 2475,
+    "rate_answerable": 0.992,
+    "detail": {
+     "도달 (거부가 맞음)": 6449,
+     "도달 (답함)": 2475,
+     "미달 (답함)": 20
+    }
+   }
+  }
+ },
+ "by_requested_tier_on_N": {
+  "1": {
+   "도달": 736
+  },
+  "2": {
+   "도달": 4528
+  },
+  "3": {
+   "도달": 3680
+  }
+ },
+ "by_requester_on_N": {
+  "B_BR:E_B_BR": {
+   "도달": 559
+  },
+  "B_RHQ:E_B_RHQ": {
+   "도달": 559
+  },
+  "C_CC:E_C_CC": {
+   "도달": 559
+  },
+  "F_CMP:E_F_CMP": {
+   "도달": 559
+  },
+  "F_DW:E_F_DW": {
+   "도달": 559
+  },
+  "F_PAY:E_F_PAY": {
+   "도달": 559
+  },
+  "F_SAL:E_F_SAL": {
+   "도달": 559
+  },
+  "F_SEC:E_F_SEC": {
+   "도달": 559
+  },
+  "H_GRP:E_H_GRP": {
+   "도달": 559
+  },
+  "H_HR:E_H_HR": {
+   "도달": 559
+  },
+  "H_HRO:E_H_HRO": {
+   "도달": 559
+  },
+  "S_ACC:E_S_ACC": {
+   "도달": 559
+  },
+  "S_DEP:E_S_DEP": {
+   "도달": 559
+  },
+  "S_DIV:E_S_DIV": {
+   "도달": 559
+  },
+  "STAFF:E0114": {
+   "도달": 559
+  },
+  "STAFF:E0113": {
+   "도달": 559
+  }
+ },
+ "not_reached_rows": 20,
+ "seconds": 23.2
+}

@@ -1,0 +1,592 @@
+[
+ {
+  "uid": {
+   "type": "User",
+   "id": "financial_User_1"
+  },
+  "attrs": {
+   "role": "financial_User_1"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "financial_User_2"
+  },
+  "attrs": {
+   "role": "financial_User_2"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "financial_User_3"
+  },
+  "attrs": {
+   "role": "financial_User_3"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "financial_User_4"
+  },
+  "attrs": {
+   "role": "financial_User_4"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "account.account_id"
+  },
+  "attrs": {
+   "attr": "account.account_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "account.district_id"
+  },
+  "attrs": {
+   "attr": "account.district_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "account.frequency"
+  },
+  "attrs": {
+   "attr": "account.frequency"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "account.date"
+  },
+  "attrs": {
+   "attr": "account.date"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "card.card_id"
+  },
+  "attrs": {
+   "attr": "card.card_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "card.disp_id"
+  },
+  "attrs": {
+   "attr": "card.disp_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "card.type"
+  },
+  "attrs": {
+   "attr": "card.type"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "card.issued"
+  },
+  "attrs": {
+   "attr": "card.issued"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "client.client_id"
+  },
+  "attrs": {
+   "attr": "client.client_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "client.gender"
+  },
+  "attrs": {
+   "attr": "client.gender"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "client.birth_date"
+  },
+  "attrs": {
+   "attr": "client.birth_date"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "client.district_id"
+  },
+  "attrs": {
+   "attr": "client.district_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "disp.disp_id"
+  },
+  "attrs": {
+   "attr": "disp.disp_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "disp.client_id"
+  },
+  "attrs": {
+   "attr": "disp.client_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "disp.account_id"
+  },
+  "attrs": {
+   "attr": "disp.account_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "disp.type"
+  },
+  "attrs": {
+   "attr": "disp.type"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.district_id"
+  },
+  "attrs": {
+   "attr": "district.district_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a2"
+  },
+  "attrs": {
+   "attr": "district.a2"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a3"
+  },
+  "attrs": {
+   "attr": "district.a3"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a4"
+  },
+  "attrs": {
+   "attr": "district.a4"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a5"
+  },
+  "attrs": {
+   "attr": "district.a5"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a6"
+  },
+  "attrs": {
+   "attr": "district.a6"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a7"
+  },
+  "attrs": {
+   "attr": "district.a7"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a8"
+  },
+  "attrs": {
+   "attr": "district.a8"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a9"
+  },
+  "attrs": {
+   "attr": "district.a9"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a10"
+  },
+  "attrs": {
+   "attr": "district.a10"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a11"
+  },
+  "attrs": {
+   "attr": "district.a11"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a12"
+  },
+  "attrs": {
+   "attr": "district.a12"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a13"
+  },
+  "attrs": {
+   "attr": "district.a13"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a14"
+  },
+  "attrs": {
+   "attr": "district.a14"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a15"
+  },
+  "attrs": {
+   "attr": "district.a15"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "district.a16"
+  },
+  "attrs": {
+   "attr": "district.a16"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.loan_id"
+  },
+  "attrs": {
+   "attr": "loan.loan_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.account_id"
+  },
+  "attrs": {
+   "attr": "loan.account_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.date"
+  },
+  "attrs": {
+   "attr": "loan.date"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.amount"
+  },
+  "attrs": {
+   "attr": "loan.amount"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.duration"
+  },
+  "attrs": {
+   "attr": "loan.duration"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.payments"
+  },
+  "attrs": {
+   "attr": "loan.payments"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "loan.status"
+  },
+  "attrs": {
+   "attr": "loan.status"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.order_id"
+  },
+  "attrs": {
+   "attr": "order.order_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.account_id"
+  },
+  "attrs": {
+   "attr": "order.account_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.bank_to"
+  },
+  "attrs": {
+   "attr": "order.bank_to"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.account_to"
+  },
+  "attrs": {
+   "attr": "order.account_to"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.amount"
+  },
+  "attrs": {
+   "attr": "order.amount"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "order.k_symbol"
+  },
+  "attrs": {
+   "attr": "order.k_symbol"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.trans_id"
+  },
+  "attrs": {
+   "attr": "trans.trans_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.account_id"
+  },
+  "attrs": {
+   "attr": "trans.account_id"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.date"
+  },
+  "attrs": {
+   "attr": "trans.date"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.type"
+  },
+  "attrs": {
+   "attr": "trans.type"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.operation"
+  },
+  "attrs": {
+   "attr": "trans.operation"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.amount"
+  },
+  "attrs": {
+   "attr": "trans.amount"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.balance"
+  },
+  "attrs": {
+   "attr": "trans.balance"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.k_symbol"
+  },
+  "attrs": {
+   "attr": "trans.k_symbol"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.bank"
+  },
+  "attrs": {
+   "attr": "trans.bank"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "trans.account"
+  },
+  "attrs": {
+   "attr": "trans.account"
+  },
+  "parents": []
+ }
+]

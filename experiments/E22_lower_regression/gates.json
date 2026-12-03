@@ -1,0 +1,35 @@
+{
+ "gates": [
+  {
+   "name": "P1 before/ 의 두 파일이 바뀌기 전의 파일임 (E19 의 manifest.json 에 적힌 해시와 같음)",
+   "pass": true,
+   "detail": "pipeline, search",
+   "kind": "check"
+  },
+  {
+   "name": "R1 표 40개 × 정책 2가지 × 질의 559개 실행",
+   "pass": true,
+   "detail": "표 40, 실행 80",
+   "kind": "check"
+  },
+  {
+   "name": "R2 저장된 수치와 같음: 저자 표(85칸) 공개 조각 기본 348 / R1 켬 325, 저자 표 개정판(86칸) 기본 350",
+   "pass": true,
+   "detail": "85칸 {'default': 348, 'r1_on': 325}, 86칸 {'default': 350, 'r1_on': 327}",
+   "kind": "check"
+  },
+  {
+   "name": "R3 이전 코드와 새 코드(lower 끔)의 answer() 결과 전체(상태, 대상, 후보, 조각별 판정과 사유, 의무, 공개 집합, 원장)가 같음",
+   "pass": true,
+   "detail": "다른 질의 0/44,720, 결과의 항목 이름이 다른 것 0",
+   "kind": "check"
+  },
+  {
+   "name": "R4 이전 search() 와 새 search() 의 (후보, 상태)가 같음: 질의 559 × 속성 12 × tier 3 × 기간(없음, 파스의 기간)",
+   "pass": true,
+   "detail": "다른 것 0/40,248",
+   "kind": "check"
+  }
+ ],
+ "all_pass": true
+}

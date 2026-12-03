@@ -1,0 +1,45 @@
+{
+ "role": [
+  "ADVISOR",
+  "COMPLIANCE",
+  "DEAN",
+  "DEPT_CHAIR",
+  "DISAB_OFF",
+  "FINAID_OFF",
+  "HEALTH_OFF",
+  "INSTRUCTOR",
+  "IR",
+  "OTHER_INST",
+  "REGISTRAR",
+  "STUDENT"
+ ],
+ "attr": [
+  "AUDIT",
+  "CONTACT",
+  "DISAB",
+  "DISCIP",
+  "ENROLL",
+  "FINAID",
+  "GRADE",
+  "HEALTH",
+  "NAME",
+  "PHOTO",
+  "RECOM",
+  "TRANSCRIPT"
+ ],
+ "t_req": [
+  1,
+  2,
+  3
+ ],
+ "srel": [
+  "other_public",
+  "other_restricted",
+  "self"
+ ],
+ "orgrel": [
+  "in_charge",
+  "outside",
+  "self_unit"
+ ]
+}

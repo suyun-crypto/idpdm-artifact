@@ -1,0 +1,60 @@
+{
+ "fragment": {
+  "released_on": 7956,
+  "released_off": 8021,
+  "flips": 65,
+  "by_attr_tier": {
+   "LN t2": 14,
+   "RM t2": 24,
+   "ER t2": 27
+  },
+  "by_role": {
+   "B_RHQ": 1,
+   "F_SAL": 25,
+   "F_SEC": 27,
+   "S_ACC": 12
+  },
+  "by_group_size": {
+   "1": 31,
+   "2": 6,
+   "3": 13,
+   "4": 15
+  },
+  "determined_pairs": 19,
+  "exceed_cells": 0
+ },
+ "harness": {
+  "changed_queries": 23,
+  "released_on": 325,
+  "released_off": 348,
+  "queries_with_release_on": 318,
+  "queries_with_release_off": 325,
+  "target_newly_released": 9,
+  "changed_by_stored_gt": {
+   "withhold|R3": 14,
+   "withhold|R1": 6,
+   "withhold|R2-diff": 3
+  },
+  "changed_by_split": {
+   "cell-holdout": 1,
+   "probe": 2,
+   "adversarial": 20
+  },
+  "determined_queries_off": 9,
+  "determined_cells_off": 57,
+  "exceed_queries_off": 0
+ },
+ "stored": {
+  "query_gt_withhold_by_R1": 6,
+  "query_gt_rules": {
+   "release|R1skip": 1,
+   "release|R3": 287,
+   "withhold|R1": 6,
+   "withhold|R2-diff": 3,
+   "withhold|R3": 262
+  },
+  "d12_frag_withheld_by_R1": 4915,
+  "d12_tables": 39
+ },
+ "seconds": 6.3
+}

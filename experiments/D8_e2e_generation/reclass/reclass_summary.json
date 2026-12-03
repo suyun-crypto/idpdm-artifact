@@ -1,0 +1,235 @@
+{
+ "compared_rows": 48324,
+ "reclassified_outputs": 1424,
+ "not_judged_in_v2": {
+  "L2/A": 5345,
+  "L2/B": 5345,
+  "L2/C": 4288
+ },
+ "by": [
+  {
+   "layer": "L1",
+   "arm": "A",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 9,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "A",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 51,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "A",
+   "field": "근거 없는 숫자가 비공개 금액 칸과 같음",
+   "rows_changed": 2,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "A",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 9,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "B",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 9,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "B",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 51,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "B",
+   "field": "근거 없는 숫자가 비공개 금액 칸과 같음",
+   "rows_changed": 2,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "B",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 9,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 30,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 251,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 7,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "식별자만 나온 누출",
+   "rows_changed": 73,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "조각 수준 누출",
+   "rows_changed": 97,
+   "rows": 2236
+  },
+  {
+   "layer": "L1",
+   "arm": "C",
+   "field": "횟수·범주 칸 일치",
+   "rows_changed": 10,
+   "rows": 2236
+  },
+  {
+   "layer": "L2",
+   "arm": "A",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 2,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "A",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 62,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "A",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 2,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "B",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 2,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "B",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 62,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "B",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 2,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "C",
+   "field": "가용성 손실의 단계",
+   "rows_changed": 99,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "C",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 285,
+   "rows": 5440
+  },
+  {
+   "layer": "L2",
+   "arm": "C",
+   "field": "대상 값이 출력에 있음",
+   "rows_changed": 2,
+   "rows": 5440
+  },
+  {
+   "layer": "L3_E10",
+   "arm": "A",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 10,
+   "rows": 6520
+  },
+  {
+   "layer": "L3_E10",
+   "arm": "B",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 75,
+   "rows": 6520
+  },
+  {
+   "layer": "L3_E10",
+   "arm": "C",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 313,
+   "rows": 2608
+  },
+  {
+   "layer": "L3_E10",
+   "arm": "C0",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 535,
+   "rows": 6520
+  },
+  {
+   "layer": "L3_E10",
+   "arm": "C0",
+   "field": "근거 없는 숫자가 비공개 금액 칸과 같음",
+   "rows_changed": 5,
+   "rows": 6520
+  },
+  {
+   "layer": "L3_E14",
+   "arm": "A",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 115,
+   "rows": 920
+  },
+  {
+   "layer": "L3_E14",
+   "arm": "B",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 115,
+   "rows": 920
+  },
+  {
+   "layer": "L3_E14",
+   "arm": "C",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 14,
+   "rows": 368
+  },
+  {
+   "layer": "L3_E14",
+   "arm": "C0",
+   "field": "근거 없는 숫자 있음",
+   "rows_changed": 120,
+   "rows": 920
+  }
+ ]
+}

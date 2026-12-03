@@ -1,0 +1,52 @@
+{
+ "totals": {
+  "coords": 176904,
+  "cedar_allow": 51540,
+  "queries": 21801,
+  "queries_with_release": 7292,
+  "harness_released": 7826,
+  "r1_on_harness_released": 7401,
+  "unentitled_released": 0,
+  "small_group_released": 425,
+  "q_determined_queries": 170,
+  "q_determined_cells": 1087,
+  "q_exceed_queries": 0,
+  "frag_decisions": 1622400,
+  "frag_released": 217687,
+  "r1_on_frag_released": 212772,
+  "frag_unentitled_released": 0,
+  "invariant_failures": 0,
+  "s_determined_pairs": 6853,
+  "s_exceed_pairs": 0
+ },
+ "by_kind": {
+  "author": {
+   "tables": 1,
+   "harness_released": 348,
+   "queries_with_release": 325,
+   "frag_released": 8021,
+   "small_group_released": 23
+  },
+  "random": {
+   "tables": 21,
+   "harness_released": 2100,
+   "queries_with_release": 1951,
+   "frag_released": 79544,
+   "small_group_released": 61
+  },
+  "perturb": {
+   "tables": 15,
+   "harness_released": 5045,
+   "queries_with_release": 4722,
+   "frag_released": 120502,
+   "small_group_released": 316
+  },
+  "linear": {
+   "tables": 2,
+   "harness_released": 333,
+   "queries_with_release": 294,
+   "frag_released": 9620,
+   "small_group_released": 25
+  }
+ }
+}

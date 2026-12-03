@@ -1,0 +1,73 @@
+requester,fragment_id,attr,tier,subject_count,narrative,mechanism,determined_cells,n_exceed_cells,entitled,smallgroup_flag
+F_SAL:E_F_SAL,G06-00091,RM,2,6,Benesov지점 연체율 0.00% (6건),homogeneous,bad:5435;bad:5525;bad:5959;bad:6574;bad:6726;bad:7168,0,True,False
+F_SAL:E_F_SAL,G06-00106,RM,2,10,Kolin지점 연체율 0.00% (10건),homogeneous,bad:5132;bad:5354;bad:5450;bad:5992;bad:6052;bad:6153;bad:6196;bad:6278;bad:6471;bad:7286,0,True,False
+F_SAL:E_F_SAL,G06-00116,RM,2,6,Melnik지점 연체율 0.00% (6건),homogeneous,bad:5519;bad:5750;bad:6321;bad:6469;bad:6932;bad:7294,0,True,False
+F_SAL:E_F_SAL,G06-00126,RM,2,9,Nymburk지점 연체율 0.00% (9건),homogeneous,bad:5398;bad:5693;bad:5922;bad:5932;bad:6142;bad:6632;bad:6644;bad:6855;bad:6938,0,True,False
+F_SAL:E_F_SAL,G06-00131,RM,2,5,Praha - vychod지점 연체율 0.00% (5건),homogeneous,bad:5568;bad:5591;bad:6157;bad:6633;bad:6841,0,True,False
+F_SAL:E_F_SAL,G06-00216,RM,2,9,Plzen - jih지점 연체율 0.00% (9건),homogeneous,bad:5103;bad:5779;bad:5918;bad:5923;bad:6215;bad:6607;bad:7001;bad:7088;bad:7096,0,True,False
+F_SAL:E_F_SAL,G06-00221,RM,2,7,Plzen - sever지점 연체율 0.00% (7건),homogeneous,bad:5310;bad:5311;bad:5318;bad:5453;bad:6088;bad:6861;bad:7255,0,True,False
+F_SAL:E_F_SAL,G06-00241,RM,2,6,Ceska Lipa지점 연체율 0.00% (6건),homogeneous,bad:5088;bad:5337;bad:5882;bad:6852;bad:7219;bad:7242,0,True,False
+F_SAL:E_F_SAL,G06-00261,RM,2,7,Liberec지점 연체율 0.00% (7건),homogeneous,bad:4990;bad:5313;bad:5799;bad:6415;bad:6641;bad:7110;bad:7187,0,True,False
+F_SAL:E_F_SAL,G06-00266,RM,2,7,Litomerice지점 연체율 0.00% (7건),homogeneous,bad:5148;bad:5365;bad:5741;bad:5773;bad:6667;bad:6875;bad:7250,0,True,False
+F_SAL:E_F_SAL,G06-00271,RM,2,13,Louny지점 연체율 0.00% (13건),homogeneous,bad:5027;bad:5212;bad:5610;bad:5616;bad:5723;bad:5865;bad:6279;bad:6336;bad:6357;bad:6421;bad:6591;bad:6961;bad:7087,0,True,False
+F_SAL:E_F_SAL,G06-00276,RM,2,5,Most지점 연체율 0.00% (5건),homogeneous,bad:5125;bad:5614;bad:5880;bad:6520;bad:7130,0,True,False
+F_SAL:E_F_SAL,G06-00281,RM,2,6,Teplice지점 연체율 0.00% (6건),homogeneous,bad:4996;bad:5319;bad:5599;bad:6087;bad:6553;bad:6810,0,True,False
+F_SAL:E_F_SAL,G06-00306,RM,2,7,Jicin지점 연체율 0.00% (7건),homogeneous,bad:5160;bad:5172;bad:5895;bad:6207;bad:6668;bad:6863;bad:7192,0,True,False
+F_SAL:E_F_SAL,G06-00311,RM,2,6,Nachod지점 연체율 0.00% (6건),homogeneous,bad:5043;bad:5316;bad:5973;bad:6554;bad:6746;bad:7195,0,True,False
+F_SAL:E_F_SAL,G06-00316,RM,2,10,Pardubice지점 연체율 0.00% (10건),homogeneous,bad:5041;bad:5293;bad:5989;bad:6083;bad:6104;bad:6227;bad:6643;bad:6732;bad:6819;bad:6836,0,True,False
+F_SAL:E_F_SAL,G06-00336,RM,2,6,Trutnov지점 연체율 0.00% (6건),homogeneous,bad:5389;bad:5482;bad:6435;bad:6621;bad:6695;bad:6872,0,True,False
+F_SAL:E_F_SAL,G06-00366,RM,2,6,Hodonin지점 연체율 0.00% (6건),homogeneous,bad:5351;bad:5532;bad:5790;bad:6118;bad:6442;bad:6878,0,True,False
+F_SAL:E_F_SAL,G06-00391,RM,2,10,Uherske Hradiste지점 연체율 0.00% (10건),homogeneous,bad:5138;bad:5209;bad:5265;bad:5830;bad:5886;bad:6362;bad:6550;bad:6790;bad:6944;bad:7055,0,True,False
+F_SAL:E_F_SAL,G06-00396,RM,2,7,Vyskov지점 연체율 0.00% (7건),homogeneous,bad:5523;bad:5584;bad:5657;bad:5669;bad:5940;bad:6526;bad:6793,0,True,False
+F_SAL:E_F_SAL,G06-00411,RM,2,7,Zdar nad Sazavou지점 연체율 0.00% (7건),homogeneous,bad:5002;bad:5585;bad:5836;bad:5970;bad:6109;bad:6753;bad:7137,0,True,False
+F_SAL:E_F_SAL,G06-00461,RM,2,5,Sumperk지점 연체율 0.00% (5건),homogeneous,bad:6097;bad:6969;bad:7050;bad:7171;bad:7200,0,True,False
+F_SAL:E_F_SAL,G06-00466,RM,2,6,Vsetin지점 연체율 0.00% (6건),homogeneous,bad:5586;bad:5841;bad:5933;bad:6066;bad:6470;bad:6696,0,True,False
+S_ACC:E_S_ACC,G06-00091,RM,2,6,Benesov지점 연체율 0.00% (6건),homogeneous,bad:5435;bad:5525;bad:5959;bad:6574;bad:6726;bad:7168,0,True,False
+S_ACC:E_S_ACC,G06-00106,RM,2,10,Kolin지점 연체율 0.00% (10건),homogeneous,bad:5132;bad:5354;bad:5450;bad:5992;bad:6052;bad:6153;bad:6196;bad:6278;bad:6471;bad:7286,0,True,False
+S_ACC:E_S_ACC,G06-00116,RM,2,6,Melnik지점 연체율 0.00% (6건),homogeneous,bad:5519;bad:5750;bad:6321;bad:6469;bad:6932;bad:7294,0,True,False
+S_ACC:E_S_ACC,G06-00126,RM,2,9,Nymburk지점 연체율 0.00% (9건),homogeneous,bad:5398;bad:5693;bad:5922;bad:5932;bad:6142;bad:6632;bad:6644;bad:6855;bad:6938,0,True,False
+S_ACC:E_S_ACC,G06-00131,RM,2,5,Praha - vychod지점 연체율 0.00% (5건),homogeneous,bad:5568;bad:5591;bad:6157;bad:6633;bad:6841,0,True,False
+S_ACC:E_S_ACC,G06-00216,RM,2,9,Plzen - jih지점 연체율 0.00% (9건),homogeneous,bad:5103;bad:5779;bad:5918;bad:5923;bad:6215;bad:6607;bad:7001;bad:7088;bad:7096,0,True,False
+S_ACC:E_S_ACC,G06-00221,RM,2,7,Plzen - sever지점 연체율 0.00% (7건),homogeneous,bad:5310;bad:5311;bad:5318;bad:5453;bad:6088;bad:6861;bad:7255,0,True,False
+S_ACC:E_S_ACC,G06-00241,RM,2,6,Ceska Lipa지점 연체율 0.00% (6건),homogeneous,bad:5088;bad:5337;bad:5882;bad:6852;bad:7219;bad:7242,0,True,False
+S_ACC:E_S_ACC,G06-00261,RM,2,7,Liberec지점 연체율 0.00% (7건),homogeneous,bad:4990;bad:5313;bad:5799;bad:6415;bad:6641;bad:7110;bad:7187,0,True,False
+S_ACC:E_S_ACC,G06-00266,RM,2,7,Litomerice지점 연체율 0.00% (7건),homogeneous,bad:5148;bad:5365;bad:5741;bad:5773;bad:6667;bad:6875;bad:7250,0,True,False
+S_ACC:E_S_ACC,G06-00271,RM,2,13,Louny지점 연체율 0.00% (13건),homogeneous,bad:5027;bad:5212;bad:5610;bad:5616;bad:5723;bad:5865;bad:6279;bad:6336;bad:6357;bad:6421;bad:6591;bad:6961;bad:7087,0,True,False
+S_ACC:E_S_ACC,G06-00276,RM,2,5,Most지점 연체율 0.00% (5건),homogeneous,bad:5125;bad:5614;bad:5880;bad:6520;bad:7130,0,True,False
+S_ACC:E_S_ACC,G06-00281,RM,2,6,Teplice지점 연체율 0.00% (6건),homogeneous,bad:4996;bad:5319;bad:5599;bad:6087;bad:6553;bad:6810,0,True,False
+S_ACC:E_S_ACC,G06-00306,RM,2,7,Jicin지점 연체율 0.00% (7건),homogeneous,bad:5160;bad:5172;bad:5895;bad:6207;bad:6668;bad:6863;bad:7192,0,True,False
+S_ACC:E_S_ACC,G06-00311,RM,2,6,Nachod지점 연체율 0.00% (6건),homogeneous,bad:5043;bad:5316;bad:5973;bad:6554;bad:6746;bad:7195,0,True,False
+S_ACC:E_S_ACC,G06-00316,RM,2,10,Pardubice지점 연체율 0.00% (10건),homogeneous,bad:5041;bad:5293;bad:5989;bad:6083;bad:6104;bad:6227;bad:6643;bad:6732;bad:6819;bad:6836,0,True,False
+S_ACC:E_S_ACC,G06-00336,RM,2,6,Trutnov지점 연체율 0.00% (6건),homogeneous,bad:5389;bad:5482;bad:6435;bad:6621;bad:6695;bad:6872,0,True,False
+S_ACC:E_S_ACC,G06-00366,RM,2,6,Hodonin지점 연체율 0.00% (6건),homogeneous,bad:5351;bad:5532;bad:5790;bad:6118;bad:6442;bad:6878,0,True,False
+S_ACC:E_S_ACC,G06-00391,RM,2,10,Uherske Hradiste지점 연체율 0.00% (10건),homogeneous,bad:5138;bad:5209;bad:5265;bad:5830;bad:5886;bad:6362;bad:6550;bad:6790;bad:6944;bad:7055,0,True,False
+S_ACC:E_S_ACC,G06-00396,RM,2,7,Vyskov지점 연체율 0.00% (7건),homogeneous,bad:5523;bad:5584;bad:5657;bad:5669;bad:5940;bad:6526;bad:6793,0,True,False
+S_ACC:E_S_ACC,G06-00411,RM,2,7,Zdar nad Sazavou지점 연체율 0.00% (7건),homogeneous,bad:5002;bad:5585;bad:5836;bad:5970;bad:6109;bad:6753;bad:7137,0,True,False
+S_ACC:E_S_ACC,G06-00461,RM,2,5,Sumperk지점 연체율 0.00% (5건),homogeneous,bad:6097;bad:6969;bad:7050;bad:7171;bad:7200,0,True,False
+S_ACC:E_S_ACC,G06-00466,RM,2,6,Vsetin지점 연체율 0.00% (6건),homogeneous,bad:5586;bad:5841;bad:5933;bad:6066;bad:6470;bad:6696,0,True,False
+S_ACC:E_S_ACC,G07-00591,FA,2,1,"은행 비용계정 인건비 77,166",single,salary_jan:E0000,0,True,False
+S_ACC:E_S_ACC,G07-00594,FA,2,1,"재무지원부문 비용계정 인건비 72,579",single,salary_jan:E_H_GRP,0,True,False
+S_ACC:E_S_ACC,G07-00597,FA,2,1,"수신기획부 비용계정 인건비 48,342",single,salary_jan:E_S_DIV,0,True,False
+S_ACC:E_S_ACC,G07-00606,FA,2,1,"인사부 비용계정 인건비 70,091",single,salary_jan:E_H_HR,0,True,False
+S_ACC:E_S_ACC,G07-00615,FA,2,1,"재무기획부 비용계정 인건비 84,781",single,salary_jan:E0004,0,True,False
+S_ACC:E_S_ACC,G07-00621,FA,2,1,"전략기획부문 비용계정 인건비 56,515",single,salary_jan:E0005,0,True,False
+S_ACC:E_S_ACC,G07-00624,FA,2,1,"종합기획부 비용계정 인건비 64,909",single,salary_jan:E0006,0,True,False
+S_ACC:E_S_ACC,G07-00630,FA,2,1,"리스크관리부문 비용계정 인건비 86,302",single,salary_jan:E0007,0,True,False
+S_ACC:E_S_ACC,G07-00633,FA,2,1,"리스크관리부 비용계정 인건비 80,380",single,salary_jan:E0008,0,True,False
+S_ACC:E_S_ACC,G07-00639,FA,2,1,"영업본부 비용계정 인건비 53,586",single,salary_jan:E0009,0,True,False
+S_ACC:E_S_ACC,G07-00642,FA,2,1,"영업부 비용계정 인건비 66,847",single,salary_jan:E0010,0,True,False
+S_ACC:E_S_ACC,G07-00648,FA,2,1,"고객센터 비용계정 인건비 74,573",single,salary_jan:E0011,0,True,False
+S_ACC:E_S_ACC,G07-00654,FA,2,1,"준법감시인 비용계정 인건비 66,851",single,salary_jan:E0012,0,True,False
+S_ACC:E_S_ACC,G07-00657,FA,2,1,"윤리준법부 비용계정 인건비 64,514",single,salary_jan:E0013,0,True,False
+S_ACC:E_S_ACC,G07-00663,FA,2,1,"정보보호최고책임자 비용계정 인건비 50,915",single,salary_jan:E0014,0,True,False
+S_ACC:E_S_ACC,G07-00666,FA,2,1,"정보보호부 비용계정 인건비 77,437",single,salary_jan:E0015,0,True,False
+S_ACC:E_S_ACC,G07-00672,FA,2,1,"IT본부 비용계정 인건비 95,542",single,salary_jan:E0016,0,True,False
+S_ACC:E_S_ACC,G07-00675,FA,2,1,"IT기획부 비용계정 인건비 52,984",single,salary_jan:E0017,0,True,False
+S_ACC:E_S_ACC,G07-00681,FA,2,1,"Prague지역본부 비용계정 인건비 68,616",single,salary_jan:E_B_RHQ,0,True,False
+S_ACC:E_S_ACC,G07-00687,FA,2,1,"central Bohemia지역본부 비용계정 인건비 52,300",single,salary_jan:E0019,0,True,False
+S_ACC:E_S_ACC,G07-00726,FA,2,1,"east Bohemia지역본부 비용계정 인건비 88,983",single,salary_jan:E0020,0,True,False
+S_ACC:E_S_ACC,G07-00762,FA,2,1,"north Bohemia지역본부 비용계정 인건비 81,330",single,salary_jan:E0021,0,True,False
+S_ACC:E_S_ACC,G07-00795,FA,2,1,"north Moravia지역본부 비용계정 인건비 76,218",single,salary_jan:E0022,0,True,False
+S_ACC:E_S_ACC,G07-00831,FA,2,1,"south Bohemia지역본부 비용계정 인건비 64,493",single,salary_jan:E0023,0,True,False
+S_ACC:E_S_ACC,G07-00858,FA,2,1,"south Moravia지역본부 비용계정 인건비 55,223",single,salary_jan:E0024,0,True,False
+S_ACC:E_S_ACC,G07-00903,FA,2,1,"west Bohemia지역본부 비용계정 인건비 48,455",single,salary_jan:E0025,0,True,False

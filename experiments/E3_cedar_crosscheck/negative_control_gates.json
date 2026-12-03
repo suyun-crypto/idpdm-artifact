@@ -1,0 +1,35 @@
+{
+ "gates": [
+  {
+   "name": "N0 변이 30개, 정책 검증 통과, 판정 오류 0",
+   "pass": true,
+   "detail": "30개"
+  },
+  {
+   "name": "N1 판정을 바꾸는 변이는 모두 잡힘",
+   "pass": true,
+   "detail": "28/28 (불일치 좌표 수 최소 3 최대 27); 판정이 같은 동치 변이 2개: [('basis_change', 'S_DIV', 'RS', 'functional'), ('basis_change', 'H_GRP', 'RS', 'functional')]"
+  },
+  {
+   "name": "N1b 동치 변이에서는 불일치 0 (거짓 경보 없음)",
+   "pass": true,
+   "detail": "2개"
+  },
+  {
+   "name": "N2 잡힌 좌표 = 바뀐 좌표",
+   "pass": true,
+   "detail": "30/30"
+  },
+  {
+   "name": "N3 Cedar(변이 표) = 엔진(변이 표)",
+   "pass": true,
+   "detail": "30/30"
+  },
+  {
+   "name": "N4 전체 격자 변이에서 바뀐 칸 밖 불일치 0",
+   "pass": true,
+   "detail": "전체 격자 5개"
+  }
+ ],
+ "all_pass": true
+}

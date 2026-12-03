@@ -1,0 +1,19 @@
+{
+ "experiment": "E3b_cedar_negative_control",
+ "run_at": "2026-11-14T20:17:37.816450+00:00",
+ "seed": 20261115,
+ "model": null,
+ "inputs": {
+  "spec/findw/policy_cell.csv": "2e35b26904f52e92f4a8a4ac3b8c0ed95601692efeea68409731092b27877506",
+  "spec/findw/policy_rules.json": "283f9262c01f52e655fd21d4519b07e0b25981f67c14b2264599eca2124082ef",
+  "spec/findw/policy_attr.csv": "332f8415678ed831595acb454fc1dc5018f309313f91c9f46b62c9bddafdef62",
+  "spec/findw/policy_clearance.csv": "466b0afab6abf38684222d1d84288985694052ef0835f56556022ed46bc48dd2"
+ },
+ "cedar_binary_sha256": "1d8e8132bb2866fdb21c0a1248fb7eafa2adb1860e832510e83501f83fa738fc",
+ "code": {
+  "baselines/cedar/table_to_cedar.py": "eee592bda99dc8840c11ccaddc55f1dda6691ad34ba59cda847d524d6a68c690",
+  "baselines/cedar/cedar_eval.py": "c0558a1ae033c5839bdeb7209d772c897de267685aed2280ac6eb0ff248fc36c",
+  "engine/decide/core.py": "f48d4f6e28797a7548cbba091dc80982467022ee9faff7f24a61b5b00b784aaf",
+  "engine/decide/policy.py": "7cb44b58fda459d565205bb3420bf9fc18203d0c481cba729574759a80ea651f"
+ }
+}

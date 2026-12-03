@@ -1,0 +1,1357 @@
+{
+ "k": 3,
+ "complete": true,
+ "families": {
+  "chain3": 1323,
+  "chain4": 588,
+  "nonchain3": 1432,
+  "nonchain4": 2097
+ },
+ "rule": "unit determinacy over (PB, 2018-01-01), exact rational RREF",
+ "results": {
+  "literal": {
+   "a_blocked": {
+    "nonchain3": "20/20",
+    "nonchain4": "60/60"
+   },
+   "a_blocked_total": 80,
+   "a_base_exceed_total": 80,
+   "a_exceed_sessions_after_rule": {
+    "chain3": 0,
+    "chain4": 0,
+    "nonchain3": 0,
+    "nonchain4": 0
+   },
+   "b_nonchain": {
+    "sessions": 35290,
+    "pairwise_allowed_aggregates": 74685,
+    "rule_withheld_aggregates": 80,
+    "rule_withheld_sessions": 80,
+    "released_instead_aggregates": 5,
+    "released_instead_sessions": 5,
+    "released_aggregates_without_rule": 74680,
+    "released_aggregates_with_rule": 74605,
+    "withheld_by_type": {
+     "subset": 40,
+     "unit_node": 40
+    },
+    "withheld_single_statement": 0,
+    "by_kind": {
+     "nonchain3": {
+      "sessions": 14320,
+      "pair_allowed": 23560,
+      "rule_withheld": 20,
+      "rule_withheld_sessions": 20,
+      "released_instead": 0,
+      "base_released": 23560,
+      "released": 23540
+     },
+     "nonchain4": {
+      "sessions": 20970,
+      "pair_allowed": 51125,
+      "rule_withheld": 60,
+      "rule_withheld_sessions": 60,
+      "released_instead": 5,
+      "base_released": 51120,
+      "released": 51065
+     }
+    }
+   },
+   "c_chain": {
+    "sessions": 19110,
+    "pairwise_allowed_aggregates": 47870,
+    "rule_withheld_aggregates": 198,
+    "rule_withheld_sessions": 198,
+    "withheld_by_type": {
+     "unit_node": 198
+    },
+    "withheld_single_statement": 198,
+    "by_kind": {
+     "chain3": {
+      "sessions": 13230,
+      "pair_allowed": 30110,
+      "rule_withheld": 178,
+      "rule_withheld_sessions": 178,
+      "released_instead": 0,
+      "base_released": 30110,
+      "released": 29932
+     },
+     "chain4": {
+      "sessions": 5880,
+      "pair_allowed": 17760,
+      "rule_withheld": 20,
+      "rule_withheld_sessions": 20,
+      "released_instead": 0,
+      "base_released": 17760,
+      "released": 17740
+     }
+    }
+   },
+   "d_time_ms": {
+    "n": 54400,
+    "rule_only": {
+     "median": 0.2647,
+     "p95": 0.44480000000000003,
+     "max": 10.7336
+    },
+    "pairwise_plus_rule": {
+     "median": 0.3004,
+     "p95": 0.6426000000000001,
+     "max": 10.8784
+    }
+   }
+  },
+  "exceed": {
+   "a_blocked": {
+    "nonchain3": "20/20",
+    "nonchain4": "60/60"
+   },
+   "a_blocked_total": 80,
+   "a_base_exceed_total": 80,
+   "a_exceed_sessions_after_rule": {
+    "chain3": 0,
+    "chain4": 0,
+    "nonchain3": 0,
+    "nonchain4": 0
+   },
+   "b_nonchain": {
+    "sessions": 35290,
+    "pairwise_allowed_aggregates": 74685,
+    "rule_withheld_aggregates": 80,
+    "rule_withheld_sessions": 80,
+    "released_instead_aggregates": 5,
+    "released_instead_sessions": 5,
+    "released_aggregates_without_rule": 74680,
+    "released_aggregates_with_rule": 74605,
+    "withheld_by_type": {
+     "subset": 40,
+     "unit_node": 40
+    },
+    "withheld_single_statement": 0,
+    "by_kind": {
+     "nonchain3": {
+      "sessions": 14320,
+      "pair_allowed": 23560,
+      "rule_withheld": 20,
+      "rule_withheld_sessions": 20,
+      "released_instead": 0,
+      "base_released": 23560,
+      "released": 23540
+     },
+     "nonchain4": {
+      "sessions": 20970,
+      "pair_allowed": 51125,
+      "rule_withheld": 60,
+      "rule_withheld_sessions": 60,
+      "released_instead": 5,
+      "base_released": 51120,
+      "released": 51065
+     }
+    }
+   },
+   "c_chain": {
+    "sessions": 19110,
+    "pairwise_allowed_aggregates": 47870,
+    "rule_withheld_aggregates": 0,
+    "rule_withheld_sessions": 0,
+    "withheld_by_type": {},
+    "withheld_single_statement": 0,
+    "by_kind": {
+     "chain3": {
+      "sessions": 13230,
+      "pair_allowed": 30110,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released_instead": 0,
+      "base_released": 30110,
+      "released": 30110
+     },
+     "chain4": {
+      "sessions": 5880,
+      "pair_allowed": 17760,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released_instead": 0,
+      "base_released": 17760,
+      "released": 17760
+     }
+    }
+   },
+   "d_time_ms": {
+    "n": 54400,
+    "rule_only": {
+     "median": 0.26449999999999996,
+     "p95": 0.4371,
+     "max": 8.687800000000001
+    },
+    "pairwise_plus_rule": {
+     "median": 0.2961,
+     "p95": 0.6225999999999999,
+     "max": 9.093300000000001
+    }
+   }
+  }
+ },
+ "base_totals": {
+  "chain3": {
+   "all_released": 4910,
+   "exceed_all_released": 0,
+   "exceed_if_all": 2568,
+   "exceed_released_ge3": 0,
+   "exceed_sessions": 0,
+   "exceed_subsets_ge2": 0,
+   "matrix_exceed_sessions": 0,
+   "matrix_judge_mismatch": 0,
+   "released_ge3": 4910,
+   "sessions": 13230,
+   "subsets_released_ge2": 0,
+   "withheld_sessions": 8320
+  },
+  "chain4": {
+   "all_released": 1400,
+   "exceed_all_released": 0,
+   "exceed_if_all": 1896,
+   "exceed_released_ge3": 0,
+   "exceed_sessions": 0,
+   "exceed_subsets_ge2": 0,
+   "matrix_exceed_sessions": 0,
+   "matrix_judge_mismatch": 0,
+   "released_ge3": 4600,
+   "sessions": 5880,
+   "subsets_released_ge2": 0,
+   "withheld_sessions": 4480
+  },
+  "nonchain3": {
+   "all_released": 3210,
+   "exceed_all_released": 20,
+   "exceed_if_all": 2872,
+   "exceed_released_ge3": 20,
+   "exceed_sessions": 20,
+   "exceed_subsets_ge2": 20,
+   "matrix_exceed_sessions": 20,
+   "matrix_judge_mismatch": 0,
+   "released_ge3": 3210,
+   "sessions": 14320,
+   "subsets_released_ge2": 4170,
+   "withheld_sessions": 11110
+  },
+  "nonchain4": {
+   "all_released": 3690,
+   "exceed_all_released": 40,
+   "exceed_if_all": 5376,
+   "exceed_released_ge3": 60,
+   "exceed_sessions": 60,
+   "exceed_subsets_ge2": 60,
+   "matrix_exceed_sessions": 60,
+   "matrix_judge_mismatch": 0,
+   "released_ge3": 9650,
+   "sessions": 20970,
+   "subsets_released_ge2": 6960,
+   "withheld_sessions": 17280
+  }
+ },
+ "rule_totals": {
+  "literal": {
+   "chain3": {
+    "base_released": 30110,
+    "blocked_of_base_exceed": 0,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 30110,
+    "released": 29932,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 178,
+    "rule_withheld_sessions": 178,
+    "sessions": 13230,
+    "withheld_single": 178,
+    "wt:unit_node": 178
+   },
+   "chain4": {
+    "base_released": 17760,
+    "blocked_of_base_exceed": 0,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 17760,
+    "released": 17740,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 20,
+    "rule_withheld_sessions": 20,
+    "sessions": 5880,
+    "withheld_single": 20,
+    "wt:unit_node": 20
+   },
+   "nonchain3": {
+    "base_released": 23560,
+    "blocked_of_base_exceed": 20,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 23560,
+    "released": 23540,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 20,
+    "rule_withheld_sessions": 20,
+    "sessions": 14320,
+    "withheld_single": 0,
+    "wt:subset": 10,
+    "wt:unit_node": 10
+   },
+   "nonchain4": {
+    "base_released": 51120,
+    "blocked_of_base_exceed": 60,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 51125,
+    "released": 51065,
+    "released_instead": 5,
+    "released_instead_sessions": 5,
+    "rule_withheld": 60,
+    "rule_withheld_sessions": 60,
+    "sessions": 20970,
+    "withheld_single": 0,
+    "wt:subset": 30,
+    "wt:unit_node": 30
+   }
+  },
+  "exceed": {
+   "chain3": {
+    "base_released": 30110,
+    "blocked_of_base_exceed": 0,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 30110,
+    "released": 30110,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 0,
+    "rule_withheld_sessions": 0,
+    "sessions": 13230
+   },
+   "chain4": {
+    "base_released": 17760,
+    "blocked_of_base_exceed": 0,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 17760,
+    "released": 17760,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 0,
+    "rule_withheld_sessions": 0,
+    "sessions": 5880
+   },
+   "nonchain3": {
+    "base_released": 23560,
+    "blocked_of_base_exceed": 20,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 23560,
+    "released": 23540,
+    "released_instead": 0,
+    "released_instead_sessions": 0,
+    "rule_withheld": 20,
+    "rule_withheld_sessions": 20,
+    "sessions": 14320,
+    "withheld_single": 0,
+    "wt:subset": 10,
+    "wt:unit_node": 10
+   },
+   "nonchain4": {
+    "base_released": 51120,
+    "blocked_of_base_exceed": 60,
+    "exceed_sessions": 0,
+    "matrix_unit_left": 0,
+    "pair_allowed": 51125,
+    "released": 51065,
+    "released_instead": 5,
+    "released_instead_sessions": 5,
+    "rule_withheld": 60,
+    "rule_withheld_sessions": 60,
+    "sessions": 20970,
+    "withheld_single": 0,
+    "wt:subset": 30,
+    "wt:unit_node": 30
+   }
+  }
+ },
+ "by_requester": [
+  {
+   "requester": "S_ACC:E_S_ACC",
+   "known_cells": {
+    "fragments": 441,
+    "subjects": 595,
+    "known": [
+     "E_S_ACC"
+    ],
+    "authorized_cells": 26
+   },
+   "base": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4,
+     "matrix_exceed_sessions": 4,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12,
+     "matrix_exceed_sessions": 12,
+     "matrix_judge_mismatch": 0
+    }
+   },
+   "rule": {
+    "literal": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 36,
+      "rule_withheld_sessions": 36,
+      "released": 5986,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 36,
+      "withheld_single": 36
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 3548,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 4,
+      "withheld_single": 4
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    },
+    "exceed": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 6022,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 3552,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    }
+   }
+  },
+  {
+   "requester": "B_BR:E_B_BR",
+   "known_cells": {
+    "fragments": 441,
+    "subjects": 595,
+    "known": [
+     "E_B_BR"
+    ],
+    "authorized_cells": 26
+   },
+   "base": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 522,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 602,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4,
+     "matrix_exceed_sessions": 4,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1104,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12,
+     "matrix_exceed_sessions": 12,
+     "matrix_judge_mismatch": 0
+    }
+   },
+   "rule": {
+    "literal": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 36,
+      "rule_withheld_sessions": 36,
+      "released": 5986,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 36,
+      "withheld_single": 36
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 3548,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 4,
+      "withheld_single": 4
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    },
+    "exceed": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 6022,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 3552,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    }
+   }
+  },
+  {
+   "requester": "B_RHQ:E_B_RHQ",
+   "known_cells": {
+    "fragments": 441,
+    "subjects": 595,
+    "known": [
+     "E_B_RHQ"
+    ],
+    "authorized_cells": 25
+   },
+   "base": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4,
+     "matrix_exceed_sessions": 4,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12,
+     "matrix_exceed_sessions": 12,
+     "matrix_judge_mismatch": 0
+    }
+   },
+   "rule": {
+    "literal": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 36,
+      "rule_withheld_sessions": 36,
+      "released": 5986,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 36,
+      "withheld_single": 36
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 3548,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 4,
+      "withheld_single": 4
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    },
+    "exceed": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 6022,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 3552,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    }
+   }
+  },
+  {
+   "requester": "F_SEC:E_F_SEC",
+   "known_cells": {
+    "fragments": 441,
+    "subjects": 595,
+    "known": [
+     "E_F_SEC"
+    ],
+    "authorized_cells": 26
+   },
+   "base": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 504,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 376,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 554,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4,
+     "matrix_exceed_sessions": 4,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1050,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12,
+     "matrix_exceed_sessions": 12,
+     "matrix_judge_mismatch": 0
+    }
+   },
+   "rule": {
+    "literal": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 36,
+      "rule_withheld_sessions": 36,
+      "released": 5986,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 36,
+      "withheld_single": 36
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 3548,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 4,
+      "withheld_single": 4
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    },
+    "exceed": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 6022,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 3552,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    }
+   }
+  },
+  {
+   "requester": "H_GRP:E_H_GRP",
+   "known_cells": {
+    "fragments": 441,
+    "subjects": 595,
+    "known": [
+     "E_H_GRP"
+    ],
+    "authorized_cells": 25
+   },
+   "base": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0,
+     "matrix_exceed_sessions": 0,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4,
+     "matrix_exceed_sessions": 4,
+     "matrix_judge_mismatch": 0
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12,
+     "matrix_exceed_sessions": 12,
+     "matrix_judge_mismatch": 0
+    }
+   },
+   "rule": {
+    "literal": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 34,
+      "rule_withheld_sessions": 34,
+      "released": 5988,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 34,
+      "withheld_single": 34
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 3548,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 4,
+      "withheld_single": 4
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    },
+    "exceed": {
+     "chain3": {
+      "sessions": 2646,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 6022,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 6022,
+      "base_released": 6022,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "chain4": {
+      "sessions": 1176,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 0,
+      "matrix_unit_left": 0,
+      "pair_allowed": 3552,
+      "rule_withheld": 0,
+      "rule_withheld_sessions": 0,
+      "released": 3552,
+      "base_released": 3552,
+      "released_instead": 0,
+      "released_instead_sessions": 0
+     },
+     "nonchain3": {
+      "sessions": 2864,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 4,
+      "matrix_unit_left": 0,
+      "pair_allowed": 4712,
+      "rule_withheld": 4,
+      "rule_withheld_sessions": 4,
+      "released": 4708,
+      "base_released": 4712,
+      "released_instead": 0,
+      "released_instead_sessions": 0,
+      "wt:unit_node": 2,
+      "withheld_single": 0,
+      "wt:subset": 2
+     },
+     "nonchain4": {
+      "sessions": 4194,
+      "exceed_sessions": 0,
+      "blocked_of_base_exceed": 12,
+      "matrix_unit_left": 0,
+      "pair_allowed": 10225,
+      "rule_withheld": 12,
+      "rule_withheld_sessions": 12,
+      "released": 10213,
+      "base_released": 10224,
+      "released_instead": 1,
+      "released_instead_sessions": 1,
+      "wt:unit_node": 6,
+      "withheld_single": 0,
+      "wt:subset": 6
+     }
+    }
+   }
+  }
+ ],
+ "base_exceed_examples": 80
+}

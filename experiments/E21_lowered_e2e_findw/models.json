@@ -1,0 +1,6 @@
+{
+ "_note": "2026-11-16 시범 호출(pilot_results.json)로 확인한 두 회사의 가장 작은 모델. 두 모델 모두 temperature 를 받지 않아 보내지 않는다(temperature: null). 본 실행 동안 고정한다.",
+ "anthropic": {"model": "claude-haiku-5-5", "temperature": null},
+ "openai": {"model": "gpt-6-luna", "temperature": null},
+ "max_tokens": {"parser": 2000, "gen": 1000}
+}

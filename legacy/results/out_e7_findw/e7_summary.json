@@ -1,0 +1,39 @@
+{
+  "n_coords": 4536,
+  "grid": "14 x 12 x 3 x 3 x 3",
+  "grant_cells": 85,
+  "oracle": {
+    "permit": 1458,
+    "deny": 3078
+  },
+  "engine_vs_oracle": {
+    "agree": 4536,
+    "of": 4536,
+    "leak": 0,
+    "over_restriction": 0
+  },
+  "abac_restr": {
+    "leak": 558,
+    "of": 3078,
+    "pct": 18.1,
+    "decomposition": {
+      "hierarchy-row": 144,
+      "ownership-row": 414
+    },
+    "over_restriction": 0
+  },
+  "abac_perm": {
+    "leak": 837,
+    "of": 3078,
+    "pct": 27.2,
+    "over_restriction": 0
+  },
+  "gates": {
+    "G1 n_coords": true,
+    "G2 oracle permit/deny": true,
+    "G3 engine == oracle": true,
+    "G4 abac_restr leak": true,
+    "G5 abac_perm leak": true,
+    "G6 over-restriction 0": true
+  }
+}

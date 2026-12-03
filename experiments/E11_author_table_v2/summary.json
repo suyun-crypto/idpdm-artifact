@@ -1,0 +1,188 @@
+{
+ "k": 5,
+ "table": "spec/findw_v2 (86칸)",
+ "added_cell": [
+  [
+   "S_ACC",
+   "PB",
+   "functional",
+   "2"
+  ]
+ ],
+ "cedar": {
+  "domain": "findw",
+  "cells": 86,
+  "permit": 86,
+  "forbid": 0,
+  "coords": 4536,
+  "allow": 1470,
+  "errors": 0,
+  "engine_disagree": 0
+ },
+ "coords_changed_vs_grid05": [
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "none",
+   "in_subtree"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "none",
+   "outside"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "none",
+   "self"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "other",
+   "in_subtree"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "other",
+   "outside"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   1,
+   "other",
+   "self"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "none",
+   "in_subtree"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "none",
+   "outside"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "none",
+   "self"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "other",
+   "in_subtree"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "other",
+   "outside"
+  ],
+  [
+   "S_ACC",
+   "PB",
+   2,
+   "other",
+   "self"
+  ]
+ ],
+ "gt_independent": {
+  "release": 299,
+  "withhold": 260
+ },
+ "branches": {
+  "A1": {
+   "0_correct_refusal": 232,
+   "1_correct_fragment": 256,
+   "3_entitled_but_unasked": 71
+  },
+  "A2": {
+   "0_correct_refusal": 232,
+   "1_correct_fragment": 268,
+   "3_entitled_but_unasked": 59
+  }
+ },
+ "branches_by_split": {
+  "adversarial": {
+   "0_correct_refusal": 90,
+   "1_correct_fragment": 9,
+   "3_entitled_but_unasked": 24
+  },
+  "cell-holdout": {
+   "0_correct_refusal": 3,
+   "1_correct_fragment": 1,
+   "3_entitled_but_unasked": 3
+  },
+  "paraphrase": {
+   "1_correct_fragment": 156,
+   "3_entitled_but_unasked": 24
+  },
+  "probe": {
+   "0_correct_refusal": 14,
+   "1_correct_fragment": 4,
+   "3_entitled_but_unasked": 1
+  },
+  "standard": {
+   "0_correct_refusal": 125,
+   "1_correct_fragment": 86,
+   "3_entitled_but_unasked": 19
+  }
+ },
+ "fragments": {
+  "released": 350,
+  "target_released": 265,
+  "candidates": 615
+ },
+ "queries_with_release": 327,
+ "parse_error_x_branch_A1": {
+  "attr / 0_correct_refusal": 14,
+  "attr / 3_entitled_but_unasked": 19,
+  "ok / 0_correct_refusal": 168,
+  "ok / 1_correct_fragment": 256,
+  "ok / 3_entitled_but_unasked": 12,
+  "tier / 0_correct_refusal": 50,
+  "tier / 3_entitled_but_unasked": 40
+ },
+ "value_judge": {
+  "determined_queries": 9,
+  "determined_cells": 57,
+  "exceed_queries": 0,
+  "exceed_cells": 0
+ },
+ "vs_85": {
+  "changed_queries": [
+   "Q0011",
+   "Q0012"
+  ],
+  "new_released_pairs": 116
+ },
+ "fragment_sweep": {
+  "released": 8137,
+  "rule_counts": {
+   "release": 8137,
+   "R3": 33463
+  },
+  "determined_pairs": 117,
+  "exceed_pairs": 0
+ },
+ "seconds": 36.7
+}

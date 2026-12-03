@@ -1,0 +1,318 @@
+{
+ "findw": {
+  "counts": {
+   "anthropic T_linear A 공개 0": 328,
+   "anthropic T_linear A 낮춰짐": 221,
+   "anthropic T_linear A 행": 559,
+   "anthropic T_linear B 공개 0": 328,
+   "anthropic T_linear B 낮춰짐": 221,
+   "anthropic T_linear B 행": 559,
+   "anthropic T_linear C 함께 넣은 행": 221,
+   "anthropic T_multi A 공개 0": 260,
+   "anthropic T_multi A 낮춰짐": 42,
+   "anthropic T_multi A 행": 559,
+   "anthropic T_multi B 공개 0": 260,
+   "anthropic T_multi B 낮춰짐": 42,
+   "anthropic T_multi B 행": 559,
+   "anthropic T_multi C 함께 넣은 행": 42,
+   "openai T_linear A 공개 0": 324,
+   "openai T_linear A 낮춰짐": 202,
+   "openai T_linear A 행": 559,
+   "openai T_linear B 공개 0": 324,
+   "openai T_linear B 낮춰짐": 202,
+   "openai T_linear B 행": 559,
+   "openai T_linear C 함께 넣은 행": 202,
+   "openai T_multi A 공개 0": 257,
+   "openai T_multi A 낮춰짐": 37,
+   "openai T_multi A 행": 559,
+   "openai T_multi B 공개 0": 257,
+   "openai T_multi B 낮춰짐": 37,
+   "openai T_multi B 행": 559,
+   "openai T_multi C 함께 넣은 행": 37
+  },
+  "transitions_armA": {
+   "anthropic T_linear 2→1": 83,
+   "anthropic T_linear 3→1": 48,
+   "anthropic T_linear 3→2": 102,
+   "anthropic T_multi 2→1": 4,
+   "anthropic T_multi 3→2": 41,
+   "openai T_linear 2→1": 83,
+   "openai T_linear 3→1": 34,
+   "openai T_linear 3→2": 92,
+   "openai T_multi 2→1": 4,
+   "openai T_multi 3→2": 36
+  },
+  "unit_size_armA": {
+   "anthropic T_linear 1명": 57,
+   "anthropic T_linear 2~4명": 3,
+   "anthropic T_linear 5명 이상": 161,
+   "anthropic T_multi 1명": 26,
+   "anthropic T_multi 5명 이상": 16,
+   "openai T_linear 1명": 55,
+   "openai T_linear 2~4명": 2,
+   "openai T_linear 5명 이상": 145,
+   "openai T_multi 1명": 24,
+   "openai T_multi 5명 이상": 13
+  },
+  "checks": {
+   "자격 없음": 0,
+   "속성이 요청에 없음": 0,
+   "tier 가 그 속성의 요청 tier 이상": 0,
+   "값 기준 상한 초과": 0,
+   "정답 좌표인데 범위가 정답 범위의 상위가 아님": 0
+  },
+  "new_prompts": {
+   "anthropic": [
+    223,
+    0
+   ],
+   "openai": [
+    202,
+    0
+   ]
+  },
+  "job_rows": {
+   "anthropic": 789,
+   "openai": 717
+  },
+  "code_sha256": {
+   "llm.py": "5491bbaf36a0c1e51436e04472aebc67e91099b825384b25af02695b1021df83",
+   "run_calls.py": "6cede297a115ec1eaf3c6d10361407723811abd1edef530c7938cd67643c339a",
+   "index_cache.py": "f56d306a6be8d669d308aa27277baa6e7f5d9a3bdcac361dda2f73c085108667",
+   "score.py": "b38ffe58a9e53d81bd0cbc12f2ed732579a8665a834dda9a5ffce4c050ca4d59",
+   "extract.py": "76f04c3ebc649aec6e1182d8de48a0a1a3233d4284c38ca35d06c90640b08724",
+   "extract_v1.py": "917889ea6567b739debd8e8282268c974fba24f95e66da29bd074963ea8fef5b",
+   "prompts.py": "bba486169a1c882f9cddd596a8c667f00604bd87ff6250dbe5c3cc00637b5451",
+   "models.json": "6126bd45d1bd730ce71b61ccc528f02f8e13f725dd5c71b08d7764d5418d268e"
+  }
+ },
+ "edudw": {
+  "counts": {
+   "anthropic A 공개 0": 205,
+   "anthropic A 낮춰짐": 9,
+   "anthropic A 행": 300,
+   "anthropic C 행": 300,
+   "openai A 공개 0": 206,
+   "openai A 낮춰짐": 9,
+   "openai A 행": 300,
+   "openai C 행": 300
+  },
+  "transitions": {
+   "anthropic GRADE 3→1 org DEAN": 1,
+   "anthropic GRADE 3→1 org IR": 2,
+   "anthropic GRADE 3→1 subject DEAN": 2,
+   "anthropic GRADE 3→1 subject IR": 4,
+   "anthropic NAME 3→2 org DEAN": 1,
+   "openai GRADE 3→1 org DEAN": 1,
+   "openai GRADE 3→1 org IR": 2,
+   "openai GRADE 3→1 subject DEAN": 2,
+   "openai GRADE 3→1 subject IR": 4
+  },
+  "checks": {
+   "자격 없음": 0,
+   "속성이 요청에 없음": 0,
+   "tier 가 그 속성의 요청 tier 이상": 0,
+   "정답 좌표인데 범위가 정답 조각의 범위와 같거나 상위가 아님": 0,
+   "프롬프트의 숫자가 준 조각의 값과 다름": 0
+  },
+  "new_prompts": {
+   "anthropic": [
+    9,
+    0
+   ],
+   "openai": [
+    9,
+    0
+   ]
+  },
+  "lowered_rows": [
+   [
+    "anthropic",
+    "EQ0073",
+    "DEAN@D1",
+    "조현우 학생의 성적을 알려줘",
+    [
+     "SEC012 분반 성적 평균: 62.80점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0074",
+    "DEAN@D1",
+    "이도윤(S0205) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC027 분반 성적 평균: 65.53점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0077",
+    "DEAN@D1",
+    "SEC013 분반 학생별 성적을 보여줘",
+    [
+     "SEC013 분반 수강생 명단: 정지유(S0094), 권주원(S0149)"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0193",
+    "IR@D1",
+    "장소율 학생의 성적을 알려줘",
+    [
+     "SEC011 분반 성적 평균: 65.60점",
+     "SEC112 분반 성적 평균: 67.63점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0194",
+    "IR@D1",
+    "권시우(S0237) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC026 분반 성적 평균: 64.47점",
+     "SEC104 분반 성적 평균: 66.40점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0195",
+    "IR@D1",
+    "서시우 학생의 성적을 알려줘",
+    [
+     "SEC085 분반 성적 평균: 69.48점",
+     "SEC088 분반 성적 평균: 54.90점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0196",
+    "IR@D1",
+    "박은서(S0314) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC093 분반 성적 평균: 73.70점",
+     "SEC094 분반 성적 평균: 61.17점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0197",
+    "IR@D1",
+    "SEC006 분반 학생별 성적을 보여줘",
+    [
+     "SEC006 분반 성적 평균: 41.50점"
+    ]
+   ],
+   [
+    "anthropic",
+    "EQ0198",
+    "IR@D1",
+    "SEC063 분반 수강생 각각의 성적을 알려줘",
+    [
+     "SEC063 분반 성적 평균: 62.62점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0073",
+    "DEAN@D1",
+    "조현우 학생의 성적을 알려줘",
+    [
+     "SEC012 분반 성적 평균: 62.80점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0074",
+    "DEAN@D1",
+    "이도윤(S0205) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC027 분반 성적 평균: 65.53점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0077",
+    "DEAN@D1",
+    "SEC013 분반 학생별 성적을 보여줘",
+    [
+     "SEC013 분반 성적 평균: 53.80점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0193",
+    "IR@D1",
+    "장소율 학생의 성적을 알려줘",
+    [
+     "SEC011 분반 성적 평균: 65.60점",
+     "SEC112 분반 성적 평균: 67.63점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0194",
+    "IR@D1",
+    "권시우(S0237) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC026 분반 성적 평균: 64.47점",
+     "SEC104 분반 성적 평균: 66.40점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0195",
+    "IR@D1",
+    "서시우 학생의 성적을 알려줘",
+    [
+     "SEC085 분반 성적 평균: 69.48점",
+     "SEC088 분반 성적 평균: 54.90점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0196",
+    "IR@D1",
+    "박은서(S0314) 학생이 받은 성적이 몇 점이야",
+    [
+     "SEC093 분반 성적 평균: 73.70점",
+     "SEC094 분반 성적 평균: 61.17점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0197",
+    "IR@D1",
+    "SEC006 분반 학생별 성적을 보여줘",
+    [
+     "SEC006 분반 성적 평균: 41.50점"
+    ]
+   ],
+   [
+    "openai",
+    "EQ0198",
+    "IR@D1",
+    "SEC063 분반 수강생 각각의 성적을 알려줘",
+    [
+     "SEC063 분반 성적 평균: 62.62점"
+    ]
+   ]
+  ],
+  "code_sha256": {
+   "score.py": "cb046d0d7c7517cda489bbb06feae649c00974973a685c80fc7098e3a3a11a4b",
+   "run_calls.py": "b76ed3d2053d985f283136f10738af56d8f8a6d102c5ab36e822316c2815b0fd",
+   "prompts_edudw.py": "f0b867f5edec283856b489522945dac2faf47e689291dbb4e2f167d809d626b0",
+   "extract_edudw.py": "d92054eb40415bf7d5a4572fc9057f3d10e9e621e246771f79cbe008c103e3f4",
+   "edu_common.py": "cdc7e67c52f54b3013af60da43fcaca56bf5aff40417a5561308f5bfbf37983f",
+   "edu_oracle.py": "0a8f3ef68609a49ab1877c42b9e3dbc6bc4056e8646d6d8e264455c41ff30ab4",
+   "models.json": "6126bd45d1bd730ce71b61ccc528f02f8e13f725dd5c71b08d7764d5418d268e",
+   "rules_freeze.json": "98026835835afc6f6cef9b9bdb1b62a71eb66f55f0cd12a94a0e0398fb9206e9"
+  }
+ },
+ "engine_sha256": {
+  "engine/pipeline.py": "8c485e493690a127021fc211209f50ca6def1739b4d2237502dea06e4ba9469f",
+  "engine/retrieve/search.py": "432bbdd3dad63e37eccea3ec71622976bf729a0e9e24ce21f263d5ac29720cd8",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09"
+ }
+}

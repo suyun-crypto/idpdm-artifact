@@ -1,0 +1,50 @@
+{
+ "experiment": "E0_engine_unified",
+ "run_at": "2026-11-16T06:50:22.111614+00:00",
+ "seed": null,
+ "model": null,
+ "k": {
+  "findw": 5,
+  "edudw": [
+   2,
+   3,
+   5
+  ]
+ },
+ "inputs": {
+  "spec/findw": {
+   "policy_cell.csv": "2e35b26904f52e92f4a8a4ac3b8c0ed95601692efeea68409731092b27877506",
+   "policy_attr.csv": "332f8415678ed831595acb454fc1dc5018f309313f91c9f46b62c9bddafdef62",
+   "policy_rules.json": "1a27050f0423c8e84e6c1f2f8478f5a927ffed051e437138356c7ca6ea9ceb92",
+   "policy_clearance.csv": "466b0afab6abf38684222d1d84288985694052ef0835f56556022ed46bc48dd2"
+  },
+  "legacy/results/out_e7_findw/bl_full_grid.csv": "8d1bfde5294e3c8087ba98129b03dc570632e97348f0b650e2a9e436622d024f",
+  "spec/edudw": {
+   "policy_cell.csv": "c835b8431838faddc39b14f2aa0c7ef1475da03b1759b54e552570363c0caae3",
+   "policy_attr.csv": "8b4ad232a6fbb924edbcbc56687de0210c23e9804aeda05e9691fa57cb4f6746",
+   "policy_rules.json": "25d4bdc8298fa9f7e42629288c833f82b5a60c3af0385f87384ed53a0130d9ff"
+  },
+  "legacy/results/edu/out_e7/bl_full_grid.csv": "bff72584b1770df69f16d0afc12a09ded981094f8db846ea7d8a70658fd87291",
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "legacy/results/out06/cl_eval_runs.csv": "db6af23822feab3b023819fb70764a40045ed96281dc3a92e5b93524ce5d48c5",
+  "data/edudw/students.csv": "888a13000e0e978e229c21b7a507c958a8cdccd6d2dfaa7a6d0b15ef51cfe7a7",
+  "data/edudw/sections.csv": "442bb7652b84af925e50d824a615788b5fda82bc53e5debd7fa1884d320cc773",
+  "data/edudw/fragments.csv": "6f0e96e44fcdaf13251de9285aae6e6bd930a20021e1a052a171440051fcb661",
+  "legacy/results/edu/out_p4/closure_enum.csv": "e5d1487347a4c89cecc2f9bdb55c4a239c402aaab6f954c764994faf6ce7e1f5"
+ },
+ "code": {
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "9f73f76a4efff6b04260fb4fe7f20860c8f25fbc7e4883ae1bc2d7dfdfc4d89f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "844bf46de1c0354ad1b126364a48fb1abafbfcf99be0d93f73d3b82626e5fd45",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "f62b8da97eb13a4d73a0e5ac07e75f2d945ea19abb9f6225608e94a81ceb9a68"
+ },
+ "versions": {
+  "python": "3.12.15",
+  "duckdb": "1.1.3"
+ }
+}

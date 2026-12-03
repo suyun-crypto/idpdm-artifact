@@ -1,0 +1,26 @@
+{
+ "seed": 20261117,
+ "aggregate_equal_to_some_record": 32,
+ "aggregate_duplicates": 4,
+ "aggregate_equal_to_some_record_after_rounding_to_1_decimal": 99,
+ "students": 400,
+ "names_distinct": 400,
+ "status": {
+  "재학": 327,
+  "휴학": 73
+ },
+ "record_values": 563,
+ "record_values_distinct": true,
+ "aggregate_values": 120,
+ "grade_min": 35.1,
+ "grade_max": 99.9,
+ "inputs": {
+  "students.csv": "888a13000e0e978e229c21b7a507c958a8cdccd6d2dfaa7a6d0b15ef51cfe7a7",
+  "sections.csv": "442bb7652b84af925e50d824a615788b5fda82bc53e5debd7fa1884d320cc773",
+  "fragments.csv": "6f0e96e44fcdaf13251de9285aae6e6bd930a20021e1a052a171440051fcb661"
+ },
+ "outputs": {
+  "students_content_v1.csv": "e7510eed6e5907b019bef3142566eb46471d76f34f18be63fbd6baff5fa5bc8e",
+  "fragments_content_v1.csv": "00b373449930d3d9ac188d8849936ad420f5f02cfce39052422a3c010d1affbd"
+ }
+}

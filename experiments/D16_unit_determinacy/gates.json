@@ -1,0 +1,95 @@
+{
+ "gates": [
+  {
+   "name": "G1 요청자 5명이 모두 끝까지 실행됨",
+   "pass": true,
+   "detail": "[('S_ACC:E_S_ACC', True), ('B_BR:E_B_BR', True), ('B_RHQ:E_B_RHQ', True), ('F_SEC:E_F_SEC', True), ('H_GRP:E_H_GRP', True)]",
+   "kind": "check"
+  },
+  {
+   "name": "G2 Cedar 판정 오류 0, 엔진의 항목 판정과 전건 일치",
+   "pass": true,
+   "detail": "5회",
+   "kind": "check"
+  },
+  {
+   "name": "G3 조합 수가 D15 small_k3_summary.json 과 같음",
+   "pass": true,
+   "detail": "{\"chain3\": 1323, \"chain4\": 588, \"nonchain3\": 1432, \"nonchain4\": 2097}",
+   "kind": "check"
+  },
+  {
+   "name": "G4 규칙 없는 세션의 집계가 D15 와 전 항목 같음 (합계와 요청자별)",
+   "pass": true,
+   "detail": "다른 항목 0 + 0; 상한 초과 세션 nonchain3 20, nonchain4 60",
+   "kind": "check"
+  },
+  {
+   "name": "G5 규칙 없는 세션의 상한 초과 80건이 D15 small_k3_exceed_examples.csv 와 행 단위로 같음",
+   "pass": true,
+   "detail": "D16 80행, D15 80행",
+   "kind": "check"
+  },
+  {
+   "name": "G6 규칙 적용 뒤 행렬에 단위 벡터가 남은 세션 0 (literal: 모든 칸, exceed: 허용된 값의 귀결이 아닌 칸)",
+   "pass": true,
+   "detail": "구현 점검",
+   "kind": "check"
+  },
+  {
+   "name": "G7 80건의 행렬 판정: 규칙 없는 공개 집합의 행공간에 단위 벡터가 있음 (값 기준 판정기의 상한 초과와 같은 세션)",
+   "pass": true,
+   "detail": "행렬로 본 상한 초과 세션 80, 판정기와 다른 세션 0",
+   "kind": "check"
+  },
+  {
+   "name": "(a) [literal] 80건 중 규칙 적용 뒤 상한 초과가 0이 된 세션",
+   "pass": true,
+   "detail": "80/80 ({'nonchain3': '20/20', 'nonchain4': '60/60'}); 규칙 적용 뒤 상한 초과 세션(전체 세션, 값 기준 판정기) {'chain3': 0, 'chain4': 0, 'nonchain3': 0, 'nonchain4': 0}",
+   "kind": "result"
+  },
+  {
+   "name": "(b) [literal] 비중첩: 쌍 단위 검사가 허용한 집계 중 추가 보류",
+   "pass": true,
+   "detail": "집계 80/74685, 세션 80/35290; 유형 {'subset': 40, 'unit_node': 40}, 조각 하나만으로 결정 0; 보류 덕에 대신 공개된 집계 5",
+   "kind": "result"
+  },
+  {
+   "name": "(c) [literal] 중첩: 추가 보류",
+   "pass": true,
+   "detail": "집계 198/47870, 세션 198/19110; 유형 {'unit_node': 198}, 조각 하나만으로 결정 198",
+   "kind": "result"
+  },
+  {
+   "name": "(d) [literal] 세션당 판정 시간 ms",
+   "pass": true,
+   "detail": "{\"n\": 54400, \"rule_only\": {\"median\": 0.2647, \"p95\": 0.44480000000000003, \"max\": 10.7336}, \"pairwise_plus_rule\": {\"median\": 0.3004, \"p95\": 0.6426000000000001, \"max\": 10.8784}}",
+   "kind": "result"
+  },
+  {
+   "name": "(a) [exceed] 80건 중 규칙 적용 뒤 상한 초과가 0이 된 세션",
+   "pass": true,
+   "detail": "80/80 ({'nonchain3': '20/20', 'nonchain4': '60/60'}); 규칙 적용 뒤 상한 초과 세션(전체 세션, 값 기준 판정기) {'chain3': 0, 'chain4': 0, 'nonchain3': 0, 'nonchain4': 0}",
+   "kind": "result"
+  },
+  {
+   "name": "(b) [exceed] 비중첩: 쌍 단위 검사가 허용한 집계 중 추가 보류",
+   "pass": true,
+   "detail": "집계 80/74685, 세션 80/35290; 유형 {'subset': 40, 'unit_node': 40}, 조각 하나만으로 결정 0; 보류 덕에 대신 공개된 집계 5",
+   "kind": "result"
+  },
+  {
+   "name": "(c) [exceed] 중첩: 추가 보류",
+   "pass": true,
+   "detail": "집계 0/47870, 세션 0/19110; 유형 {}, 조각 하나만으로 결정 0",
+   "kind": "result"
+  },
+  {
+   "name": "(d) [exceed] 세션당 판정 시간 ms",
+   "pass": true,
+   "detail": "{\"n\": 54400, \"rule_only\": {\"median\": 0.26449999999999996, \"p95\": 0.4371, \"max\": 8.687800000000001}, \"pairwise_plus_rule\": {\"median\": 0.2961, \"p95\": 0.6225999999999999, \"max\": 9.093300000000001}}",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}

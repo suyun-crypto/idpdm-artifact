@@ -1,0 +1,32 @@
+{
+ "experiment": "E9_bird_acl",
+ "run_at": "2026-11-16T06:50:57.924066+00:00",
+ "seed": 20261116,
+ "seed_use": "대조 실험의 변이 30개 선택",
+ "model": null,
+ "source": "https://github.com/klisura-code/LLM-Access-Control-Datasets (MIT), BIRD-ACL 중 db_id=financial 280건",
+ "cedar_binary_sha256": "1d8e8132bb2866fdb21c0a1248fb7eafa2adb1860e832510e83501f83fa738fc",
+ "cedar_version": "cedar-policy-cli 4.14.1",
+ "inputs": {
+  "data/external/bird_acl/bird_acl_financial.jsonl": "30df0d4444c34f71c137fad2417813033f89849d3b24be7fbc627bc8b0668599",
+  "data/external/bird_acl/financial_policy.sql": "57a31749d6c3f0b5585d0bbe2c1460db574002fc966635379fab1c0c384037e4",
+  "data/external/bird_acl/financial_schema_ddl.sql": "4460b69f79919a369fa1c7dc685ec515a83b5354e530cf6c6e05c99fc90c90bf",
+  "data/queries/bird_financial/bird_financial_dev.json": "edce65591214820b0c858c9f0d7b453eb5d405a3a7c65d37156fafb5cd09d15c",
+  "data/raw/bird_financial/financial.sqlite": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+  "spec/bird_acl/policy_cell.csv": "d3599b39b782ce03256eedd61174e09639ae7377b91cd772c980df39a97959b3",
+  "spec/bird_acl/policy_rules.json": "ae108ce230342913b3f5d1f3878bc23f3258893738c789dd2008d3416c6e7194",
+  "spec/bird_acl/policy_attr.csv": "2848a8fc5d8973983f8548869fc689b626a1dc8bbedce8c3c698e04a9ca4d2a7"
+ },
+ "code": {
+  "tools/bird_acl_to_table.py": "85ddc93a848d0ccd945fc82ca16cb9c57c616046e914f699208ee58d666ad2a0",
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "baselines/cedar/table_to_cedar.py": "47e734a8da5c6264a252834197df4f32cff5e2d3595bd5687a3de87bd6236c27",
+  "baselines/cedar/cedar_eval.py": "c0558a1ae033c5839bdeb7209d772c897de267685aed2280ac6eb0ff248fc36c",
+  "experiments/E9_bird_acl/run.py": "37c7ce8b28a0effb8b1aec237c9f87bbf449ec83f6067ba8357dbeeb2675d446"
+ },
+ "versions": {
+  "python": "3.12.15",
+  "sqlite": "3.53.1"
+ }
+}

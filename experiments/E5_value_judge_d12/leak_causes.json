@@ -1,0 +1,222 @@
+{
+ "total": 4617,
+ "cause": {
+  "homogeneous": 1892,
+  "label": 1629,
+  "classification": 1096
+ },
+ "by_attr": {
+  "classification|AL t2": 421,
+  "classification|LN t2": 27,
+  "classification|PB t2": 630,
+  "classification|RM t2": 18,
+  "homogeneous|RM t2": 1892,
+  "label|FA t2": 1629
+ },
+ "by_group_size": {
+  "classification|n=1": 1096,
+  "homogeneous|n=10": 228,
+  "homogeneous|n=13": 76,
+  "homogeneous|n=3": 54,
+  "homogeneous|n=4": 90,
+  "homogeneous|n=5": 228,
+  "homogeneous|n=6": 608,
+  "homogeneous|n=7": 456,
+  "homogeneous|n=9": 152,
+  "label|n=1": 1629
+ },
+ "example": {
+  "homogeneous": {
+   "table": "T00_author",
+   "requester": "F_SAL:E_F_SAL",
+   "id": "G06-00091",
+   "leaked_cells": "bad:5435;bad:5525;bad:5959;bad:6574;bad:6726;bad:7168"
+  },
+  "label": {
+   "table": "T00_author",
+   "requester": "S_ACC:E_S_ACC",
+   "id": "G07-00591",
+   "leaked_cells": "salary_jan:E0000"
+  },
+  "classification": {
+   "table": "T01_random_d25",
+   "requester": "F_DW:E_F_DW",
+   "id": "G09-00590",
+   "leaked_cells": "salary_jan:E0000"
+  }
+ },
+ "per_table": {
+  "T00_author": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T01_random_d25": {
+   "label": 53,
+   "classification": 28
+  },
+  "T02_random_d25": {},
+  "T03_random_d25": {
+   "label": 26,
+   "classification": 26
+  },
+  "T04_random_d25": {
+   "homogeneous": 23,
+   "classification": 28
+  },
+  "T05_random_d25": {
+   "label": 27,
+   "classification": 4,
+   "homogeneous": 23
+  },
+  "T06_random_d25_rules": {
+   "classification": 53,
+   "homogeneous": 31
+  },
+  "T07_random_d25_rules": {
+   "classification": 1
+  },
+  "T08_random_d50": {
+   "label": 129,
+   "homogeneous": 23
+  },
+  "T09_random_d50": {
+   "label": 105,
+   "homogeneous": 31,
+   "classification": 56
+  },
+  "T10_random_d50": {
+   "homogeneous": 54,
+   "label": 53,
+   "classification": 56
+  },
+  "T11_random_d50": {
+   "homogeneous": 131,
+   "classification": 133,
+   "label": 52
+  },
+  "T12_random_d50": {
+   "classification": 29,
+   "label": 78
+  },
+  "T13_random_d50_rules": {
+   "homogeneous": 23
+  },
+  "T14_random_d50_rules": {
+   "classification": 28,
+   "homogeneous": 54,
+   "label": 52
+  },
+  "T15_random_d75": {
+   "homogeneous": 77,
+   "classification": 1,
+   "label": 27
+  },
+  "T16_random_d75": {
+   "homogeneous": 54,
+   "classification": 81,
+   "label": 28
+  },
+  "T17_random_d75": {
+   "homogeneous": 123,
+   "label": 82,
+   "classification": 80
+  },
+  "T18_random_d75": {
+   "label": 78,
+   "homogeneous": 131,
+   "classification": 56
+  },
+  "T19_random_d75": {
+   "homogeneous": 100,
+   "label": 53,
+   "classification": 80
+  },
+  "T20_random_d75_rules": {
+   "homogeneous": 46,
+   "label": 104,
+   "classification": 54
+  },
+  "T21_random_d75_rules": {
+   "homogeneous": 62,
+   "classification": 33,
+   "label": 54
+  },
+  "T22_perturb_m1": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T23_perturb_m1": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T24_perturb_m1": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T25_perturb_m1": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T26_perturb_m1": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T27_perturb_m5": {
+   "homogeneous": 46,
+   "classification": 26,
+   "label": 26
+  },
+  "T28_perturb_m5": {
+   "homogeneous": 23,
+   "label": 26,
+   "classification": 26
+  },
+  "T29_perturb_m5": {
+   "homogeneous": 54,
+   "classification": 1,
+   "label": 26
+  },
+  "T30_perturb_m5": {
+   "classification": 1,
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T31_perturb_m5": {
+   "homogeneous": 46,
+   "classification": 26,
+   "label": 26
+  },
+  "T32_perturb_m20": {
+   "label": 52,
+   "homogeneous": 54,
+   "classification": 1
+  },
+  "T33_perturb_m20": {
+   "homogeneous": 69,
+   "label": 51,
+   "classification": 52
+  },
+  "T34_perturb_m20": {
+   "homogeneous": 46,
+   "label": 26,
+   "classification": 26
+  },
+  "T35_perturb_m20": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T36_perturb_m20": {
+   "homogeneous": 46,
+   "label": 26
+  },
+  "T37_linear_functional": {
+   "homogeneous": 154,
+   "label": 156,
+   "classification": 108
+  },
+  "T38_linear_hierarchy": {
+   "label": 5,
+   "classification": 2
+  }
+ }
+}

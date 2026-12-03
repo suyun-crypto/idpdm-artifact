@@ -1,0 +1,9 @@
+{
+ "k": 5,
+ "tables": 40,
+ "runs": 80,
+ "differing_queries": 0,
+ "search_calls": 40248,
+ "search_differing": 0,
+ "seconds": 9.7
+}

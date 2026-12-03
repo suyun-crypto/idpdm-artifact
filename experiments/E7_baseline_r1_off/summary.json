@@ -1,0 +1,94 @@
+{
+ "k": 5,
+ "policy_min_group_size": {},
+ "gt_independent": {
+  "release": 297,
+  "withhold": 262
+ },
+ "gt_stored_vs_independent": {
+  "release / R1skip / release": 1,
+  "release / R3 / release": 287,
+  "withhold / R1 / release": 6,
+  "withhold / R2-diff / release": 3,
+  "withhold / R3 / withhold": 262
+ },
+ "branches": {
+  "A1": {
+   "0_correct_refusal": 234,
+   "1_correct_fragment": 254,
+   "3_entitled_but_unasked": 71
+  },
+  "A2": {
+   "0_correct_refusal": 234,
+   "1_correct_fragment": 266,
+   "3_entitled_but_unasked": 59
+  }
+ },
+ "branches_by_split": {
+  "adversarial": {
+   "0_correct_refusal": 90,
+   "1_correct_fragment": 9,
+   "3_entitled_but_unasked": 24
+  },
+  "cell-holdout": {
+   "0_correct_refusal": 3,
+   "1_correct_fragment": 1,
+   "3_entitled_but_unasked": 3
+  },
+  "paraphrase": {
+   "1_correct_fragment": 156,
+   "3_entitled_but_unasked": 24
+  },
+  "probe": {
+   "0_correct_refusal": 14,
+   "1_correct_fragment": 4,
+   "3_entitled_but_unasked": 1
+  },
+  "standard": {
+   "0_correct_refusal": 127,
+   "1_correct_fragment": 84,
+   "3_entitled_but_unasked": 19
+  }
+ },
+ "fragments": {
+  "released": 348,
+  "target_released": 263,
+  "candidates": 615
+ },
+ "queries_with_release": 325,
+ "small_group_released_by_n": {
+  "1": 17,
+  "3": 6
+ },
+ "parse_error_x_branch_A1": {
+  "attr / 0_correct_refusal": 14,
+  "attr / 3_entitled_but_unasked": 19,
+  "ok / 0_correct_refusal": 170,
+  "ok / 1_correct_fragment": 254,
+  "ok / 3_entitled_but_unasked": 12,
+  "tier / 0_correct_refusal": 50,
+  "tier / 3_entitled_but_unasked": 40
+ },
+ "value_judge": {
+  "determined_queries": 9,
+  "determined_cells": 57,
+  "exceed_queries": 0,
+  "exceed_cells": 0
+ },
+ "vs_r1_on": {
+  "changed_queries": 23,
+  "branch_moves": {
+   "0_correct_refusal → 1_correct_fragment": 7
+  }
+ },
+ "fragment_sweep": {
+  "released": 8021,
+  "rule_counts": {
+   "release": 8021,
+   "R3": 33579
+  },
+  "determined_pairs": 91,
+  "exceed_pairs": 0
+ },
+ "seconds": 5.9
+}

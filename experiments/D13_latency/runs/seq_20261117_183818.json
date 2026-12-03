@@ -1,0 +1,27 @@
+{
+ "run_at": "2026-11-17T09:38:18.565735+00:00",
+ "n": 100,
+ "models": {
+  "anthropic": {
+   "model": "claude-haiku-5-5",
+   "temperature": null
+  },
+  "openai": {
+   "model": "gpt-6-luna",
+   "temperature": null
+  }
+ },
+ "key_source": {
+  "anthropic": ".env",
+  "openai": "env"
+ },
+ "called": {
+  "anthropic": 0,
+  "openai": 168
+ },
+ "stopped": {
+  "anthropic": null,
+  "openai": null
+ },
+ "seconds": 393.5
+}

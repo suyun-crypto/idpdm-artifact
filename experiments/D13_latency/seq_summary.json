@@ -1,0 +1,210 @@
+{
+ "built_at": "2026-11-17T09:42:48.082790+00:00",
+ "sample": {
+  "n": 100,
+  "seed": 13
+ },
+ "by_provider": {
+  "anthropic": {
+   "parser": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 2.535,
+     "p95": 4.312,
+     "mean": 2.86,
+     "max": 5.168
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 2.308,
+     "p95": 3.769,
+     "mean": 2.553,
+     "max": 4.51
+    },
+    "median_of_ratio_seq_over_conc": 0.904,
+    "seq_faster_in": 72,
+    "out_tokens_per_s": {
+     "concurrent12": 158.0,
+     "sequential": 173.8
+    },
+    "out_tokens_median": {
+     "concurrent12": 399.5,
+     "sequential": 393.0
+    }
+   },
+   "gen": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 1.804,
+     "p95": 2.929,
+     "mean": 1.877,
+     "max": 3.535
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 1.521,
+     "p95": 2.653,
+     "mean": 1.599,
+     "max": 3.386
+    },
+    "median_of_ratio_seq_over_conc": 0.866,
+    "seq_faster_in": 78,
+    "out_tokens_per_s": {
+     "concurrent12": 92.9,
+     "sequential": 109.3
+    },
+    "out_tokens_median": {
+     "concurrent12": 166.0,
+     "sequential": 159.0
+    }
+   },
+   "e2e": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 4.57,
+     "p95": 6.207,
+     "mean": 4.737,
+     "max": 7.743
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 4.151,
+     "p95": 5.648,
+     "mean": 4.153,
+     "max": 7.355
+    },
+    "median_of_ratio_seq_over_conc": 0.879,
+    "seq_faster_in": 85
+   },
+   "local_share_of_e2e_seq": {
+    "p50": 1.17e-05,
+    "max": 4.48e-05
+   },
+   "n": 100
+  },
+  "openai": {
+   "parser": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 2.815,
+     "p95": 5.529,
+     "mean": 3.213,
+     "max": 9.067
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 2.927,
+     "p95": 6.269,
+     "mean": 3.348,
+     "max": 9.18
+    },
+    "median_of_ratio_seq_over_conc": 0.981,
+    "seq_faster_in": 52,
+    "out_tokens_per_s": {
+     "concurrent12": 73.0,
+     "sequential": 74.5
+    },
+    "out_tokens_median": {
+     "concurrent12": 187.5,
+     "sequential": 191.0
+    }
+   },
+   "gen": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 1.266,
+     "p95": 1.969,
+     "mean": 1.354,
+     "max": 2.828
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 1.394,
+     "p95": 2.336,
+     "mean": 1.514,
+     "max": 3.42
+    },
+    "median_of_ratio_seq_over_conc": 1.135,
+    "seq_faster_in": 31,
+    "out_tokens_per_s": {
+     "concurrent12": 28.6,
+     "sequential": 27.6
+    },
+    "out_tokens_median": {
+     "concurrent12": 27.0,
+     "sequential": 27.5
+    }
+   },
+   "e2e": {
+    "concurrent12": {
+     "n": 100,
+     "p50": 4.186,
+     "p95": 6.734,
+     "mean": 4.567,
+     "max": 10.537
+    },
+    "sequential": {
+     "n": 100,
+     "p50": 4.372,
+     "p95": 7.927,
+     "mean": 4.862,
+     "max": 10.797
+    },
+    "median_of_ratio_seq_over_conc": 1.021,
+    "seq_faster_in": 45
+   },
+   "local_share_of_e2e_seq": {
+    "p50": 1.05e-05,
+    "max": 5.28e-05
+   },
+   "n": 100
+  }
+ },
+ "runs": [
+  {
+   "run_at": "2026-11-17T04:21:30.030175+00:00",
+   "called": {
+    "anthropic": 200,
+    "openai": 32
+   },
+   "stopped": {
+    "anthropic": null,
+    "openai": {
+     "kind": "network",
+     "http": null,
+     "message": "[Errno 11001] getaddrinfo failed"
+    }
+   },
+   "seconds": 668.1
+  },
+  {
+   "run_at": "2026-11-17T09:38:18.565735+00:00",
+   "called": {
+    "anthropic": 0,
+    "openai": 168
+   },
+   "stopped": {
+    "anthropic": null,
+    "openai": null
+   },
+   "seconds": 393.5
+  }
+ ],
+ "models": {
+  "anthropic": {
+   "model": "claude-haiku-5-5",
+   "temperature": null
+  },
+  "openai": {
+   "model": "gpt-6-luna",
+   "temperature": null
+  }
+ },
+ "code": {
+  "run_seq.py": "f0ea1d11d64cb932f17b1f25f0f948eda0948a89f4a8765615ba6c5b4b9bf1a9",
+  "seq_summary.py": "09a47a8ff99b2a6794f09fc48f0b0792465c39fc4a836499d97805823fdbcb70"
+ },
+ "inputs": {
+  "experiments/D8_e2e_generation/cache_index.jsonl": "ab954e13d0d492a50df401a641a21f0a2f104c225e011d9f931a901b6bcffc22"
+ }
+}

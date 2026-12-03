@@ -1,0 +1,76 @@
+{
+ "gates": [
+  {
+   "name": "G1a FinDW 좌표 수 4,536",
+   "pass": true,
+   "detail": "4536"
+  },
+  {
+   "name": "G1b FinDW 허용 1,458",
+   "pass": true,
+   "detail": "1458"
+  },
+  {
+   "name": "G1c FinDW legacy 엔진과 전건 일치",
+   "pass": true,
+   "detail": "4536/4536"
+  },
+  {
+   "name": "G2a EduDW 좌표 수 3,888",
+   "pass": true,
+   "detail": "3888"
+  },
+  {
+   "name": "G2b EduDW 허용 1,124",
+   "pass": true,
+   "detail": "1124"
+  },
+  {
+   "name": "G2c EduDW legacy 코어와 전건 일치",
+   "pass": true,
+   "detail": "3888/3888"
+  },
+  {
+   "name": "G3a FinDW 조각 판정 41,600건",
+   "pass": true,
+   "detail": "41600 (요청자 16 × 조각 2600)"
+  },
+  {
+   "name": "G3b FinDW 조각 판정 legacy와 전건 일치",
+   "pass": true,
+   "detail": "41600/41600"
+  },
+  {
+   "name": "G3c FinDW 조각 집합 해시 f8e3611da9d8e1d8",
+   "pass": true,
+   "detail": "f8e3611da9d8e1d8"
+  },
+  {
+   "name": "G4a EduDW 조각 판정 41,580건",
+   "pass": true,
+   "detail": "41580 (요청자 15 × 조각 924 × k 3)"
+  },
+  {
+   "name": "G4b EduDW 조각 판정 legacy와 전건 일치",
+   "pass": true,
+   "detail": "41580/41580"
+  },
+  {
+   "name": "G4c EduDW R1 발화 2/236/784 (k=2/3/5)",
+   "pass": true,
+   "detail": "2/236/784"
+  },
+  {
+   "name": "G5 기본 정책(R1 끔): 차이는 R1 보류 65건이 공개로 바뀌는 것뿐",
+   "pass": true,
+   "detail": "공개 7,956 → 8,021, 그 밖의 차이 0"
+  }
+ ],
+ "all_pass": true,
+ "findw_fragment_rule_counts": {
+  "release:R3": 7651,
+  "R3": 33579,
+  "release:R1skip": 305,
+  "R1": 65
+ }
+}

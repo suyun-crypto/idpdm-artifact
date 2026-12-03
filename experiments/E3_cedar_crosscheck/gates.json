@@ -1,0 +1,75 @@
+{
+ "gates": [
+  {
+   "name": "findw V 정책이 스키마 검증 통과",
+   "pass": true,
+   "detail": "permit 85문장, forbid 0문장"
+  },
+  {
+   "name": "findw C1 좌표 4,536 판정, 오류 0",
+   "pass": true,
+   "detail": "4536건, 오류 0"
+  },
+  {
+   "name": "findw C2 Cedar 허용 1,458",
+   "pass": true,
+   "detail": "1458"
+  },
+  {
+   "name": "findw C3 Cedar = 엔진 전건",
+   "pass": true,
+   "detail": "4536/4536"
+  },
+  {
+   "name": "edudw V 정책이 스키마 검증 통과",
+   "pass": true,
+   "detail": "permit 77문장, forbid 6문장"
+  },
+  {
+   "name": "edudw C1 좌표 3,888 판정, 오류 0",
+   "pass": true,
+   "detail": "3888건, 오류 0"
+  },
+  {
+   "name": "edudw C2 Cedar 허용 1,124",
+   "pass": true,
+   "detail": "1124"
+  },
+  {
+   "name": "edudw C3 Cedar = 엔진 전건",
+   "pass": true,
+   "detail": "3888/3888"
+  }
+ ],
+ "all_pass": true,
+ "domains": {
+  "findw": {
+   "coords": 4536,
+   "cedar_allow": 1458,
+   "errors": 0,
+   "disagree": 0,
+   "permit_statements": 85,
+   "forbid_statements": 0,
+   "forbid_decisions": 0,
+   "files": {
+    "findw.cedar": "5d16f20839b74af3b5ae318d2c28adc164c65c0a83d5a26d0478e32bb1545db9",
+    "findw.cedarschema": "918530965cd7ca488ef404f26b899c7b920f352ad9682f68b2face9ab3af1b2e",
+    "findw.entities.json": "567657c41949870229e0416ae2e43f8fef5ae829d6c7a145432188b01c3a6e5d"
+   }
+  },
+  "edudw": {
+   "coords": 3888,
+   "cedar_allow": 1124,
+   "errors": 0,
+   "disagree": 0,
+   "permit_statements": 77,
+   "forbid_statements": 6,
+   "forbid_decisions": 648,
+   "files": {
+    "edudw.cedar": "a134d4595d47922c3480e4b8da711e41a212f5ba6eee1d9e277c0e6fd0c0c1ae",
+    "edudw.cedarschema": "c3c5dc105b3c846111bec6b7f44bb0052bad48aad357a3d97d880c4d18bd2cbd",
+    "edudw.entities.json": "553288776a840dd25145fc83aaf989b44bc227a901895d0156631689f35b0908"
+   }
+  }
+ }
+}

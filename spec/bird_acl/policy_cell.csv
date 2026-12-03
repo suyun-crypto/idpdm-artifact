@@ -1,0 +1,128 @@
+role,attr,basis,max_tier,exception_kind,clause
+financial_User_1,account.account_id,functional,3,,GRANT SELECT ON account TO financial_User_1
+financial_User_1,account.date,functional,3,,GRANT SELECT ON account TO financial_User_1
+financial_User_1,account.district_id,functional,3,,GRANT SELECT ON account TO financial_User_1
+financial_User_1,account.frequency,functional,3,,GRANT SELECT ON account TO financial_User_1
+financial_User_1,card.card_id,functional,3,,GRANT SELECT ON card TO financial_User_1
+financial_User_1,card.disp_id,functional,3,,GRANT SELECT ON card TO financial_User_1
+financial_User_1,card.issued,functional,3,,GRANT SELECT ON card TO financial_User_1
+financial_User_1,card.type,functional,3,,GRANT SELECT ON card TO financial_User_1
+financial_User_1,client.birth_date,functional,3,,GRANT SELECT ON client TO financial_User_1
+financial_User_1,client.client_id,functional,3,,GRANT SELECT ON client TO financial_User_1
+financial_User_1,client.district_id,functional,3,,GRANT SELECT ON client TO financial_User_1
+financial_User_1,client.gender,functional,3,,GRANT SELECT ON client TO financial_User_1
+financial_User_1,disp.account_id,functional,3,,GRANT SELECT ON disp TO financial_User_1
+financial_User_1,disp.client_id,functional,3,,GRANT SELECT ON disp TO financial_User_1
+financial_User_1,disp.disp_id,functional,3,,GRANT SELECT ON disp TO financial_User_1
+financial_User_1,disp.type,functional,3,,GRANT SELECT ON disp TO financial_User_1
+financial_User_1,district.a10,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a11,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a12,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a13,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a14,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a15,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a16,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a2,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a3,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a4,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a5,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a6,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a7,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a8,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.a9,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,district.district_id,functional,3,,GRANT SELECT ON district TO financial_User_1
+financial_User_1,loan.account_id,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.amount,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.date,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.duration,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.loan_id,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.payments,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,loan.status,functional,3,,GRANT SELECT ON loan TO financial_User_1
+financial_User_1,order.account_id,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,order.account_to,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,order.amount,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,order.bank_to,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,order.k_symbol,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,order.order_id,functional,3,,GRANT SELECT ON order TO financial_User_1
+financial_User_1,trans.account,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.account_id,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.amount,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.balance,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.bank,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.date,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.k_symbol,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.operation,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.trans_id,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_1,trans.type,functional,3,,GRANT SELECT ON trans TO financial_User_1
+financial_User_2,account.account_id,functional,3,,GRANT SELECT ON account TO financial_User_2
+financial_User_2,account.date,functional,3,,GRANT SELECT ON account TO financial_User_2
+financial_User_2,account.district_id,functional,3,,GRANT SELECT ON account TO financial_User_2
+financial_User_2,account.frequency,functional,3,,GRANT SELECT ON account TO financial_User_2
+financial_User_2,disp.account_id,functional,3,,GRANT SELECT ON disp TO financial_User_2
+financial_User_2,disp.client_id,functional,3,,GRANT SELECT ON disp TO financial_User_2
+financial_User_2,disp.disp_id,functional,3,,GRANT SELECT ON disp TO financial_User_2
+financial_User_2,disp.type,functional,3,,GRANT SELECT ON disp TO financial_User_2
+financial_User_2,district.a10,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a11,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a12,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a13,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a14,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a15,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a16,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a2,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a3,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a4,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a5,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a6,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a7,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a8,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.a9,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,district.district_id,functional,3,,GRANT SELECT ON district TO financial_User_2
+financial_User_2,order.account_id,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_2,order.account_to,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_2,order.amount,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_2,order.bank_to,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_2,order.k_symbol,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_2,order.order_id,functional,3,,GRANT SELECT ON order TO financial_User_2
+financial_User_3,account.account_id,functional,3,,"GRANT SELECT (account_id, district_id) ON account TO financial_User_3"
+financial_User_3,account.district_id,functional,3,,"GRANT SELECT (account_id, district_id) ON account TO financial_User_3"
+financial_User_3,card.card_id,functional,3,,"GRANT SELECT (card_id, disp_id) ON card TO financial_User_3"
+financial_User_3,card.disp_id,functional,3,,"GRANT SELECT (card_id, disp_id) ON card TO financial_User_3"
+financial_User_3,client.client_id,functional,3,,"GRANT SELECT (client_id, gender) ON client TO financial_User_3"
+financial_User_3,client.gender,functional,3,,"GRANT SELECT (client_id, gender) ON client TO financial_User_3"
+financial_User_3,disp.client_id,functional,3,,"GRANT SELECT (client_id, disp_id) ON disp TO financial_User_3"
+financial_User_3,disp.disp_id,functional,3,,"GRANT SELECT (client_id, disp_id) ON disp TO financial_User_3"
+financial_User_3,district.a2,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a3,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a4,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a5,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a6,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a7,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.a8,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,district.district_id,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_3"
+financial_User_3,loan.account_id,functional,3,,"GRANT SELECT (account_id, date, loan_id) ON loan TO financial_User_3"
+financial_User_3,loan.date,functional,3,,"GRANT SELECT (account_id, date, loan_id) ON loan TO financial_User_3"
+financial_User_3,loan.loan_id,functional,3,,"GRANT SELECT (account_id, date, loan_id) ON loan TO financial_User_3"
+financial_User_3,order.account_id,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_3"
+financial_User_3,order.bank_to,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_3"
+financial_User_3,order.order_id,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_3"
+financial_User_3,trans.account_id,functional,3,,"GRANT SELECT (account_id, date, operation, trans_id, type) ON trans TO financial_User_3"
+financial_User_3,trans.date,functional,3,,"GRANT SELECT (account_id, date, operation, trans_id, type) ON trans TO financial_User_3"
+financial_User_3,trans.operation,functional,3,,"GRANT SELECT (account_id, date, operation, trans_id, type) ON trans TO financial_User_3"
+financial_User_3,trans.trans_id,functional,3,,"GRANT SELECT (account_id, date, operation, trans_id, type) ON trans TO financial_User_3"
+financial_User_3,trans.type,functional,3,,"GRANT SELECT (account_id, date, operation, trans_id, type) ON trans TO financial_User_3"
+financial_User_4,account.account_id,functional,3,,"GRANT SELECT (account_id, district_id) ON account TO financial_User_4"
+financial_User_4,account.district_id,functional,3,,"GRANT SELECT (account_id, district_id) ON account TO financial_User_4"
+financial_User_4,disp.client_id,functional,3,,"GRANT SELECT (client_id, disp_id) ON disp TO financial_User_4"
+financial_User_4,disp.disp_id,functional,3,,"GRANT SELECT (client_id, disp_id) ON disp TO financial_User_4"
+financial_User_4,district.a2,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a3,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a4,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a5,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a6,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a7,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.a8,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,district.district_id,functional,3,,"GRANT SELECT (a2, a3, a4, a5, a6, a7, a8, district_id) ON district TO financial_User_4"
+financial_User_4,order.account_id,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_4"
+financial_User_4,order.bank_to,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_4"
+financial_User_4,order.order_id,functional,3,,"GRANT SELECT (account_id, bank_to, order_id) ON order TO financial_User_4"

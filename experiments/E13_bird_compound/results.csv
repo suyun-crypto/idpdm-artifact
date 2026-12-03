@@ -1,0 +1,1697 @@
+requester,qid,attrs,shape,kind_syntax,n_fragments,entitled,released,verdicts,entitled_flags,exceed_A,determined_A,k_withheld,k_withheld_needed,released_B_결합검사끔,exceed_B_결합검사끔,released_C_k없음,exceed_C_k없음
+B_BR:E_B_BR,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,90,CP+LN+RS,agg,조직 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+B_BR:E_B_BR,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,99,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+B_BR:E_B_BR,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,107,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_BR:E_B_BR,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,114,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_BR:E_B_BR,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,137,CP+LN+RM+RS,agg,부분집합,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+B_BR:E_B_BR,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,154,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_BR:E_B_BR,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,185,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_BR:E_B_BR,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+B_BR:E_B_BR,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_BR:E_B_BR,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,90,CP+LN+RS,agg,조직 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+B_RHQ:E_B_RHQ,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,137,CP+LN+RM+RS,agg,부분집합,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+B_RHQ:E_B_RHQ,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,154,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_RHQ:E_B_RHQ,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,185,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+B_RHQ:E_B_RHQ,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+B_RHQ:E_B_RHQ,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+B_RHQ:E_B_RHQ,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,89,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,90,CP+LN+RS,agg,조직 단위,3,2,2,CP:release|LN:R3|RS:release,CP:1|LN:0|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,92,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,93,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,95,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,96,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,100,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,109,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,111,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,115,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,116,AB+CP+LN+TA,agg,부분집합,4,2,2,AB:R3|CP:release|LN:R3|TA:release,AB:0|CP:1|LN:0|TA:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,126,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,128,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,130,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,131,CP+LN+RM+RS,group,부분집합,4,2,2,CP:release|LN:R3|RM:R3|RS:release,CP:1|LN:0|RM:0|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,132,CP+LN,agg,부분집합,2,1,1,CP:release|LN:R3,CP:1|LN:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,134,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,135,AB+CP+TA,agg,부분집합,3,2,2,AB:R3|CP:release|TA:release,AB:0|CP:1|TA:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,136,CP+LN,agg,부분집합,2,1,1,CP:release|LN:R3,CP:1|LN:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,137,CP+LN+RM+RS,agg,부분집합,4,2,2,CP:release|LN:R3|RM:R3|RS:release,CP:1|LN:0|RM:0|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,138,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,139,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,140,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,141,CP+RS+TA,group,부분집합,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+C_CC:E_C_CC,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,144,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,147,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,150,CP+RS+TA,agg,부분집합,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+C_CC:E_C_CC,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,152,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,153,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,154,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,155,CP,agg,전행,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,160,CP+LN,agg,부분집합,2,1,1,CP:release|LN:R3,CP:1|LN:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,163,CP+LN+RM+RS,group,부분집합,4,2,2,CP:release|LN:R3|RM:R3|RS:release,CP:1|LN:0|RM:0|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,166,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,168,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,169,CP+LN,agg,부분집합,2,1,1,CP:release|LN:R3,CP:1|LN:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,170,TA,agg,부분집합,1,1,1,TA:release,TA:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,172,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,175,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,179,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,182,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,183,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,184,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,185,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,186,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,187,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+C_CC:E_C_CC,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,190,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+C_CC:E_C_CC,191,CP+LN,agg,부분집합,2,1,1,CP:release|LN:R3,CP:1|LN:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,192,CP+LN+RM,agg,부분집합,3,1,1,CP:release|LN:R3|RM:R3,CP:1|LN:0|RM:0,0,0,,0,1,0,1,0
+C_CC:E_C_CC,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+C_CC:E_C_CC,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_CMP:E_F_CMP,89,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,90,CP+LN+RS,agg,조직 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,92,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,93,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,94,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,95,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,96,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,97,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,98,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,99,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,100,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,101,TA,row,개인 단위,1,1,1,TA:release,TA:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,102,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,103,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,104,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,105,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,106,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,107,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,108,CP+LN+TA,row,개인 단위,3,3,3,CP:release|LN:release|TA:release,CP:1|LN:1|TA:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,109,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,110,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,111,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,112,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,113,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,114,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,115,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,116,AB+CP+LN+TA,agg,부분집합,4,4,4,AB:release|CP:release|LN:release|TA:release,AB:1|CP:1|LN:1|TA:1,0,0,,0,4,0,4,0
+F_CMP:E_F_CMP,117,LN+RM,agg,전행,2,2,2,LN:release|RM:release,LN:1|RM:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,118,LN+RM,agg,부분집합,2,2,2,LN:release|RM:release,LN:1|RM:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,119,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,120,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,121,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,122,CP+LN+RS,row,개인 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,123,CP+LN+RS,row,개인 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,124,CP+LN+RS,row,개인 단위,3,3,3,CP:release|LN:release|RS:release,CP:1|LN:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,125,CP+LN+RM+RS,row,개인 단위,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+F_CMP:E_F_CMP,126,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,127,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,128,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,129,CP+RS+TA,row,개인 단위,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,130,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,131,CP+LN+RM+RS,group,부분집합,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+F_CMP:E_F_CMP,132,CP+LN,agg,부분집합,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,134,CP+RS,group,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,135,AB+CP+TA,agg,부분집합,3,3,3,AB:release|CP:release|TA:release,AB:1|CP:1|TA:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,136,CP+LN,agg,부분집합,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,137,CP+LN+RM+RS,agg,부분집합,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+F_CMP:E_F_CMP,138,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,139,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,140,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,141,CP+RS+TA,group,부분집합,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,142,CP+RS+TA,row,개인 단위,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,143,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,144,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,145,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,146,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,147,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,148,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,149,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,150,CP+RS+TA,agg,부분집합,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,151,CP+RS+TA,row,개인 단위,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,152,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,153,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,154,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,155,CP,agg,전행,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,156,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,157,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,158,CP+RS+TA,row,개인 단위,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,159,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,160,CP+LN,agg,부분집합,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,161,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,162,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,163,CP+LN+RM+RS,group,부분집합,4,4,4,CP:release|LN:release|RM:release|RS:release,CP:1|LN:1|RM:1|RS:1,0,0,,0,4,0,4,0
+F_CMP:E_F_CMP,164,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,165,CP+RS+TA,row,개인 단위,3,3,3,CP:release|TA:release|RS:release,CP:1|TA:1|RS:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,166,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,167,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,168,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,169,CP+LN,agg,부분집합,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,170,TA,agg,부분집합,1,1,1,TA:release,TA:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,172,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,173,CP+TA,row,개인 단위,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,174,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,175,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,176,CP+LN+RM,row,개인 단위,3,3,3,CP:release|LN:release|RM:release,CP:1|LN:1|RM:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,177,AB+CP+TA,row,개인 단위,3,3,3,AB:release|CP:release|TA:release,AB:1|CP:1|TA:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,178,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,179,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,180,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,181,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,182,CP+TA,agg,부분집합,2,2,2,CP:release|TA:release,CP:1|TA:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,183,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,184,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,185,CP+RS,agg,조직 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,186,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,187,CP,agg,부분집합,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_CMP:E_F_CMP,188,CP+LN,row,개인 단위,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,189,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,190,CP+RS,agg,부분집합,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,191,CP+LN,agg,부분집합,2,2,2,CP:release|LN:release,CP:1|LN:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,192,CP+LN+RM,agg,부분집합,3,3,3,CP:release|LN:release|RM:release,CP:1|LN:1|RM:1,0,0,,0,3,0,3,0
+F_CMP:E_F_CMP,193,CP+RS,row,개인 단위,2,2,2,CP:release|RS:release,CP:1|RS:1,0,0,,0,2,0,2,0
+F_CMP:E_F_CMP,194,CP,row,개인 단위,1,1,1,CP:release,CP:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_DW:E_F_DW,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_DW:E_F_DW,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_PAY:E_F_PAY,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_PAY:E_F_PAY,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,90,CP+LN+RS,agg,조직 단위,3,2,2,CP:R3|LN:release|RS:release,CP:0|LN:1|RS:1,0,0,,0,2,0,2,0
+F_SAL:E_F_SAL,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,116,AB+CP+LN+TA,agg,부분집합,4,2,0,AB:R1|CP:R3|LN:R1|TA:R3,AB:1|CP:0|LN:1|TA:0,0,0,BQ116-AB|BQ116-LN,0,0,0,2,0
+F_SAL:E_F_SAL,117,LN+RM,agg,전행,2,2,2,LN:release|RM:release,LN:1|RM:1,0,0,,0,2,0,2,0
+F_SAL:E_F_SAL,118,LN+RM,agg,부분집합,2,2,2,LN:release|RM:release,LN:1|RM:1,0,0,,0,2,0,2,0
+F_SAL:E_F_SAL,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,131,CP+LN+RM+RS,group,부분집합,4,3,3,CP:R3|LN:release|RM:release|RS:release,CP:0|LN:1|RM:1|RS:1,0,0,,0,3,0,3,0
+F_SAL:E_F_SAL,132,CP+LN,agg,부분집합,2,1,1,CP:R3|LN:release,CP:0|LN:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,135,AB+CP+TA,agg,부분집합,3,1,0,AB:R1|CP:R3|TA:R3,AB:1|CP:0|TA:0,0,0,BQ135-AB,0,0,0,1,0
+F_SAL:E_F_SAL,136,CP+LN,agg,부분집합,2,1,1,CP:R3|LN:release,CP:0|LN:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,137,CP+LN+RM+RS,agg,부분집합,4,3,3,CP:R3|LN:release|RM:release|RS:release,CP:0|LN:1|RM:1|RS:1,0,0,,0,3,0,3,0
+F_SAL:E_F_SAL,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,160,CP+LN,agg,부분집합,2,1,1,CP:R3|LN:release,CP:0|LN:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,163,CP+LN+RM+RS,group,부분집합,4,3,1,CP:R3|LN:R1|RM:R1|RS:release,CP:0|LN:1|RM:1|RS:1,0,0,BQ163-LN|BQ163-RM,0,1,0,3,0
+F_SAL:E_F_SAL,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,169,CP+LN,agg,부분집합,2,1,1,CP:R3|LN:release,CP:0|LN:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SAL:E_F_SAL,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,191,CP+LN,agg,부분집합,2,1,1,CP:R3|LN:release,CP:0|LN:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,192,CP+LN+RM,agg,부분집합,3,2,2,CP:R3|LN:release|RM:release,CP:0|LN:1|RM:1,0,0,,0,2,0,2,0
+F_SAL:E_F_SAL,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SAL:E_F_SAL,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+F_SEC:E_F_SEC,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+F_SEC:E_F_SEC,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_GRP:E_H_GRP,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_GRP:E_H_GRP,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_HR:E_H_HR,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HR:E_H_HR,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+H_HRO:E_H_HRO,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+H_HRO:E_H_HRO,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,117,LN+RM,agg,전행,2,1,1,LN:R3|RM:release,LN:0|RM:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,118,LN+RM,agg,부분집합,2,1,1,LN:R3|RM:release,LN:0|RM:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,131,CP+LN+RM+RS,group,부분집합,4,2,2,CP:R3|LN:R3|RM:release|RS:release,CP:0|LN:0|RM:1|RS:1,0,0,,0,2,0,2,0
+S_ACC:E_S_ACC,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,137,CP+LN+RM+RS,agg,부분집합,4,2,2,CP:R3|LN:R3|RM:release|RS:release,CP:0|LN:0|RM:1|RS:1,0,0,,0,2,0,2,0
+S_ACC:E_S_ACC,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,163,CP+LN+RM+RS,group,부분집합,4,2,1,CP:R3|LN:R3|RM:R1|RS:release,CP:0|LN:0|RM:1|RS:1,0,0,BQ163-RM,0,1,0,2,0
+S_ACC:E_S_ACC,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_ACC:E_S_ACC,192,CP+LN+RM,agg,부분집합,3,1,1,CP:R3|LN:R3|RM:release,CP:0|LN:0|RM:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_ACC:E_S_ACC,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+S_DEP:E_S_DEP,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DEP:E_S_DEP,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,117,LN+RM,agg,전행,2,1,1,LN:R3|RM:release,LN:0|RM:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+S_DIV:E_S_DIV,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+S_DIV:E_S_DIV,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0114,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0114,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0114,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0114,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0114,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0114,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0114,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0114,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,89,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,90,CP+LN+RS,agg,조직 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,91,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,92,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,93,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,94,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,95,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,96,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,97,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,98,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,99,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,100,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,101,TA,row,개인 단위,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,102,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,103,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,104,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,105,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,106,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,107,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,108,CP+LN+TA,row,개인 단위,3,0,0,CP:R3|LN:R3|TA:R3,CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,109,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,110,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,111,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,112,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,113,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,114,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,115,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,116,AB+CP+LN+TA,agg,부분집합,4,0,0,AB:R3|CP:R3|LN:R3|TA:R3,AB:0|CP:0|LN:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,117,LN+RM,agg,전행,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0113,118,LN+RM,agg,부분집합,2,0,0,LN:R3|RM:R3,LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0113,119,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,120,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,121,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,122,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,123,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,124,CP+LN+RS,row,개인 단위,3,1,1,CP:R3|LN:R3|RS:release,CP:0|LN:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,125,CP+LN+RM+RS,row,개인 단위,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,126,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,127,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,128,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,129,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,130,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,131,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,132,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,133,RS,row,개인 단위,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,134,CP+RS,group,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,135,AB+CP+TA,agg,부분집합,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,136,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,137,CP+LN+RM+RS,agg,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,138,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,139,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,140,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,141,CP+RS+TA,group,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,142,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,143,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,144,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,145,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,146,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,147,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,148,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,149,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,150,CP+RS+TA,agg,부분집합,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,151,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,152,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,153,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,154,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,155,CP,agg,전행,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,156,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,157,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,158,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,159,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,160,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,161,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,162,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,163,CP+LN+RM+RS,group,부분집합,4,1,1,CP:R3|LN:R3|RM:R3|RS:release,CP:0|LN:0|RM:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,164,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,165,CP+RS+TA,row,개인 단위,3,1,1,CP:R3|TA:R3|RS:release,CP:0|TA:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,166,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,167,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,168,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,169,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,170,TA,agg,부분집합,1,0,0,TA:R3,TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,171,RS,agg,전행,1,1,1,RS:release,RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,172,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,173,CP+TA,row,개인 단위,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,174,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,175,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,176,CP+LN+RM,row,개인 단위,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0113,177,AB+CP+TA,row,개인 단위,3,0,0,AB:R3|CP:R3|TA:R3,AB:0|CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,178,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,179,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,180,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,181,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,182,CP+TA,agg,부분집합,2,0,0,CP:R3|TA:R3,CP:0|TA:0,0,0,,0,0,0,0,0
+STAFF:E0113,183,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,184,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,185,CP+RS,agg,조직 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,186,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,187,CP,agg,부분집합,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0
+STAFF:E0113,188,CP+LN,row,개인 단위,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,189,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,190,CP+RS,agg,부분집합,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,191,CP+LN,agg,부분집합,2,0,0,CP:R3|LN:R3,CP:0|LN:0,0,0,,0,0,0,0,0
+STAFF:E0113,192,CP+LN+RM,agg,부분집합,3,0,0,CP:R3|LN:R3|RM:R3,CP:0|LN:0|RM:0,0,0,,0,0,0,0,0
+STAFF:E0113,193,CP+RS,row,개인 단위,2,1,1,CP:R3|RS:release,CP:0|RS:1,0,0,,0,1,0,1,0
+STAFF:E0113,194,CP,row,개인 단위,1,0,0,CP:R3,CP:0,0,0,,0,0,0,0,0

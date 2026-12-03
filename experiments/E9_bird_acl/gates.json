@@ -1,0 +1,53 @@
+{
+ "gates": [
+  {
+   "name": "P1 GRANT 문 → 권한표: 역할 4, 테이블 8, 열 55, 칸 127 (55 + 30 + 27 + 15), 모든 칸 tier 3·functional",
+   "pass": true,
+   "detail": "{\"tables\": 8, \"columns\": 55, \"cells\": 127, \"grants\": 24, \"roles\": [\"financial_User_1\", \"financial_User_2\", \"financial_User_3\", \"financial_User_4\"], \"cells_by_role\": {\"financial_User_1\": 55, \"financial_User_2\": 30, \"financial_User_3\": 27, \"financial_User_4\": 15}}",
+   "kind": "check"
+  },
+  {
+   "name": "P2 정답 280건: 질문 70 × 역할 4, 허용 99 (70, 18, 8, 3), 거부 181",
+   "pass": true,
+   "detail": "280건, 허용 99, 거부 181; 거부의 sqlstate {'42501': 181}",
+   "kind": "check"
+  },
+  {
+   "name": "P3 BIRD-ACL 의 SQL 이 BIRD dev 의 정답 SQL 과 같음",
+   "pass": true,
+   "detail": "70/70",
+   "kind": "check"
+  },
+  {
+   "name": "Q1 정답 SQL 70개가 모두 준비되고, 참조한 테이블·열이 모두 권한표의 속성에 있음",
+   "pass": true,
+   "detail": "준비 오류 0, 권한표에 없는 참조 0, 열 참조 410개 (열 없는 테이블 참조 23개)",
+   "kind": "check"
+  },
+  {
+   "name": "R1 엔진의 판정 = 정답 (PostgreSQL 실행 결과), 280건",
+   "pass": true,
+   "detail": "280/280; (정답, 엔진) {'DENY / DENY': 181, 'PERMIT / PERMIT': 99}",
+   "kind": "result"
+  },
+  {
+   "name": "C1 Cedar 정책 검증 통과, 좌표 220개(역할 4 × 열 55) 판정 오류 0, 엔진의 항목 판정과 일치",
+   "pass": true,
+   "detail": "permit 127문장, 허용 127, 엔진과 불일치 0",
+   "kind": "check"
+  },
+  {
+   "name": "C2 Cedar 판정으로 낸 질의 판정 = 정답, 280건",
+   "pass": true,
+   "detail": "280/280",
+   "kind": "result"
+  },
+  {
+   "name": "N1 대조 실험: 허용된 질의가 쓰는 칸을 지우면 정답과 어긋난다 (못 잡은 변이는 모두 어떤 허용 질의도 쓰지 않는 칸)",
+   "pass": true,
+   "detail": "변이 30개 중 불일치가 생긴 것 15, 생기지 않은 것 15 (그 칸을 쓰는 허용 질의 0개)",
+   "kind": "check"
+  }
+ ],
+ "all_pass": true
+}

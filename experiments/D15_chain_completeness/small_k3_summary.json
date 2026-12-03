@@ -1,0 +1,328 @@
+{
+ "k": 3,
+ "complete": true,
+ "families": {
+  "chain3": 1323,
+  "chain4": 588,
+  "nonchain3": 1432,
+  "nonchain4": 2097
+ },
+ "totals": {
+  "chain3": {
+   "all_released": 4910,
+   "exceed_all_released": 0,
+   "exceed_if_all": 2568,
+   "exceed_released_ge3": 0,
+   "exceed_sessions": 0,
+   "exceed_subsets_ge2": 0,
+   "released_ge3": 4910,
+   "sessions": 13230,
+   "subsets_released_ge2": 0,
+   "withheld_sessions": 8320
+  },
+  "chain4": {
+   "all_released": 1400,
+   "exceed_all_released": 0,
+   "exceed_if_all": 1896,
+   "exceed_released_ge3": 0,
+   "exceed_sessions": 0,
+   "exceed_subsets_ge2": 0,
+   "released_ge3": 4600,
+   "sessions": 5880,
+   "subsets_released_ge2": 0,
+   "withheld_sessions": 4480
+  },
+  "nonchain3": {
+   "all_released": 3210,
+   "exceed_all_released": 20,
+   "exceed_if_all": 2872,
+   "exceed_released_ge3": 20,
+   "exceed_sessions": 20,
+   "exceed_subsets_ge2": 20,
+   "released_ge3": 3210,
+   "sessions": 14320,
+   "subsets_released_ge2": 4170,
+   "withheld_sessions": 11110
+  },
+  "nonchain4": {
+   "all_released": 3690,
+   "exceed_all_released": 40,
+   "exceed_if_all": 5376,
+   "exceed_released_ge3": 60,
+   "exceed_sessions": 60,
+   "exceed_subsets_ge2": 60,
+   "released_ge3": 9650,
+   "sessions": 20970,
+   "subsets_released_ge2": 6960,
+   "withheld_sessions": 17280
+  }
+ },
+ "by_requester": [
+  {
+   "requester": "S_ACC:E_S_ACC",
+   "tot": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12
+    }
+   }
+  },
+  {
+   "requester": "B_BR:E_B_BR",
+   "tot": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 522,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 602,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1104,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12
+    }
+   }
+  },
+  {
+   "requester": "B_RHQ:E_B_RHQ",
+   "tot": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12
+    }
+   }
+  },
+  {
+   "requester": "F_SEC:E_F_SEC",
+   "tot": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 504,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 376,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 554,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1050,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12
+    }
+   }
+  },
+  {
+   "requester": "H_GRP:E_H_GRP",
+   "tot": {
+    "chain3": {
+     "sessions": 2646,
+     "exceed_sessions": 0,
+     "exceed_if_all": 514,
+     "withheld_sessions": 1664,
+     "all_released": 982,
+     "exceed_all_released": 0,
+     "released_ge3": 982,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "chain4": {
+     "sessions": 1176,
+     "exceed_sessions": 0,
+     "exceed_if_all": 380,
+     "withheld_sessions": 896,
+     "all_released": 280,
+     "exceed_all_released": 0,
+     "released_ge3": 920,
+     "exceed_released_ge3": 0,
+     "subsets_released_ge2": 0,
+     "exceed_subsets_ge2": 0
+    },
+    "nonchain3": {
+     "sessions": 2864,
+     "exceed_sessions": 4,
+     "exceed_if_all": 572,
+     "withheld_sessions": 2222,
+     "all_released": 642,
+     "exceed_all_released": 4,
+     "released_ge3": 642,
+     "exceed_released_ge3": 4,
+     "subsets_released_ge2": 834,
+     "exceed_subsets_ge2": 4
+    },
+    "nonchain4": {
+     "sessions": 4194,
+     "exceed_sessions": 12,
+     "exceed_if_all": 1074,
+     "withheld_sessions": 3456,
+     "all_released": 738,
+     "exceed_all_released": 8,
+     "released_ge3": 1930,
+     "exceed_released_ge3": 12,
+     "subsets_released_ge2": 1392,
+     "exceed_subsets_ge2": 12
+    }
+   }
+  }
+ ],
+ "exceed_examples": 80
+}

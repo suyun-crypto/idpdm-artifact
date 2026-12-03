@@ -1,0 +1,271 @@
+diff_n,dim,requester,subset_n,table,unit,unit_n,val,S1|A_기본,S1|B_결합검사끔,S1|C_k없음,S2|A_기본,S2|B_결합검사끔,S2|C_k없음,S3|A_기본,S3|B_결합검사끔,S3|C_k없음,S4|A_기본,S4|B_결합검사끔,S4|C_k없음,rules_S1_A,rules_S2_A,rules_S3_A
+341,gender,S_ACC:E_S_ACC,254,T_author_v2,/은행,595,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+254,gender,S_ACC:E_S_ACC,341,T_author_v2,/은행,595,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+266,hire,S_ACC:E_S_ACC,329,T_author_v2,/은행,595,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+329,hire,S_ACC:E_S_ACC,266,T_author_v2,/은행,595,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,S_ACC:E_S_ACC,36,T_author_v2,/은행/central Bohemia지역본부,76,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,S_ACC:E_S_ACC,40,T_author_v2,/은행/central Bohemia지역본부,76,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,hire,S_ACC:E_S_ACC,48,T_author_v2,/은행/central Bohemia지역본부,76,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+48,hire,S_ACC:E_S_ACC,28,T_author_v2,/은행/central Bohemia지역본부,76,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,S_ACC:E_S_ACC,31,T_author_v2,/은행/east Bohemia지역본부,74,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,S_ACC:E_S_ACC,43,T_author_v2,/은행/east Bohemia지역본부,74,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,S_ACC:E_S_ACC,37,T_author_v2,/은행/east Bohemia지역본부,74,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,S_ACC:E_S_ACC,37,T_author_v2,/은행/east Bohemia지역본부,74,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,S_ACC:E_S_ACC,36,T_author_v2,/은행/north Bohemia지역본부,67,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,S_ACC:E_S_ACC,31,T_author_v2,/은행/north Bohemia지역본부,67,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,S_ACC:E_S_ACC,30,T_author_v2,/은행/north Bohemia지역본부,67,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+30,hire,S_ACC:E_S_ACC,37,T_author_v2,/은행/north Bohemia지역본부,67,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,S_ACC:E_S_ACC,28,T_author_v2,/은행/north Moravia지역본부,71,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,S_ACC:E_S_ACC,43,T_author_v2,/은행/north Moravia지역본부,71,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+24,hire,S_ACC:E_S_ACC,47,T_author_v2,/은행/north Moravia지역본부,71,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+47,hire,S_ACC:E_S_ACC,24,T_author_v2,/은행/north Moravia지역본부,71,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,gender,S_ACC:E_S_ACC,27,T_author_v2,/은행/south Bohemia지역본부,52,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,S_ACC:E_S_ACC,25,T_author_v2,/은행/south Bohemia지역본부,52,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+17,hire,S_ACC:E_S_ACC,35,T_author_v2,/은행/south Bohemia지역본부,52,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+35,hire,S_ACC:E_S_ACC,17,T_author_v2,/은행/south Bohemia지역본부,52,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+49,gender,S_ACC:E_S_ACC,40,T_author_v2,/은행/south Moravia지역본부,89,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,S_ACC:E_S_ACC,49,T_author_v2,/은행/south Moravia지역본부,89,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+46,hire,S_ACC:E_S_ACC,43,T_author_v2,/은행/south Moravia지역본부,89,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,hire,S_ACC:E_S_ACC,46,T_author_v2,/은행/south Moravia지역본부,89,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,gender,S_ACC:E_S_ACC,28,T_author_v2,/은행/west Bohemia지역본부,65,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,S_ACC:E_S_ACC,37,T_author_v2,/은행/west Bohemia지역본부,65,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+26,hire,S_ACC:E_S_ACC,39,T_author_v2,/은행/west Bohemia지역본부,65,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+39,hire,S_ACC:E_S_ACC,26,T_author_v2,/은행/west Bohemia지역본부,65,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+7,gender,S_ACC:E_S_ACC,9,T_author_v2,/은행/영업본부,16,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+9,gender,S_ACC:E_S_ACC,7,T_author_v2,/은행/영업본부,16,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+5,hire,S_ACC:E_S_ACC,11,T_author_v2,/은행/영업본부,16,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,hire,S_ACC:E_S_ACC,5,T_author_v2,/은행/영업본부,16,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문,38,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,S_ACC:E_S_ACC,27,T_author_v2,/은행/재무지원부문,38,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,hire,S_ACC:E_S_ACC,13,T_author_v2,/은행/재무지원부문,38,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+13,hire,S_ACC:E_S_ACC,25,T_author_v2,/은행/재무지원부문,38,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,F,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,gender,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,M,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+11,hire,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,early,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,hire,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,late,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+8,hire,S_ACC:E_S_ACC,6,T_author_v2,/은행/재무지원부문/인사부,14,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+6,hire,S_ACC:E_S_ACC,8,T_author_v2,/은행/재무지원부문/인사부,14,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+8,S4,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-he,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-hl,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-he,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-hl,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+8,S4,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gF,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,S_ACC:E_S_ACC,4,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gM,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gF,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,S_ACC:E_S_ACC,11,T_author_v2,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gM,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+341,gender,B_BR:E_B_BR,254,T_linear,/은행,595,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+254,gender,B_BR:E_B_BR,341,T_linear,/은행,595,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+266,hire,B_BR:E_B_BR,329,T_linear,/은행,595,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+329,hire,B_BR:E_B_BR,266,T_linear,/은행,595,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,B_BR:E_B_BR,36,T_linear,/은행/central Bohemia지역본부,76,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,B_BR:E_B_BR,40,T_linear,/은행/central Bohemia지역본부,76,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,hire,B_BR:E_B_BR,48,T_linear,/은행/central Bohemia지역본부,76,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+48,hire,B_BR:E_B_BR,28,T_linear,/은행/central Bohemia지역본부,76,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,B_BR:E_B_BR,31,T_linear,/은행/east Bohemia지역본부,74,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,B_BR:E_B_BR,43,T_linear,/은행/east Bohemia지역본부,74,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_BR:E_B_BR,37,T_linear,/은행/east Bohemia지역본부,74,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_BR:E_B_BR,37,T_linear,/은행/east Bohemia지역본부,74,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,B_BR:E_B_BR,36,T_linear,/은행/north Bohemia지역본부,67,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,B_BR:E_B_BR,31,T_linear,/은행/north Bohemia지역본부,67,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_BR:E_B_BR,30,T_linear,/은행/north Bohemia지역본부,67,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+30,hire,B_BR:E_B_BR,37,T_linear,/은행/north Bohemia지역본부,67,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,B_BR:E_B_BR,28,T_linear,/은행/north Moravia지역본부,71,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,B_BR:E_B_BR,43,T_linear,/은행/north Moravia지역본부,71,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+24,hire,B_BR:E_B_BR,47,T_linear,/은행/north Moravia지역본부,71,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+47,hire,B_BR:E_B_BR,24,T_linear,/은행/north Moravia지역본부,71,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,gender,B_BR:E_B_BR,27,T_linear,/은행/south Bohemia지역본부,52,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,B_BR:E_B_BR,25,T_linear,/은행/south Bohemia지역본부,52,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+17,hire,B_BR:E_B_BR,35,T_linear,/은행/south Bohemia지역본부,52,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+35,hire,B_BR:E_B_BR,17,T_linear,/은행/south Bohemia지역본부,52,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+49,gender,B_BR:E_B_BR,40,T_linear,/은행/south Moravia지역본부,89,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,B_BR:E_B_BR,49,T_linear,/은행/south Moravia지역본부,89,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+46,hire,B_BR:E_B_BR,43,T_linear,/은행/south Moravia지역본부,89,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,hire,B_BR:E_B_BR,46,T_linear,/은행/south Moravia지역본부,89,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,gender,B_BR:E_B_BR,28,T_linear,/은행/west Bohemia지역본부,65,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,B_BR:E_B_BR,37,T_linear,/은행/west Bohemia지역본부,65,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+26,hire,B_BR:E_B_BR,39,T_linear,/은행/west Bohemia지역본부,65,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+39,hire,B_BR:E_B_BR,26,T_linear,/은행/west Bohemia지역본부,65,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+7,gender,B_BR:E_B_BR,9,T_linear,/은행/영업본부,16,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+9,gender,B_BR:E_B_BR,7,T_linear,/은행/영업본부,16,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+5,hire,B_BR:E_B_BR,11,T_linear,/은행/영업본부,16,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,hire,B_BR:E_B_BR,5,T_linear,/은행/영업본부,16,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문,38,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,B_BR:E_B_BR,27,T_linear,/은행/재무지원부문,38,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,hire,B_BR:E_B_BR,13,T_linear,/은행/재무지원부문,38,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+13,hire,B_BR:E_B_BR,25,T_linear,/은행/재무지원부문,38,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,F,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,gender,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,M,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+11,hire,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,early,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,hire,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,late,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+8,hire,B_BR:E_B_BR,6,T_linear,/은행/재무지원부문/인사부,14,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+6,hire,B_BR:E_B_BR,8,T_linear,/은행/재무지원부문/인사부,14,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+8,S4,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-he,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-hl,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-he,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-hl,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+8,S4,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gF,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,B_BR:E_B_BR,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gM,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gF,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,B_BR:E_B_BR,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gM,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+341,gender,B_RHQ:E_B_RHQ,254,T_linear,/은행,595,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+254,gender,B_RHQ:E_B_RHQ,341,T_linear,/은행,595,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+266,hire,B_RHQ:E_B_RHQ,329,T_linear,/은행,595,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+329,hire,B_RHQ:E_B_RHQ,266,T_linear,/은행,595,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,B_RHQ:E_B_RHQ,36,T_linear,/은행/central Bohemia지역본부,76,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,B_RHQ:E_B_RHQ,40,T_linear,/은행/central Bohemia지역본부,76,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,hire,B_RHQ:E_B_RHQ,48,T_linear,/은행/central Bohemia지역본부,76,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+48,hire,B_RHQ:E_B_RHQ,28,T_linear,/은행/central Bohemia지역본부,76,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,B_RHQ:E_B_RHQ,31,T_linear,/은행/east Bohemia지역본부,74,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,B_RHQ:E_B_RHQ,43,T_linear,/은행/east Bohemia지역본부,74,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_RHQ:E_B_RHQ,37,T_linear,/은행/east Bohemia지역본부,74,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_RHQ:E_B_RHQ,37,T_linear,/은행/east Bohemia지역본부,74,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,B_RHQ:E_B_RHQ,36,T_linear,/은행/north Bohemia지역본부,67,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,B_RHQ:E_B_RHQ,31,T_linear,/은행/north Bohemia지역본부,67,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,B_RHQ:E_B_RHQ,30,T_linear,/은행/north Bohemia지역본부,67,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+30,hire,B_RHQ:E_B_RHQ,37,T_linear,/은행/north Bohemia지역본부,67,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,B_RHQ:E_B_RHQ,28,T_linear,/은행/north Moravia지역본부,71,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,B_RHQ:E_B_RHQ,43,T_linear,/은행/north Moravia지역본부,71,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+24,hire,B_RHQ:E_B_RHQ,47,T_linear,/은행/north Moravia지역본부,71,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+47,hire,B_RHQ:E_B_RHQ,24,T_linear,/은행/north Moravia지역본부,71,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,gender,B_RHQ:E_B_RHQ,27,T_linear,/은행/south Bohemia지역본부,52,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,B_RHQ:E_B_RHQ,25,T_linear,/은행/south Bohemia지역본부,52,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+17,hire,B_RHQ:E_B_RHQ,35,T_linear,/은행/south Bohemia지역본부,52,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+35,hire,B_RHQ:E_B_RHQ,17,T_linear,/은행/south Bohemia지역본부,52,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+49,gender,B_RHQ:E_B_RHQ,40,T_linear,/은행/south Moravia지역본부,89,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,B_RHQ:E_B_RHQ,49,T_linear,/은행/south Moravia지역본부,89,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+46,hire,B_RHQ:E_B_RHQ,43,T_linear,/은행/south Moravia지역본부,89,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,hire,B_RHQ:E_B_RHQ,46,T_linear,/은행/south Moravia지역본부,89,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,gender,B_RHQ:E_B_RHQ,28,T_linear,/은행/west Bohemia지역본부,65,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,B_RHQ:E_B_RHQ,37,T_linear,/은행/west Bohemia지역본부,65,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+26,hire,B_RHQ:E_B_RHQ,39,T_linear,/은행/west Bohemia지역본부,65,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+39,hire,B_RHQ:E_B_RHQ,26,T_linear,/은행/west Bohemia지역본부,65,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+7,gender,B_RHQ:E_B_RHQ,9,T_linear,/은행/영업본부,16,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+9,gender,B_RHQ:E_B_RHQ,7,T_linear,/은행/영업본부,16,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+5,hire,B_RHQ:E_B_RHQ,11,T_linear,/은행/영업본부,16,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,hire,B_RHQ:E_B_RHQ,5,T_linear,/은행/영업본부,16,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문,38,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,B_RHQ:E_B_RHQ,27,T_linear,/은행/재무지원부문,38,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,hire,B_RHQ:E_B_RHQ,13,T_linear,/은행/재무지원부문,38,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+13,hire,B_RHQ:E_B_RHQ,25,T_linear,/은행/재무지원부문,38,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,F,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,gender,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,M,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+11,hire,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,early,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,hire,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,late,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+8,hire,B_RHQ:E_B_RHQ,6,T_linear,/은행/재무지원부문/인사부,14,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+6,hire,B_RHQ:E_B_RHQ,8,T_linear,/은행/재무지원부문/인사부,14,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+8,S4,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-he,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-hl,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-he,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-hl,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+8,S4,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gF,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,B_RHQ:E_B_RHQ,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gM,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gF,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,B_RHQ:E_B_RHQ,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gM,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+341,gender,F_SEC:E_F_SEC,254,T_linear,/은행,595,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+254,gender,F_SEC:E_F_SEC,341,T_linear,/은행,595,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+266,hire,F_SEC:E_F_SEC,329,T_linear,/은행,595,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+329,hire,F_SEC:E_F_SEC,266,T_linear,/은행,595,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,F_SEC:E_F_SEC,36,T_linear,/은행/central Bohemia지역본부,76,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,F_SEC:E_F_SEC,40,T_linear,/은행/central Bohemia지역본부,76,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,hire,F_SEC:E_F_SEC,48,T_linear,/은행/central Bohemia지역본부,76,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+48,hire,F_SEC:E_F_SEC,28,T_linear,/은행/central Bohemia지역본부,76,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,F_SEC:E_F_SEC,31,T_linear,/은행/east Bohemia지역본부,74,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,F_SEC:E_F_SEC,43,T_linear,/은행/east Bohemia지역본부,74,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,F_SEC:E_F_SEC,37,T_linear,/은행/east Bohemia지역본부,74,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,F_SEC:E_F_SEC,37,T_linear,/은행/east Bohemia지역본부,74,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,F_SEC:E_F_SEC,36,T_linear,/은행/north Bohemia지역본부,67,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,F_SEC:E_F_SEC,31,T_linear,/은행/north Bohemia지역본부,67,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,F_SEC:E_F_SEC,30,T_linear,/은행/north Bohemia지역본부,67,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+30,hire,F_SEC:E_F_SEC,37,T_linear,/은행/north Bohemia지역본부,67,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,F_SEC:E_F_SEC,28,T_linear,/은행/north Moravia지역본부,71,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,F_SEC:E_F_SEC,43,T_linear,/은행/north Moravia지역본부,71,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+24,hire,F_SEC:E_F_SEC,47,T_linear,/은행/north Moravia지역본부,71,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+47,hire,F_SEC:E_F_SEC,24,T_linear,/은행/north Moravia지역본부,71,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,gender,F_SEC:E_F_SEC,27,T_linear,/은행/south Bohemia지역본부,52,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,F_SEC:E_F_SEC,25,T_linear,/은행/south Bohemia지역본부,52,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+17,hire,F_SEC:E_F_SEC,35,T_linear,/은행/south Bohemia지역본부,52,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+35,hire,F_SEC:E_F_SEC,17,T_linear,/은행/south Bohemia지역본부,52,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+49,gender,F_SEC:E_F_SEC,40,T_linear,/은행/south Moravia지역본부,89,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,F_SEC:E_F_SEC,49,T_linear,/은행/south Moravia지역본부,89,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+46,hire,F_SEC:E_F_SEC,43,T_linear,/은행/south Moravia지역본부,89,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,hire,F_SEC:E_F_SEC,46,T_linear,/은행/south Moravia지역본부,89,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,gender,F_SEC:E_F_SEC,28,T_linear,/은행/west Bohemia지역본부,65,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,F_SEC:E_F_SEC,37,T_linear,/은행/west Bohemia지역본부,65,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+26,hire,F_SEC:E_F_SEC,39,T_linear,/은행/west Bohemia지역본부,65,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+39,hire,F_SEC:E_F_SEC,26,T_linear,/은행/west Bohemia지역본부,65,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+7,gender,F_SEC:E_F_SEC,9,T_linear,/은행/영업본부,16,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+9,gender,F_SEC:E_F_SEC,7,T_linear,/은행/영업본부,16,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+5,hire,F_SEC:E_F_SEC,11,T_linear,/은행/영업본부,16,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,hire,F_SEC:E_F_SEC,5,T_linear,/은행/영업본부,16,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문,38,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,F_SEC:E_F_SEC,27,T_linear,/은행/재무지원부문,38,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,hire,F_SEC:E_F_SEC,13,T_linear,/은행/재무지원부문,38,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+13,hire,F_SEC:E_F_SEC,25,T_linear,/은행/재무지원부문,38,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,F,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,gender,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,M,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+11,hire,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,early,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,hire,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,late,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+8,hire,F_SEC:E_F_SEC,6,T_linear,/은행/재무지원부문/인사부,14,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+6,hire,F_SEC:E_F_SEC,8,T_linear,/은행/재무지원부문/인사부,14,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+8,S4,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-he,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-hl,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-he,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-hl,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+8,S4,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gF,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,F_SEC:E_F_SEC,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gM,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gF,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,F_SEC:E_F_SEC,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gM,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+341,gender,H_GRP:E_H_GRP,254,T_linear,/은행,595,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+254,gender,H_GRP:E_H_GRP,341,T_linear,/은행,595,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+266,hire,H_GRP:E_H_GRP,329,T_linear,/은행,595,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+329,hire,H_GRP:E_H_GRP,266,T_linear,/은행,595,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,H_GRP:E_H_GRP,36,T_linear,/은행/central Bohemia지역본부,76,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,H_GRP:E_H_GRP,40,T_linear,/은행/central Bohemia지역본부,76,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,hire,H_GRP:E_H_GRP,48,T_linear,/은행/central Bohemia지역본부,76,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+48,hire,H_GRP:E_H_GRP,28,T_linear,/은행/central Bohemia지역본부,76,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,H_GRP:E_H_GRP,31,T_linear,/은행/east Bohemia지역본부,74,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,H_GRP:E_H_GRP,43,T_linear,/은행/east Bohemia지역본부,74,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,H_GRP:E_H_GRP,37,T_linear,/은행/east Bohemia지역본부,74,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,H_GRP:E_H_GRP,37,T_linear,/은행/east Bohemia지역본부,74,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+31,gender,H_GRP:E_H_GRP,36,T_linear,/은행/north Bohemia지역본부,67,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+36,gender,H_GRP:E_H_GRP,31,T_linear,/은행/north Bohemia지역본부,67,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,hire,H_GRP:E_H_GRP,30,T_linear,/은행/north Bohemia지역본부,67,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+30,hire,H_GRP:E_H_GRP,37,T_linear,/은행/north Bohemia지역본부,67,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,gender,H_GRP:E_H_GRP,28,T_linear,/은행/north Moravia지역본부,71,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,H_GRP:E_H_GRP,43,T_linear,/은행/north Moravia지역본부,71,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+24,hire,H_GRP:E_H_GRP,47,T_linear,/은행/north Moravia지역본부,71,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+47,hire,H_GRP:E_H_GRP,24,T_linear,/은행/north Moravia지역본부,71,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,gender,H_GRP:E_H_GRP,27,T_linear,/은행/south Bohemia지역본부,52,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,H_GRP:E_H_GRP,25,T_linear,/은행/south Bohemia지역본부,52,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+17,hire,H_GRP:E_H_GRP,35,T_linear,/은행/south Bohemia지역본부,52,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+35,hire,H_GRP:E_H_GRP,17,T_linear,/은행/south Bohemia지역본부,52,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+49,gender,H_GRP:E_H_GRP,40,T_linear,/은행/south Moravia지역본부,89,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+40,gender,H_GRP:E_H_GRP,49,T_linear,/은행/south Moravia지역본부,89,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+46,hire,H_GRP:E_H_GRP,43,T_linear,/은행/south Moravia지역본부,89,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+43,hire,H_GRP:E_H_GRP,46,T_linear,/은행/south Moravia지역본부,89,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+37,gender,H_GRP:E_H_GRP,28,T_linear,/은행/west Bohemia지역본부,65,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+28,gender,H_GRP:E_H_GRP,37,T_linear,/은행/west Bohemia지역본부,65,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+26,hire,H_GRP:E_H_GRP,39,T_linear,/은행/west Bohemia지역본부,65,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+39,hire,H_GRP:E_H_GRP,26,T_linear,/은행/west Bohemia지역본부,65,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+7,gender,H_GRP:E_H_GRP,9,T_linear,/은행/영업본부,16,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+9,gender,H_GRP:E_H_GRP,7,T_linear,/은행/영업본부,16,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+5,hire,H_GRP:E_H_GRP,11,T_linear,/은행/영업본부,16,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,hire,H_GRP:E_H_GRP,5,T_linear,/은행/영업본부,16,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+27,gender,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문,38,F,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,H_GRP:E_H_GRP,27,T_linear,/은행/재무지원부문,38,M,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+25,hire,H_GRP:E_H_GRP,13,T_linear,/은행/재무지원부문,38,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+13,hire,H_GRP:E_H_GRP,25,T_linear,/은행/재무지원부문,38,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+11,gender,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,F,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,gender,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,M,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+11,hire,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,early,0/0,0/0,1/0,1/0,1/0,2/0,1/0,1/0,2/0,,,,R1,release|R1,R1|release
+4,hire,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,late,0/0,1/0,1/0,1/0,2/0,2/0,1/0,2/0,2/0,,,,R2-unit,release|R2-unit,R2-unit|release
+8,hire,H_GRP:E_H_GRP,6,T_linear,/은행/재무지원부문/인사부,14,early,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+6,hire,H_GRP:E_H_GRP,8,T_linear,/은행/재무지원부문/인사부,14,late,1/0,1/0,1/0,2/0,2/0,2/0,2/0,2/0,2/0,,,,release,release|release,release|release
+8,S4,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-he,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gF→G09U-010-hl,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-he,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-gM→G09U-010-hl,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,
+8,S4,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gF,,,,,,,,,,0/0,0/0,2/0,R1|R1,,
+7,S4,H_GRP:E_H_GRP,4,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-he→G09U-010-gM,,,,,,,,,,0/0,1/0,2/0,R1|R2-unit,,
+7,S4,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gF,,,,,,,,,,0/0,1/0,2/0,R2-unit|R1,,
+8,S4,H_GRP:E_H_GRP,11,T_linear,/은행/재무지원부문/수신기획부,15,G09U-010-hl→G09U-010-gM,,,,,,,,,,0/0,2/0,2/0,R2-unit|R2-unit,,

@@ -1,0 +1,23 @@
+{
+ "experiment": "E22_lower_regression",
+ "run_at": "2026-11-19T09:18:47.831762+00:00",
+ "seed": null,
+ "k": 5,
+ "code": {
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "8c485e493690a127021fc211209f50ca6def1739b4d2237502dea06e4ba9469f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "432bbdd3dad63e37eccea3ec71622976bf729a0e9e24ce21f263d5ac29720cd8",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "f62b8da97eb13a4d73a0e5ac07e75f2d945ea19abb9f6225608e94a81ceb9a68",
+  "experiments/E22_lower_regression/before/pipeline_20261114.py": "9f73f76a4efff6b04260fb4fe7f20860c8f25fbc7e4883ae1bc2d7dfdfc4d89f",
+  "experiments/E22_lower_regression/before/search_20261114.py": "844bf46de1c0354ad1b126364a48fb1abafbfcf99be0d93f73d3b82626e5fd45",
+  "experiments/E22_lower_regression/run.py": "f43e968fdcb6ed8792806e08c60bf70789023e5213ce8509cfddc2a7f6c2fbfa"
+ },
+ "versions": {
+  "python": "3.12.16"
+ }
+}

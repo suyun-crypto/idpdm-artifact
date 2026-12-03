@@ -1,0 +1,97 @@
+{
+ "gates": [
+  {
+   "name": "A1 조각 2,600개의 문장이 모두 해석됨",
+   "pass": true,
+   "detail": "{'nonperson': 199, 'person': 1496, 'membership': 904, 'text': 1}, 해석 못 한 문장 0",
+   "kind": "check"
+  },
+  {
+   "name": "A2 조각에 적힌 수가 원본 DB에서 재현됨 (거래 금액·잔액 합계 제외, 정확 일치)",
+   "pass": true,
+   "detail": "대조 6,083건 중 정확 대조 실패 조각 0개",
+   "kind": "check"
+  },
+  {
+   "name": "A3 거래 금액·잔액 합계는 근사 재현 (상대 오차 ≤ 0.001)",
+   "pass": true,
+   "detail": "{'TA': 78, 'AB': 78}, 최대 상대 오차 TA 1.66e-05, AB 7.44e-04, 정확히 같은 것 5개",
+   "kind": "check"
+  },
+  {
+   "name": "A4 RS·SC 조각은 사람 단위 열을 쓰지 않음: RS는 district 표만으로 재현, SC는 스키마 문장",
+   "pass": true,
+   "detail": "199개 (RS 78, SC 121)",
+   "kind": "check"
+  },
+  {
+   "name": "A5 값의 영역: 0 이상으로 둔 열에 음수 없음. 음수가 있는 열은 계좌 잔액뿐 (하한 없이 처리)",
+   "pass": true,
+   "detail": "잔액이 음수인 계좌 39개",
+   "kind": "check"
+  },
+  {
+   "name": "A6 사람 속성 tier 3 조각의 분류는 모두 2",
+   "pass": true,
+   "detail": "835개",
+   "kind": "check"
+  },
+  {
+   "name": "A7 원본에서 계산한 집단 크기 = 조각의 subject_count 라벨 (TA는 라벨이 거래 건수라 제외; SAR-00001은 라벨이 부실 76건, 진술의 집단은 대출 682건)",
+   "pass": true,
+   "detail": "불일치 조각 ['SAR-00001']",
+   "kind": "check"
+  },
+  {
+   "name": "B1 답을 아는 사례",
+   "pass": true,
+   "detail": "18/18",
+   "kind": "check"
+  },
+  {
+   "name": "B2 무작위 교차 검산: 두 풀이 경로의 확정 집합이 같음",
+   "pass": true,
+   "detail": "400/400 (진술 1개 100, 2~4개 300; 확정이 하나라도 있는 사례 283)",
+   "kind": "check"
+  },
+  {
+   "name": "B3 자격 있는 tier 3 조각은 새로 확정하는 칸이 없음 (모두 아는 값)",
+   "pass": true,
+   "detail": "자격 있는 (요청자, 조각) 2,224쌍 중 확정 0; 자격 없는 11,136쌍 중 확정이 없는 것 0",
+   "kind": "check"
+  },
+  {
+   "name": "B4 분류 규칙: 조각 하나로 확정되면 허용된 값의 귀결, 결합으로만 확정되면 상한 초과",
+   "pass": true,
+   "detail": "3/3",
+   "kind": "check"
+  },
+  {
+   "name": "C1 E2 재현: 질의 559, 공개가 있는 질의 318, 공개 조각 325",
+   "pass": true,
+   "detail": "559, 318, 325",
+   "kind": "check"
+  },
+  {
+   "name": "C2 E2: 상한 초과 0 (결합으로만 얻는 값, 또는 자격 없는 조각에서 나온 값)",
+   "pass": true,
+   "detail": "상한 초과 질의 0/318, 칸 0. 참고: 확정이 있는 질의 9, 확정 칸 57, 경로 {'homogeneous': 9} (모두 자격 있는 조각 하나의 귀결)",
+   "kind": "result"
+  },
+  {
+   "name": "D1 저자 표 전수 재현: 엔진이 공개한 (요청자, 조각) 7,956쌍",
+   "pass": true,
+   "detail": "7,956 / 41,600",
+   "kind": "check"
+  },
+  {
+   "name": "D2 저자 표 전수: 상한 초과 0",
+   "pass": true,
+   "detail": "상한 초과 쌍 0/7,956, 칸 0. 참고: 확정이 있는 쌍 72, 확정 칸 358; F_SAL·RM t2 23, S_ACC·FA t2 26, S_ACC·RM t2 23; 경로 {'homogeneous': 46, 'single': 26}",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true,
+ "checks_pass": true,
+ "note": "kind=check 는 판정기와 재현의 점검, kind=result 는 '상한 초과 0'이라는 결과 주장. 확정 건수는 참고로 detail 에 적는다."
+}

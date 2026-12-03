@@ -1,0 +1,45 @@
+{
+ "schema": 2,
+ "q_exceed_queries": 0,
+ "q_exceed_cells": 0,
+ "s_exceed_pairs": 0,
+ "s_exceed_cells": 0,
+ "table": "T07_random_d25_rules",
+ "kind": "random",
+ "cells": 43,
+ "table_sha_ok": true,
+ "coords": 4536,
+ "cedar_allow": 615,
+ "stored_cedar_allow": 615,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "queries": 559,
+ "queries_with_release": 37,
+ "harness_released": 38,
+ "stored_harness_released": 38,
+ "stored_queries_with_release": 37,
+ "q_leak_queries": 0,
+ "q_leaked_cells": 0,
+ "q_leak_by": {},
+ "q_mechanism": {},
+ "q_small_unknown_groups": {},
+ "frag_released": 2022,
+ "stored_frag_released": 2022,
+ "s_leak_pairs": 1,
+ "s_leaked_cells": 1,
+ "s_leak_by": {
+  "LN|t2": 1
+ },
+ "s_mechanism": {
+  "single": 1
+ },
+ "s_leak_attr_to_col": {
+  "LN→amount": 1
+ },
+ "s_small_unknown_groups": {
+  "4": 5,
+  "3": 4,
+  "2": 2
+ },
+ "seconds": 30.1
+}

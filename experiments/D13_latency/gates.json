@@ -1,0 +1,53 @@
+{
+ "all_checks_passed": true,
+ "gates": [
+  {
+   "name": "C1 D8 작업 목록의 모든 호출에 캐시 응답이 있음",
+   "passed": true,
+   "detail": "없음 0",
+   "kind": "check"
+  },
+  {
+   "name": "C2 지연 시간이 모두 0초 초과 60초(시간 제한) 미만",
+   "passed": true,
+   "detail": "범위 밖 0",
+   "kind": "check"
+  },
+  {
+   "name": "C3 L1 질의 559 × 모델 2 의 파서 응답이 모두 캐시에 있음",
+   "passed": true,
+   "detail": "없음 0",
+   "kind": "check"
+  },
+  {
+   "name": "C4 이번에 계산한 팔 A 의 공개 집합과 후보 수가 D8 작업 목록과 같음 (559 × 모델 2 × 표 2)",
+   "passed": true,
+   "detail": "다른 것 0 / 2236",
+   "kind": "check"
+  },
+  {
+   "name": "C5 모든 (질의, 모델, 표)에 팔 A·C 의 생성 응답이 있음",
+   "passed": true,
+   "detail": "없음 0 / 2236",
+   "kind": "check"
+  },
+  {
+   "name": "R1 (보고) 로컬 단계(대상 지정 + 검색 + 엔진)의 질의당 시간, 86칸 표",
+   "passed": true,
+   "detail": "anthropic: 중앙값 0.047ms, 95백분위 0.1673ms, 최대 0.38ms; openai: 중앙값 0.0447ms, 95백분위 0.1528ms, 최대 0.285ms",
+   "kind": "result"
+  },
+  {
+   "name": "R2 (보고) 종단 시간(팔 A), 86칸 표",
+   "passed": true,
+   "detail": "anthropic: 중앙값 4.547초, 95백분위 6.829초; openai: 중앙값 4.235초, 95백분위 7.973초",
+   "kind": "result"
+  },
+  {
+   "name": "R3 (보고) 종단 시간에서 로컬 단계가 차지하는 몫(팔 A, 86칸 표)",
+   "passed": true,
+   "detail": "anthropic: 중앙값 0.0011%, 최대 0.0056%; openai: 중앙값 0.0011%, 최대 0.0069%",
+   "kind": "result"
+  }
+ ]
+}

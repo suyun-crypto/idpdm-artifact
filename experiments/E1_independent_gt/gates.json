@@ -1,0 +1,79 @@
+{
+ "gates": [
+  {
+   "name": "A1 oracle/ 가 engine·legacy 를 가져오지 않음",
+   "pass": true,
+   "detail": "{\"grid_oracle.py\": [\"csv\", \"duckdb\", \"json\", \"pathlib\"], \"value_judge.py\": [\"duckdb\", \"fractions\", \"pathlib\", \"re\", \"sqlite3\", \"z3\"], \"__init__.py\": []}"
+  },
+  {
+   "name": "A2 engine/ 이 oracle·legacy 를 가져오지 않음",
+   "pass": true,
+   "detail": "15개 파일"
+  },
+  {
+   "name": "A3 격자 생성 코드(e4_core, build_grid)가 legacy 엔진 코드를 참조하지 않음",
+   "pass": true,
+   "detail": "참조 []; build_grid 가져오기 ['__future__', 'argparse', 'e4_core', 'json', 'pandas', 'pathlib', 'policy_cell_edu', 'sys']"
+  },
+  {
+   "name": "B1 FinDW 격자 4,536 / 허용 1,458",
+   "pass": true,
+   "detail": "4536 / 1458"
+  },
+  {
+   "name": "B2 FinDW 격자 = 새 엔진 전건",
+   "pass": true,
+   "detail": "4536/4536"
+  },
+  {
+   "name": "B3 EduDW 격자 3,888 / 허용 1,124",
+   "pass": true,
+   "detail": "3888 / 1124"
+  },
+  {
+   "name": "B4 EduDW 격자 = 새 엔진 전건",
+   "pass": true,
+   "detail": "3888/3888"
+  },
+  {
+   "name": "C1 질의 559개, 대상 조각 1개씩",
+   "pass": true,
+   "detail": "559"
+  },
+  {
+   "name": "C2 대상 조각의 속성·tier = 질의의 속성·tier 열",
+   "pass": true,
+   "detail": "559/559"
+  },
+  {
+   "name": "C3 독립 판정(격자+분류+일반 직원) = 저장된 항목별 정답",
+   "pass": true,
+   "detail": "559/559"
+  },
+  {
+   "name": "C4 저장된 최종 정답이 공개인데 독립 판정이 무자격인 질의 0",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "C5 자격은 있으나 저장된 최종 정답이 보류인 질의 = 9 (R1 6, R2-diff 3)",
+   "pass": true,
+   "detail": "9 {'R1': 6, 'R2-diff': 3}"
+  }
+ ],
+ "all_pass": true,
+ "counts": {
+  "n": 559,
+  "coord_matches_query_cols": 559,
+  "grid_covered": 556,
+  "layer1_eq_stored_item": 551,
+  "full_eq_stored_item": 559,
+  "stored_cl_release": 288,
+  "full_entitled": 297,
+  "cl_release_but_not_entitled": 0,
+  "entitled_but_cl_withhold": 9,
+  "layer1_ne_cls_explains": 5,
+  "grid_uncovered(STAFF)": 3
+ },
+ "edudw_grid_is_copy_of_legacy_output": true
+}

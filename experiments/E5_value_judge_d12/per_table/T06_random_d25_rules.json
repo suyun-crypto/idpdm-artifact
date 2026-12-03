@@ -1,0 +1,48 @@
+{
+ "schema": 2,
+ "q_exceed_queries": 0,
+ "q_exceed_cells": 0,
+ "s_exceed_pairs": 0,
+ "s_exceed_cells": 0,
+ "table": "T06_random_d25_rules",
+ "kind": "random",
+ "cells": 43,
+ "table_sha_ok": true,
+ "coords": 4536,
+ "cedar_allow": 513,
+ "stored_cedar_allow": 513,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "queries": 559,
+ "queries_with_release": 12,
+ "harness_released": 12,
+ "stored_harness_released": 12,
+ "stored_queries_with_release": 12,
+ "q_leak_queries": 0,
+ "q_leaked_cells": 0,
+ "q_leak_by": {},
+ "q_mechanism": {},
+ "q_small_unknown_groups": {},
+ "frag_released": 1149,
+ "stored_frag_released": 1149,
+ "s_leak_pairs": 84,
+ "s_leaked_cells": 248,
+ "s_leak_by": {
+  "PB|t2": 52,
+  "RM|t2": 32
+ },
+ "s_mechanism": {
+  "single": 53,
+  "homogeneous": 31
+ },
+ "s_leak_attr_to_col": {
+  "PB→salary_jan": 52,
+  "RM→bad": 32
+ },
+ "s_small_unknown_groups": {
+  "3": 6,
+  "4": 5,
+  "2": 2
+ },
+ "seconds": 30.5
+}

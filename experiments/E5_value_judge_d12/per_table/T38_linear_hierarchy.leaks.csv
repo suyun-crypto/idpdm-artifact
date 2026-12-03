@@ -1,0 +1,8 @@
+table,unit,id,requester,released,mechanism,n_leaked_cells,n_exceed_cells,leaked_cells
+T38_linear_hierarchy,fragment,G07-00681,B_RHQ:E_B_RHQ,G07-00681,single,1,0,salary_jan:E_B_RHQ
+T38_linear_hierarchy,fragment,G09-00680,B_RHQ:E_B_RHQ,G09-00680,single,1,0,salary_jan:E_B_RHQ
+T38_linear_hierarchy,fragment,G11-02390,B_RHQ:E_B_RHQ,G11-02390,single,1,0,logon:E_B_RHQ
+T38_linear_hierarchy,fragment,G07-00594,H_GRP:E_H_GRP,G07-00594,single,1,0,salary_jan:E_H_GRP
+T38_linear_hierarchy,fragment,G07-00597,H_GRP:E_H_GRP,G07-00597,single,1,0,salary_jan:E_S_DIV
+T38_linear_hierarchy,fragment,G07-00606,H_GRP:E_H_GRP,G07-00606,single,1,0,salary_jan:E_H_HR
+T38_linear_hierarchy,fragment,G07-00615,H_GRP:E_H_GRP,G07-00615,single,1,0,salary_jan:E0004

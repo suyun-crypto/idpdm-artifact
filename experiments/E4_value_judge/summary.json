@@ -1,0 +1,149 @@
+{
+ "source": {
+  "fragments": 2600,
+  "kinds": {
+   "nonperson": 199,
+   "person": 1496,
+   "membership": 904,
+   "text": 1
+  },
+  "checks": 6083,
+  "exact_fail": 0,
+  "approx": {
+   "by_attr": {
+    "TA": 78,
+    "AB": 78
+   },
+   "exact_equal": 5
+  },
+  "negative_balance_accounts": 39
+ },
+ "selftest": {
+  "cases": [
+   [
+    "1명 집계",
+    true
+   ],
+   [
+    "3명 합계",
+    true
+   ],
+   [
+    "2명 합계, 한 명은 아는 값",
+    true
+   ],
+   [
+    "차분: 6명 합계와 그중 5명 합계",
+    true
+   ],
+   [
+    "세 조각의 결합: A+B, B+C, A+C",
+    true
+   ],
+   [
+    "두 조각 A+B, B+C",
+    true
+   ],
+   [
+    "연체율 0% (7건)",
+    true
+   ],
+   [
+    "연체율 100% (7건)",
+    true
+   ],
+   [
+    "연체율 3/7",
+    true
+   ],
+   [
+    "이진 결합: 7건 중 3, 그중 4건 중 3 → 나머지 3건은 0",
+    true
+   ],
+   [
+    "0 이상 금액의 합이 0",
+    true
+   ],
+   [
+    "하한 없는 열(잔액)의 합이 0",
+    true
+   ],
+   [
+    "최댓값, 미지 1건",
+    true
+   ],
+   [
+    "최댓값, 미지 2건",
+    true
+   ],
+   [
+    "최댓값 90 과 2건 합 180",
+    true
+   ],
+   [
+    "부실합: 미지 대출 1건의 부실 금액 > 0",
+    true
+   ],
+   [
+    "횟수 2명 합이 1",
+    true
+   ],
+   [
+    "개별 범주 값",
+    true
+   ]
+  ],
+  "random_agree": "400/400",
+  "entitled_pairs": 2224,
+  "unentitled_pairs": 11136,
+  "unentitled_no_leak": 0
+ },
+ "e2": {
+  "exceed_queries": 0,
+  "exceed_cells": 0,
+  "determined_mechanism_queries": {
+   "homogeneous": 9
+  },
+  "queries_with_release": 318,
+  "released_fragments": 325,
+  "fragment_kinds": {
+   "person": 185,
+   "membership": 91,
+   "nonperson": 49
+  },
+  "determined_queries": 9,
+  "determined_cells": 57,
+  "sets_with_unknown_cells": 55,
+  "small_unknown_groups": {},
+  "determined_by": {
+   "('F_SAL', 'RM', 2)": 6,
+   "('S_ACC', 'RM', 2)": 3
+  }
+ },
+ "sweep_author": {
+  "released_pairs": 7956,
+  "fragment_kinds": {
+   "nonperson": 1369,
+   "membership": 2869,
+   "person": 3717,
+   "text": 1
+  },
+  "exceed_pairs": 0,
+  "exceed_cells": 0,
+  "determined_pairs": 72,
+  "determined_cells": 358,
+  "determined_mechanism_pairs": {
+   "homogeneous": 46,
+   "single": 26
+  },
+  "determined_by": {
+   "F_SAL|RM|t2": 23,
+   "S_ACC|FA|t2": 26,
+   "S_ACC|RM|t2": 23
+  },
+  "small_unknown_groups": {
+   "3": 1
+  }
+ },
+ "seconds": 8.3
+}

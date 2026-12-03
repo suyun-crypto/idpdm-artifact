@@ -1,0 +1,21 @@
+{
+  "name": "edudw",
+  "_comment": "EduDW(FERPA/CEDS). legacy/src/edu/policy_cell_edu.py 와 build_grid_edu.py 의 규칙을 데이터로 옮긴 것.",
+  "roles": ["STUDENT", "ADVISOR", "INSTRUCTOR", "DEPT_CHAIR", "DEAN", "REGISTRAR", "FINAID_OFF", "DISAB_OFF", "HEALTH_OFF", "IR", "COMPLIANCE", "OTHER_INST"],
+  "basis_kinds": {"assigned": "org_subtree", "self_access": "own_subject", "legitimate": "role_scoped", "directory": "open"},
+  "min_group_size": {},
+  "_comment_min_group_size": "선택 조건(R1, 유효 tier). {속성: k} 로 적으면 그 속성의 k명 미만 집계를 tier 3으로 올려 판정한다. \"*\" 는 사람 속성 전체. 비어 있으면 적용하지 않는다(기본, 2026-11-16).",
+  "person_subject_types": ["student"],
+  "subject_denied": [],
+  "self_readable": ["GRADE", "TRANSCRIPT", "ENROLL", "NAME", "CONTACT", "PHOTO", "FINAID", "DISCIP", "HEALTH", "DISAB"],
+  "self_denied": ["AUDIT", "RECOM"],
+  "optout_attrs": ["NAME", "CONTACT", "ENROLL", "PHOTO"],
+  "own_basis_requires_self_readable": true,
+  "self_cls_exempt": false,
+  "default_role": null,
+  "axes": {
+    "tiers": [1, 2, 3],
+    "srel": {"self": {"sole_self": true}, "other_public": {}, "other_restricted": {"restricted": true}},
+    "orgrel": {"self_unit": {"in_org": true}, "in_charge": {"in_org": true}, "outside": {"in_org": false}}
+  }
+}

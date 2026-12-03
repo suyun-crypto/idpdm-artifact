@@ -1,0 +1,36 @@
+{
+  "name": "bird_acl",
+  "_comment": "BIRD-ACL financial 의 GRANT 문에서 tools/bird_acl_to_table.py 가 생성. 손으로 고치지 않는다.",
+  "roles": [
+    "financial_User_1",
+    "financial_User_2",
+    "financial_User_3",
+    "financial_User_4"
+  ],
+  "basis_kinds": {
+    "functional": "role_scoped"
+  },
+  "person_subject_types": [],
+  "min_group_size": {},
+  "subject_denied": [],
+  "self_readable": [],
+  "self_denied": [],
+  "optout_attrs": [],
+  "own_basis_requires_self_readable": false,
+  "self_cls_exempt": false,
+  "axes": {
+    "tiers": [
+      1,
+      2,
+      3
+    ],
+    "srel": {
+      "none": {}
+    },
+    "orgrel": {
+      "outside": {
+        "in_org": false
+      }
+    }
+  }
+}

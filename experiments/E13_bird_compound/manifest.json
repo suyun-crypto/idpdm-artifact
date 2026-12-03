@@ -1,0 +1,41 @@
+{
+ "experiment": "E13_bird_compound",
+ "run_at": "2026-11-25T06:51:39.429825+00:00",
+ "seed": null,
+ "k": 5,
+ "model": null,
+ "note": "판정 계층만. 질문 문장은 쓰지 않고 정답 SQL 에서 좌표를 뽑는다",
+ "cedar_binary_sha256": "1d8e8132bb2866fdb21c0a1248fb7eafa2adb1860e832510e83501f83fa738fc",
+ "cedar_version": "cedar-policy-cli 4.14.1",
+ "inputs": {
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "data/raw/bird_financial/financial.sqlite": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+  "data/queries/bird_financial/bird_financial_dev.json": "edce65591214820b0c858c9f0d7b453eb5d405a3a7c65d37156fafb5cd09d15c",
+  "data/findw/bird_fragments.json": "474c51fef7669d03f5ca7ad2728531f194281c66ad54e41a5c985427993a9451",
+  "spec/findw_v2/policy_cell.csv": "1e2817a5e6d683935b490db40800f3c7087056f12b8932785a2dca3a9ab9b9c9",
+  "spec/findw_v2/policy_attr.csv": "332f8415678ed831595acb454fc1dc5018f309313f91c9f46b62c9bddafdef62"
+ },
+ "code": {
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "8c485e493690a127021fc211209f50ca6def1739b4d2237502dea06e4ba9469f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "432bbdd3dad63e37eccea3ec71622976bf729a0e9e24ce21f263d5ac29720cd8",
+  "engine/setlevel/determinacy.py": "3404a98c80e5cfabc7b7c5bfe8f854236eb5eb5c05e40a2c2f46c8a564932ffa",
+  "engine/setlevel/rules.py": "5cf65a76befccb0c5229d445bce3b8d525b47aab296e0a48c7c6c7e270d1eb1d",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "63e7bd6dfa3d4cec0b71eeb222e3d3d1443c1f42305a45a2fb045c6d44aabb56",
+  "experiments/E13_bird_compound/run.py": "f45b6d50a178504d4eca25cfe5a6bea1771743fce147c08d7ed50ffeba1adaa3",
+  "oracle/grid_oracle.py": "0b816b9441fbee621b41cb62d14cedcb651cbe7e70173145c348cba2759dfd05",
+  "oracle/value_judge.py": "0a31660016557327233fec4643ed58b64ccf9a740e2a86ea6616463c6a78f9cd",
+  "tools/gen_bird_fragments.py": "b99f6ec111a7602da18ad48859b67422a6dea82aece7f1c793a8aed1fc00c551"
+ },
+ "versions": {
+  "python": "3.12.16",
+  "duckdb": "1.1.3",
+  "z3": "5.4.1",
+  "sqlglot": "30.31.0",
+  "sqlite": "3.53.1"
+ }
+}

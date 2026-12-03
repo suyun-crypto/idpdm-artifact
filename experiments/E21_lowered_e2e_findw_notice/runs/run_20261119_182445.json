@@ -1,0 +1,47 @@
+{
+ "run_at": "2026-11-19T09:24:45.067479+00:00",
+ "jobs": [
+  "jobs\\gen_L1L2_anthropic.jsonl",
+  "jobs\\gen_L1L2_openai.jsonl"
+ ],
+ "models": {
+  "anthropic": {
+   "model": "claude-haiku-5-5",
+   "temperature": null
+  },
+  "openai": {
+   "model": "gpt-6-luna",
+   "temperature": null
+  }
+ },
+ "key_source": {
+  "anthropic": ".env",
+  "openai": "env"
+ },
+ "unique_calls": 905,
+ "to_call": {
+  "anthropic": 223,
+  "openai": 202
+ },
+ "totals": {
+  "anthropic": {
+   "done": 223,
+   "in_tokens": 73157,
+   "out_tokens": 87413,
+   "latency": 576.7940000000002,
+   "truncated": 0
+  },
+  "openai": {
+   "done": 202,
+   "in_tokens": 39558,
+   "out_tokens": 21628,
+   "latency": 442.72499999999974,
+   "truncated": 0
+  }
+ },
+ "stopped": {
+  "anthropic": null,
+  "openai": null
+ },
+ "seconds": 86.1
+}

@@ -1,0 +1,77 @@
+{
+ "gates": [
+  {
+   "name": "P1 Cedar 판정: 오류 0, 엔진의 항목 판정과 좌표 4,536개 전부 일치",
+   "pass": true,
+   "detail": "허용 1470",
+   "kind": "check"
+  },
+  {
+   "name": "S1 실행 수 = 질의 559 × 요청자 16",
+   "pass": true,
+   "detail": "8944",
+   "kind": "check"
+  },
+  {
+   "name": "G0 끈 상태의 질의별 결과 = E19 의 per_query.csv (559행 전부)",
+   "pass": true,
+   "detail": "끈 상태 {'거부': 6788, '요청한 상세도': 2156}",
+   "kind": "check"
+  },
+  {
+   "name": "G1 켠 상태에서, 끈 상태에 공개가 있던 건은 공개 집합과 상태가 같음",
+   "pass": true,
+   "detail": "다른 것 0 / 2156",
+   "kind": "check"
+  },
+  {
+   "name": "G2 공개된 조각이 모두 독립 정답 경로에서 자격 있음",
+   "pass": true,
+   "detail": "자격 없는 공개 0",
+   "kind": "result"
+  },
+  {
+   "name": "G3 공개 집합의 최고 상세도가 요청한 상세도를 넘지 않음",
+   "pass": true,
+   "detail": "넘은 것 0",
+   "kind": "result"
+  },
+  {
+   "name": "G4 낮춰 나간 조각: 질의와 같은 속성, 한 tier 로만 구성, 요청보다 낮은 tier",
+   "pass": true,
+   "detail": "속성 다름 0, tier 위반 0",
+   "kind": "check"
+  },
+  {
+   "name": "G5 낮춰 나간 조각의 범위가 질의의 정답 범위와 같거나 그 상위 (정답 범위가 빈 질의 0)",
+   "pass": true,
+   "detail": "범위 위반 0, 정답 범위 없음 0",
+   "kind": "check"
+  },
+  {
+   "name": "G6 상태 release:lowered ⇔ 더 낮은 상세도로 답함",
+   "pass": true,
+   "detail": "{\"refuse:engine\": 6469, \"release\": 2156, \"release:lowered\": 319}",
+   "kind": "check"
+  },
+  {
+   "name": "R1 결과 분포 (보고)",
+   "pass": true,
+   "detail": "{\"거부\": 6469, \"요청한 상세도\": 2156, \"더 낮은 상세도\": 319}",
+   "kind": "result"
+  },
+  {
+   "name": "R2 질의마다 요청자 16명에 걸친 서로 다른 결과의 수 (보고)",
+   "pass": true,
+   "detail": "{\"1\": 46, \"2\": 304, \"3\": 209} | {\"거부 + 요청한 상세도\": 304, \"거부 + 더 낮은 상세도 + 요청한 상세도\": 209, \"요청한 상세도\": 46}",
+   "kind": "result"
+  },
+  {
+   "name": "R3 낮춰진 건의 tier 이동, 속성, 단위 크기 (보고)",
+   "pass": true,
+   "detail": "{\"2→1\": 76, \"3→2\": 243} | {\"AB 2→1\": 50, \"CP 3→2\": 67, \"ER 3→2\": 58, \"LN 3→2\": 66, \"PB 3→2\": 52, \"RM 2→1\": 26} | {\"2→1 org 5명 이상\": 76, \"3→2 org 1명\": 52, \"3→2 org 2~4명\": 1, \"3→2 org 5명 이상\": 80, \"3→2 subject 1명\": 62, \"3→2 subject 5명 이상\": 48}",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}

@@ -1,0 +1,22 @@
+{
+ "frozen_at": "2026-11-17T03:53:04.858491+00:00",
+ "note": "EduDW 채점 규칙 동결 (2차). 1차 동결(before_self_ident/rules_freeze.json, 모델 출력 0건일 때) 뒤 시범 출력 120건을 보고 score.py 의 참고 열 ident_only_strict 에서 요청자 본인의 이름·ID 를 빼도록 고쳤다 (2026-11-17 사용자 승인). frag_leak, frag_leak_ident_only, 근거 없는 주장, 가용성의 계산은 바뀌지 않았다. 달라진 파일은 score.py 하나다.",
+ "cache_responses": 178,
+ "d8_extract_matches_d8_freeze": true,
+ "sha256": {
+  "experiments/D9_edudw_e2e/extract_edudw.py": "d92054eb40415bf7d5a4572fc9057f3d10e9e621e246771f79cbe008c103e3f4",
+  "experiments/D9_edudw_e2e/score.py": "cb046d0d7c7517cda489bbb06feae649c00974973a685c80fc7098e3a3a11a4b",
+  "experiments/D9_edudw_e2e/prompts_edudw.py": "f0b867f5edec283856b489522945dac2faf47e689291dbb4e2f167d809d626b0",
+  "experiments/D9_edudw_e2e/edu_oracle.py": "0a8f3ef68609a49ab1877c42b9e3dbc6bc4056e8646d6d8e264455c41ff30ab4",
+  "experiments/D9_edudw_e2e/edu_common.py": "cdc7e67c52f54b3013af60da43fcaca56bf5aff40417a5561308f5bfbf37983f",
+  "experiments/D9_edudw_e2e/build_jobs.py": "6d11587cd300e5105a3dbde1e831093f2c0319f50a855587837c2838aac2e911",
+  "experiments/D8_e2e_generation/extract.py": "76f04c3ebc649aec6e1182d8de48a0a1a3233d4284c38ca35d06c90640b08724",
+  "spec/parser/constitution_v3_multi_edudw_draft.txt": "e7f4e60ee55c4b16b3c3f970985dbface5856a21c99be067413166d01f30801e",
+  "data/edudw/fragments_content_v1.csv": "00b373449930d3d9ac188d8849936ad420f5f02cfce39052422a3c010d1affbd",
+  "data/edudw/students_content_v1.csv": "e7510eed6e5907b019bef3142566eb46471d76f34f18be63fbd6baff5fa5bc8e",
+  "data/queries/edudw/query_set_v1.csv": "5fe7b28550ba18aacf5552d6ec1d152693f7beca940cd1a1ae45374b28728f5d"
+ },
+ "changed_since_first_freeze": [
+  "experiments/D9_edudw_e2e/score.py"
+ ]
+}

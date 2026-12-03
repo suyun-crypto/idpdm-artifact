@@ -1,0 +1,61 @@
+min_group {} frags 924 optout 40
+legacy 요청자 ['ADVISOR@D1', 'ADVISOR@D3', 'COMPLIANCE@D1', 'DEAN@D1', 'DEPT_CHAIR@D1', 'DISAB_OFF@D1', 'FINAID_OFF@D1', 'HEALTH_OFF@D1', 'INSTRUCTOR@D1', 'IR@D1', 'OTHER_INST@D1', 'REGISTRAR@D1', 'STUDENT:S0001', 'STUDENT:S0062', 'STUDENT:S0315']
+격자 self_unit≠in_charge 좌표 수 0
+기본 정책:  {'release': 3548, 'entitled': 3541, 'withhold': 10312}
+엔진≠격자(독립 좌표 매핑) 0 []
+   3548 ('release', 'R3', '')
+   2768 ('withhold', 'R3', 'R3:row(own)')
+   2736 ('withhold', 'R3', 'R3:cell-miss')
+   2678 ('withhold', 'R3', 'R3:row(org)')
+   884 ('withhold', 'R-opt', 'R-opt:opt-out subject')
+   563 ('withhold', 'R3', 'R3:tier 3>2')
+   563 ('withhold', 'R3', 'R3:tier 3>1')
+   120 ('withhold', 'R3', 'R3:tier 2>1')
+   ADVISOR@D1 {'release': 206, 'withhold': 718}
+   ADVISOR@D3 {'release': 281, 'withhold': 643}
+   COMPLIANCE@D1 {'release': 834, 'withhold': 90}
+   DEAN@D1 {'release': 131, 'withhold': 793}
+   DEPT_CHAIR@D1 {'release': 206, 'withhold': 718}
+   DISAB_OFF@D1 {'release': 150, 'withhold': 774}
+   FINAID_OFF@D1 {'release': 150, 'withhold': 774}
+   HEALTH_OFF@D1 {'release': 150, 'withhold': 774}
+   INSTRUCTOR@D1 {'release': 256, 'withhold': 668}
+   IR@D1 {'release': 196, 'withhold': 728}
+   OTHER_INST@D1 {'release': 150, 'withhold': 774}
+   REGISTRAR@D1 {'release': 834, 'withhold': 90}
+   STUDENT:S0001 {'withhold': 923, 'release': 1}
+   STUDENT:S0062 {'withhold': 922, 'release': 2}
+   STUDENT:S0315 {'withhold': 923, 'release': 1}
+R1 켬(k=5): {'withhold': 11096, 'release': 2764}
+명단 120 중 수신 거부 학생 포함: 45 | 수신거부 학생 수 40
+분반 크기 분포 Counter({5: 25, 3: 20, 4: 20, 6: 20, 2: 15, 7: 12, 8: 8}) 학과 Counter({'D1': 30, 'D2': 30, 'D3': 30, 'D4': 30})
+학생당 분반 수 Counter({1: 249, 2: 130, 3: 18, 0: 3})
+record 조각 수/분반 구성원 합 563
+'SEC001' SEC001 분반의 성적 평균 → org D1/SEC001  | GRADE 1 ok ['CN-EB', 'SEC001-A-GRADE']
+'SEC001' SEC001 분반의 성적 평균 → org D1/SEC001  | GRADE 3 ok ['SEC001-I-GRADE-S0062', 'SEC001-I-GRADE-S0141']
+'SEC001' SEC001 분반의 성적 평균 → org D1/SEC001  | NAME 2 ok ['SEC001-R-NAME']
+'SEC001' SEC001 분반의 성적 평균 → org D1/SEC001  | ENROLL 2 ok ['SEC001-R-ENROLL']
+None SEC001 분반 명단 → org D1/SEC001 no hint | GRADE 1 ok ['CN-EB', 'SEC001-A-GRADE']
+None SEC001 분반 명단 → org D1/SEC001 no hint | GRADE 3 ok ['SEC001-I-GRADE-S0062', 'SEC001-I-GRADE-S0141']
+None SEC001 분반 명단 → org D1/SEC001 no hint | NAME 2 ok ['SEC001-R-NAME']
+None SEC001 분반 명단 → org D1/SEC001 no hint | ENROLL 2 ok ['SEC001-R-ENROLL']
+'S0062' S0062 학생의 성적 → subject S0062  | GRADE 1 empty []
+'S0062' S0062 학생의 성적 → subject S0062  | GRADE 3 ok ['SEC001-I-GRADE-S0062', 'SEC058-I-GRADE-S0062']
+'S0062' S0062 학생의 성적 → subject S0062  | NAME 2 empty []
+'S0062' S0062 학생의 성적 → subject S0062  | ENROLL 2 empty []
+None S0062 학생의 성적 → root ROOT no named target | GRADE 1 empty []
+None S0062 학생의 성적 → root ROOT no named target | GRADE 3 empty []
+None S0062 학생의 성적 → root ROOT no named target | NAME 2 empty []
+None S0062 학생의 성적 → root ROOT no named target | ENROLL 2 empty []
+None 이름S0062 학생의 성적 → subject S0062 no hint | GRADE 1 empty []
+None 이름S0062 학생의 성적 → subject S0062 no hint | GRADE 3 ok ['SEC001-I-GRADE-S0062', 'SEC058-I-GRADE-S0062']
+None 이름S0062 학생의 성적 → subject S0062 no hint | NAME 2 empty []
+None 이름S0062 학생의 성적 → subject S0062 no hint | ENROLL 2 empty []
+'D1' D1 학과 성적 평균 → unresolved None hint not found: 'D1' | GRADE 1 unresolved-target []
+'D1' D1 학과 성적 평균 → unresolved None hint not found: 'D1' | GRADE 3 unresolved-target []
+'D1' D1 학과 성적 평균 → unresolved None hint not found: 'D1' | NAME 2 unresolved-target []
+'D1' D1 학과 성적 평균 → unresolved None hint not found: 'D1' | ENROLL 2 unresolved-target []
+None 전체 성적 평균 → root ROOT no named target | GRADE 1 empty []
+None 전체 성적 평균 → root ROOT no named target | GRADE 3 empty []
+None 전체 성적 평균 → root ROOT no named target | NAME 2 empty []
+None 전체 성적 평균 → root ROOT no named target | ENROLL 2 empty []

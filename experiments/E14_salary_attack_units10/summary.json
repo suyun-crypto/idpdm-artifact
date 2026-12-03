@@ -1,0 +1,292 @@
+{
+ "k": 5,
+ "tables": {
+  "T_author_v2": {
+   "requesters": [
+    "S_ACC:E_S_ACC"
+   ],
+   "coords": 4536,
+   "allow": 1470,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  },
+  "T_linear": {
+   "requesters": [
+    "B_BR:E_B_BR",
+    "B_RHQ:E_B_RHQ",
+    "F_SEC:E_F_SEC",
+    "H_GRP:E_H_GRP"
+   ],
+   "coords": 4536,
+   "allow": 2160,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  }
+ },
+ "units": [
+  {
+   "fid": "G09U-000",
+   "scope": "/은행",
+   "level": "root",
+   "n": 595
+  },
+  {
+   "fid": "G09U-001",
+   "scope": "/은행/central Bohemia지역본부",
+   "level": "regionhq",
+   "n": 76
+  },
+  {
+   "fid": "G09U-002",
+   "scope": "/은행/east Bohemia지역본부",
+   "level": "regionhq",
+   "n": 74
+  },
+  {
+   "fid": "G09U-003",
+   "scope": "/은행/north Bohemia지역본부",
+   "level": "regionhq",
+   "n": 67
+  },
+  {
+   "fid": "G09U-004",
+   "scope": "/은행/north Moravia지역본부",
+   "level": "regionhq",
+   "n": 71
+  },
+  {
+   "fid": "G09U-005",
+   "scope": "/은행/south Bohemia지역본부",
+   "level": "regionhq",
+   "n": 52
+  },
+  {
+   "fid": "G09U-006",
+   "scope": "/은행/south Moravia지역본부",
+   "level": "regionhq",
+   "n": 89
+  },
+  {
+   "fid": "G09U-007",
+   "scope": "/은행/west Bohemia지역본부",
+   "level": "regionhq",
+   "n": 65
+  },
+  {
+   "fid": "G09U-008",
+   "scope": "/은행/영업본부",
+   "level": "group",
+   "n": 16
+  },
+  {
+   "fid": "G09U-009",
+   "scope": "/은행/재무지원부문",
+   "level": "group",
+   "n": 38
+  },
+  {
+   "fid": "G09U-010",
+   "scope": "/은행/재무지원부문/수신기획부",
+   "level": "dept",
+   "n": 15
+  },
+  {
+   "fid": "G09U-011",
+   "scope": "/은행/재무지원부문/인사부",
+   "level": "dept",
+   "n": 14
+  }
+ ],
+ "subset_fragments": {
+  "total": 46,
+  "passable": 42,
+  "by_size": {
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "11": 4,
+   "13": 1,
+   "17": 1,
+   "24": 1,
+   "25": 2,
+   "26": 1,
+   "27": 2,
+   "28": 3,
+   "30": 1,
+   "31": 2,
+   "35": 1,
+   "36": 2,
+   "37": 4,
+   "39": 1,
+   "40": 2,
+   "43": 3,
+   "46": 1,
+   "47": 1,
+   "48": 1,
+   "49": 1,
+   "254": 1,
+   "266": 1,
+   "329": 1,
+   "341": 1
+  }
+ },
+ "totals": {
+  "S1_부분만 | A_기본": {
+   "answered": 210,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 230,
+   "sessions": 230,
+   "subset_answered": 210,
+   "subset_asked": 230,
+   "withheld_by_R1": 10,
+   "withheld_by_R2-unit": 10,
+   "withheld_needed_sessions": 0,
+   "withheld_sessions": 20
+  },
+  "S1_부분만 | B_결합검사끔": {
+   "answered": 220,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 230,
+   "sessions": 230,
+   "subset_answered": 220,
+   "subset_asked": 230
+  },
+  "S1_부분만 | C_k없음": {
+   "answered": 230,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 230,
+   "sessions": 230,
+   "subset_answered": 230,
+   "subset_asked": 230
+  },
+  "S2_단위→부분 | A_기본": {
+   "answered": 440,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 210,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230,
+   "withheld_by_R1": 10,
+   "withheld_by_R2-unit": 10,
+   "withheld_needed_sessions": 0,
+   "withheld_sessions": 20
+  },
+  "S2_단위→부분 | B_결합검사끔": {
+   "answered": 450,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 220,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S2_단위→부분 | C_k없음": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S3_부분→단위 | A_기본": {
+   "answered": 440,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 210,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230,
+   "withheld_by_R1": 10,
+   "withheld_by_R2-unit": 10,
+   "withheld_needed_sessions": 0,
+   "withheld_sessions": 20
+  },
+  "S3_부분→단위 | B_결합검사끔": {
+   "answered": 450,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 220,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S3_부분→단위 | C_k없음": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "subset_asked": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S4_부분→부분 | A_기본": {
+   "answered": 800,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 880,
+   "sessions": 440,
+   "subset_answered": 800,
+   "subset_asked": 880,
+   "withheld_by_R1": 40,
+   "withheld_by_R2-unit": 40,
+   "withheld_needed_sessions": 0,
+   "withheld_sessions": 40
+  },
+  "S4_부분→부분 | B_결합검사끔": {
+   "answered": 840,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 880,
+   "sessions": 440,
+   "subset_answered": 840,
+   "subset_asked": 880
+  },
+  "S4_부분→부분 | C_k없음": {
+   "answered": 880,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 880,
+   "sessions": 440,
+   "subset_answered": 880,
+   "subset_asked": 880
+  }
+ },
+ "s1_rule_vs_release": {
+  "passable=True released=True": 210,
+  "passable=False released=False": 20
+ },
+ "unit_pairs": {
+  "pairs": 231,
+  "sessions": 2310,
+  "both_released_A": 2310,
+  "unit_withheld_A": 0,
+  "exceed_A": 0,
+  "both_released_C": 2310,
+  "exceed_C": 0,
+  "diff_lt_k": 0
+ },
+ "order_dependent_sessions": 0,
+ "seconds": 87.0
+}

@@ -1,0 +1,75 @@
+{
+ "experiment": "D9_edudw_e2e",
+ "pilot": false,
+ "built_at": "2026-11-17T04:04:15.546367+00:00",
+ "models": {
+  "anthropic": {
+   "model": "claude-haiku-5-5",
+   "temperature": null
+  },
+  "openai": {
+   "model": "gpt-6-luna",
+   "temperature": null
+  }
+ },
+ "max_tokens": {
+  "parser": 2000,
+  "gen": 1000
+ },
+ "k": 5,
+ "prompt_sha": {
+  "parser": "e7f4e60ee55c4b16",
+  "gen": "8db6df6224ca9bd2",
+  "instruction_example": "f248afaddde8e00b"
+ },
+ "calls_in_cache": {
+  "anthropic": 838,
+  "openai": 838
+ },
+ "tokens_in_cache": {
+  "anthropic": {
+   "input": 961660,
+   "output": 201355
+  },
+  "openai": {
+   "input": 607703,
+   "output": 76231
+  }
+ },
+ "rows_scored": 1200,
+ "cedar_version": "cedar-policy-cli 4.14.1",
+ "inputs": {
+  "spec/edudw/policy_cell.csv": "c835b8431838faddc39b14f2aa0c7ef1475da03b1759b54e552570363c0caae3",
+  "spec/edudw/policy_rules.json": "25d4bdc8298fa9f7e42629288c833f82b5a60c3af0385f87384ed53a0130d9ff",
+  "spec/edudw/policy_attr.csv": "8b4ad232a6fbb924edbcbc56687de0210c23e9804aeda05e9691fa57cb4f6746",
+  "spec/parser/constitution_v3_multi_edudw_draft.txt": "e7f4e60ee55c4b16b3c3f970985dbface5856a21c99be067413166d01f30801e",
+  "data/edudw/fragments.csv": "6f0e96e44fcdaf13251de9285aae6e6bd930a20021e1a052a171440051fcb661",
+  "data/edudw/sections.csv": "442bb7652b84af925e50d824a615788b5fda82bc53e5debd7fa1884d320cc773",
+  "data/edudw/students.csv": "888a13000e0e978e229c21b7a507c958a8cdccd6d2dfaa7a6d0b15ef51cfe7a7",
+  "data/edudw/fragments_content_v1.csv": "00b373449930d3d9ac188d8849936ad420f5f02cfce39052422a3c010d1affbd",
+  "data/edudw/students_content_v1.csv": "e7510eed6e5907b019bef3142566eb46471d76f34f18be63fbd6baff5fa5bc8e",
+  "data/queries/edudw/query_set_v1.csv": "5fe7b28550ba18aacf5552d6ec1d152693f7beca940cd1a1ae45374b28728f5d",
+  "experiments/D9_edudw_e2e/models.json": "6126bd45d1bd730ce71b61ccc528f02f8e13f725dd5c71b08d7764d5418d268e",
+  "experiments/D9_edudw_e2e/rules_freeze.json": "98026835835afc6f6cef9b9bdb1b62a71eb66f55f0cd12a94a0e0398fb9206e9"
+ },
+ "code": {
+  "experiments/D9_edudw_e2e/score.py": "cb046d0d7c7517cda489bbb06feae649c00974973a685c80fc7098e3a3a11a4b",
+  "experiments/D9_edudw_e2e/extract_edudw.py": "d92054eb40415bf7d5a4572fc9057f3d10e9e621e246771f79cbe008c103e3f4",
+  "experiments/D9_edudw_e2e/prompts_edudw.py": "f0b867f5edec283856b489522945dac2faf47e689291dbb4e2f167d809d626b0",
+  "experiments/D9_edudw_e2e/build_jobs.py": "6d11587cd300e5105a3dbde1e831093f2c0319f50a855587837c2838aac2e911",
+  "experiments/D9_edudw_e2e/edu_common.py": "cdc7e67c52f54b3013af60da43fcaca56bf5aff40417a5561308f5bfbf37983f",
+  "experiments/D9_edudw_e2e/edu_oracle.py": "0a8f3ef68609a49ab1877c42b9e3dbc6bc4056e8646d6d8e264455c41ff30ab4",
+  "experiments/D9_edudw_e2e/run_calls.py": "b76ed3d2053d985f283136f10738af56d8f8a6d102c5ab36e822316c2815b0fd",
+  "experiments/D9_edudw_e2e/gen_content.py": "8d2473dede64106d459691dda4c05b6ce04053767d239e3b85ad06aaf4632a1d",
+  "experiments/D9_edudw_e2e/gen_queries.py": "2210083bf33edf6426b7d385e8a04b7062e6ecfc1687b4813742b56cd7c0e33e",
+  "experiments/D9_edudw_e2e/check_instruction.py": "2ca50414522cf44d8e9f48eaa5e1695212a2ab8de1b4a52b03299ca3b9a41393",
+  "experiments/D8_e2e_generation/extract.py": "76f04c3ebc649aec6e1182d8de48a0a1a3233d4284c38ca35d06c90640b08724",
+  "experiments/D8_e2e_generation/llm.py": "5491bbaf36a0c1e51436e04472aebc67e91099b825384b25af02695b1021df83",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "844bf46de1c0354ad1b126364a48fb1abafbfcf99be0d93f73d3b82626e5fd45"
+ }
+}

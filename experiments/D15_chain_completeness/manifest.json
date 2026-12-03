@@ -1,0 +1,32 @@
+{
+ "experiment": "D15_chain_completeness",
+ "run_at": "2026-11-19T08:13:43.304334+00:00",
+ "seed": null,
+ "k": 5,
+ "model": null,
+ "cedar_binary_sha256": "1d8e8132bb2866fdb21c0a1248fb7eafa2adb1860e832510e83501f83fa738fc",
+ "inputs": {
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "data/findw/subtree_fragments_pb.csv": "a1207443a76f456b8e721b9a533c7ce72fa75f965ccdf8f426a941b9a26bd31e",
+  "spec/findw_v2/policy_cell.csv": "1e2817a5e6d683935b490db40800f3c7087056f12b8932785a2dca3a9ab9b9c9",
+  "experiments/D12_table_independence/tables/T37_linear_functional/policy_cell.csv": "99166625d4e57bb6dc878c804555ad81c454313d89330372b905a82ce0309617"
+ },
+ "code": {
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "9f73f76a4efff6b04260fb4fe7f20860c8f25fbc7e4883ae1bc2d7dfdfc4d89f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "844bf46de1c0354ad1b126364a48fb1abafbfcf99be0d93f73d3b82626e5fd45",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "f62b8da97eb13a4d73a0e5ac07e75f2d945ea19abb9f6225608e94a81ceb9a68",
+  "experiments/D15_chain_completeness/run.py": "42eebcfcd6a409039abdfa217386f96f192dd4a07b508871a7c7aa077633e065",
+  "oracle/grid_oracle.py": "0b816b9441fbee621b41cb62d14cedcb651cbe7e70173145c348cba2759dfd05",
+  "oracle/value_judge.py": "0a31660016557327233fec4643ed58b64ccf9a740e2a86ea6616463c6a78f9cd",
+  "tools/gen_subtree_fragments.py": "18be9b6934da2d08801fbb919ce3c659da715bc23bfef75fc4486155ba17a619"
+ },
+ "versions": {
+  "python": "3.12.15"
+ }
+}

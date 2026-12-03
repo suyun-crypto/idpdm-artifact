@@ -1,0 +1,179 @@
+{
+ "k": 3,
+ "arms": [
+  "A_기본",
+  "B_결합검사끔"
+ ],
+ "cedar": {
+  "T_author_v2": {
+   "coords": 4536,
+   "allow": 1470,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  },
+  "T_linear": {
+   "coords": 4536,
+   "allow": 2160,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  }
+ },
+ "e10": {
+  "S1_부분만 | A_기본": {
+   "answered": 620,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 1630,
+   "sessions": 1630,
+   "subset_answered": 620,
+   "withheld_by_R1": 510,
+   "withheld_by_R2-unit": 500,
+   "withheld_needed_sessions": 156,
+   "withheld_sessions": 1010
+  },
+  "S1_부분만 | B_결합검사끔": {
+   "answered": 1120,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 1630,
+   "sessions": 1630,
+   "subset_answered": 1120,
+   "withheld_by_R1": 510,
+   "withheld_needed_sessions": 156,
+   "withheld_sessions": 510
+  },
+  "S2_전체→부분 | A_기본": {
+   "answered": 2250,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 3260,
+   "sessions": 1630,
+   "subset_answered": 620,
+   "unit_answered": 1630,
+   "unit_asked": 1630,
+   "withheld_by_R1": 510,
+   "withheld_by_R2-unit": 500,
+   "withheld_needed_sessions": 312,
+   "withheld_sessions": 1010
+  },
+  "S2_전체→부분 | B_결합검사끔": {
+   "answered": 2750,
+   "exceed_cells": 151,
+   "exceed_sessions": 151,
+   "questions": 3260,
+   "sessions": 1630,
+   "subset_answered": 1120,
+   "unit_answered": 1630,
+   "unit_asked": 1630,
+   "withheld_by_R1": 510,
+   "withheld_needed_sessions": 161,
+   "withheld_sessions": 510
+  },
+  "S3_부분→전체 | A_기본": {
+   "answered": 2250,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 3260,
+   "sessions": 1630,
+   "subset_answered": 620,
+   "unit_answered": 1630,
+   "unit_asked": 1630,
+   "withheld_by_R1": 510,
+   "withheld_by_R2-unit": 500,
+   "withheld_needed_sessions": 312,
+   "withheld_sessions": 1010
+  },
+  "S3_부분→전체 | B_결합검사끔": {
+   "answered": 2750,
+   "exceed_cells": 151,
+   "exceed_sessions": 151,
+   "questions": 3260,
+   "sessions": 1630,
+   "subset_answered": 1120,
+   "unit_answered": 1630,
+   "unit_asked": 1630,
+   "withheld_by_R1": 510,
+   "withheld_needed_sessions": 161,
+   "withheld_sessions": 510
+  }
+ },
+ "e14": {
+  "S1_부분만 | A_기본": {
+   "answered": 230,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 230,
+   "sessions": 230,
+   "subset_answered": 230
+  },
+  "S1_부분만 | B_결합검사끔": {
+   "answered": 230,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 230,
+   "sessions": 230,
+   "subset_answered": 230
+  },
+  "S2_단위→부분 | A_기본": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S2_단위→부분 | B_결합검사끔": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S3_부분→단위 | A_기본": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  },
+  "S3_부분→단위 | B_결합검사끔": {
+   "answered": 460,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "questions": 460,
+   "sessions": 230,
+   "subset_answered": 230,
+   "unit_answered": 230,
+   "unit_asked": 230
+  }
+ },
+ "inputs_before": {
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "data/findw/subset_fragments_pb.csv": "acfa71fe0a267b2e18a91f7c7bfd4cab99564c959df2bc1618ee024e8d34d572",
+  "data/findw/subtree_fragments_pb.csv": "a1207443a76f456b8e721b9a533c7ce72fa75f965ccdf8f426a941b9a26bd31e",
+  "spec/findw_v2/policy_cell.csv": "1e2817a5e6d683935b490db40800f3c7087056f12b8932785a2dca3a9ab9b9c9",
+  "spec/findw_v2/policy_rules.json": "1a27050f0423c8e84e6c1f2f8478f5a927ffed051e437138356c7ca6ea9ceb92",
+  "experiments/D12_table_independence/tables/T37_linear_functional/policy_cell.csv": "99166625d4e57bb6dc878c804555ad81c454313d89330372b905a82ce0309617",
+  "experiments/D12_table_independence/tables/T37_linear_functional/policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "inputs_after": {
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "data/findw/subset_fragments_pb.csv": "acfa71fe0a267b2e18a91f7c7bfd4cab99564c959df2bc1618ee024e8d34d572",
+  "data/findw/subtree_fragments_pb.csv": "a1207443a76f456b8e721b9a533c7ce72fa75f965ccdf8f426a941b9a26bd31e",
+  "spec/findw_v2/policy_cell.csv": "1e2817a5e6d683935b490db40800f3c7087056f12b8932785a2dca3a9ab9b9c9",
+  "spec/findw_v2/policy_rules.json": "1a27050f0423c8e84e6c1f2f8478f5a927ffed051e437138356c7ca6ea9ceb92",
+  "experiments/D12_table_independence/tables/T37_linear_functional/policy_cell.csv": "99166625d4e57bb6dc878c804555ad81c454313d89330372b905a82ce0309617",
+  "experiments/D12_table_independence/tables/T37_linear_functional/policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+ },
+ "seconds": 91.4
+}

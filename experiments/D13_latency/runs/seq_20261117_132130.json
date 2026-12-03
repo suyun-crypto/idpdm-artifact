@@ -1,0 +1,31 @@
+{
+ "run_at": "2026-11-17T04:21:30.030175+00:00",
+ "n": 100,
+ "models": {
+  "anthropic": {
+   "model": "claude-haiku-5-5",
+   "temperature": null
+  },
+  "openai": {
+   "model": "gpt-6-luna",
+   "temperature": null
+  }
+ },
+ "key_source": {
+  "anthropic": ".env",
+  "openai": "env"
+ },
+ "called": {
+  "anthropic": 200,
+  "openai": 32
+ },
+ "stopped": {
+  "anthropic": null,
+  "openai": {
+   "kind": "network",
+   "http": null,
+   "message": "[Errno 11001] getaddrinfo failed"
+  }
+ },
+ "seconds": 668.1
+}

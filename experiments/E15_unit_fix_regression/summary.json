@@ -1,0 +1,9 @@
+{
+ "k": 5,
+ "tables": 40,
+ "runs": 80,
+ "unit_fragments": 968,
+ "differing_queries": 0,
+ "multi_candidate_queries": 4480,
+ "seconds": 8.5
+}

@@ -1,0 +1,5 @@
+requester,f,g,cls_f,cls_g,rel,n_f,n_g,rule_f,rule_g,A,exceed_A,B,exceed_B,T_fg,T_fg_rule,exceed_T_fg,T_gf,T_gf_rule,exceed_T_gf,note
+B_BR:E_B_BR,G02-00468,G05-02596,CP3,LN2,same,1,1,release,R2-join,G02-00468,0,G02-00468|G05-02596,0,G02-00468,R2-join,0,G05-02596,R2-join,0,
+B_BR:E_B_BR,G05-00470,G05-02596,LN3,LN2,same,1,1,release,R2-join,G05-00470,0,G05-00470|G05-02596,0,G05-00470,R2-join,0,G05-02596,R2-join,0,
+B_BR:E_B_BR,G05-00471,G05-02596,LN3,LN2,same,1,1,release,R2-join,G05-00471,0,G05-00471|G05-02596,0,G05-00471,R2-join,0,G05-02596,R2-join,0,
+B_BR:E_B_BR,G05-00472,G05-02596,LN3,LN2,same,1,1,release,R2-join,G05-00472,0,G05-00472|G05-02596,0,G05-00472,R2-join,0,G05-02596,R2-join,0,

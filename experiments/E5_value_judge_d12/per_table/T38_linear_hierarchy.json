@@ -1,0 +1,47 @@
+{
+ "schema": 2,
+ "q_exceed_queries": 0,
+ "q_exceed_cells": 0,
+ "s_exceed_pairs": 0,
+ "s_exceed_cells": 0,
+ "table": "T38_linear_hierarchy",
+ "kind": "linear",
+ "cells": 120,
+ "table_sha_ok": true,
+ "coords": 4536,
+ "cedar_allow": 1440,
+ "stored_cedar_allow": 1440,
+ "cedar_errors": 0,
+ "engine_cedar_disagree": 0,
+ "queries": 559,
+ "queries_with_release": 20,
+ "harness_released": 30,
+ "stored_harness_released": 30,
+ "stored_queries_with_release": 20,
+ "q_leak_queries": 0,
+ "q_leaked_cells": 0,
+ "q_leak_by": {},
+ "q_mechanism": {},
+ "q_small_unknown_groups": {},
+ "frag_released": 227,
+ "stored_frag_released": 227,
+ "s_leak_pairs": 7,
+ "s_leaked_cells": 7,
+ "s_leak_by": {
+  "FA|t2": 5,
+  "PB|t2": 1,
+  "AL|t2": 1
+ },
+ "s_mechanism": {
+  "single": 7
+ },
+ "s_leak_attr_to_col": {
+  "FA→salary_jan": 5,
+  "PB→salary_jan": 1,
+  "AL→logon": 1
+ },
+ "s_small_unknown_groups": {
+  "3": 1
+ },
+ "seconds": 39.8
+}

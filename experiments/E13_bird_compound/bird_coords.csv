@@ -1,0 +1,217 @@
+qid,difficulty,attrs,shape,kind_syntax,result_rows,fid,attr,tier,kind,subset,subject_type,scope,n,unit_n,value_statements,columns
+89,moderate,CP+RS,agg,부분집합,1,BQ089-CP,CP,2,부분집합,1,account,/은행/east Bohemia지역본부,13,544,,account.account_id account.district_id account.frequency district.a3 district.district_id
+89,moderate,CP+RS,agg,부분집합,1,BQ089-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부,0,0,,account.account_id account.district_id account.frequency district.a3 district.district_id
+90,simple,CP+LN+RS,agg,조직 단위,1,BQ090-CP,CP,2,부분집합,1,account,/은행/Prague지역본부/Hl.m. Praha지점,84,554,,account.account_id account.district_id district.a3 district.district_id loan.account_id
+90,simple,CP+LN+RS,agg,조직 단위,1,BQ090-LN,LN,2,조직 단위,0,loan,/은행/Prague지역본부/Hl.m. Praha지점,84,84,,account.account_id account.district_id district.a3 district.district_id loan.account_id
+90,simple,CP+LN+RS,agg,조직 단위,1,BQ090-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,account.account_id account.district_id district.a3 district.district_id loan.account_id
+91,simple,RS,agg,전행,1,BQ091-RS,RS,1,지역 통계,0,district,/은행,0,0,,district.a12 district.a13
+92,simple,CP+RS,agg,부분집합,1,BQ092-CP,CP,2,부분집합,1,client,/은행,2009,5369,,client.district_id client.gender district.a11 district.district_id
+92,simple,CP+RS,agg,부분집합,1,BQ092-RS,RS,1,지역 통계,0,district,/은행,0,0,,client.district_id client.gender district.a11 district.district_id
+93,moderate,CP+RS,agg,부분집합,1,BQ093-CP,CP,2,부분집합,1,client,/은행/north Bohemia지역본부,280,561,,client.client_id client.district_id client.gender district.a11 district.a3 district.district_id
+93,moderate,CP+RS,agg,부분집합,1,BQ093-RS,RS,2,지역 통계,0,district,/은행/north Bohemia지역본부,0,0,,client.client_id client.district_id client.gender district.a11 district.a3 district.district_id
+94,challenging,CP+RS,row,개인 단위,1,BQ094-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부/Trutnov지점,1,61,ident:gender|ident:birth,account.account_id account.district_id client.birth_date client.client_id client.district_id client.gender disp.account_id disp.client_id district.a11 district.district_id
+94,challenging,CP+RS,row,개인 단위,1,BQ094-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부/Trutnov지점,0,0,,account.account_id account.district_id client.birth_date client.client_id client.district_id client.gender disp.account_id disp.client_id district.a11 district.district_id
+95,moderate,CP+RS,group,부분집합,1,BQ095-CP,CP,2,부분집합,1,client,/은행/east Bohemia지역본부/Havlickuv Brod지점,1,59,,account.account_id account.district_id client.birth_date client.client_id disp.account_id disp.client_id district.a11 district.district_id
+95,moderate,CP+RS,group,부분집합,1,BQ095-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부/Havlickuv Brod지점,0,0,,account.account_id account.district_id client.birth_date client.client_id disp.account_id disp.client_id district.a11 district.district_id
+96,simple,CP,agg,부분집합,1,BQ096-CP,CP,2,부분집합,1,client,/은행,240,5369,,account.account_id account.frequency disp.account_id disp.type
+97,simple,CP,row,개인 단위,14,BQ097-CP,CP,3,개인 단위,0,client,/은행,14,5369,,account.account_id account.frequency disp.account_id disp.client_id disp.type
+98,moderate,CP+LN,row,개인 단위,1,BQ098-CP,CP,3,개인 단위,0,account,/은행/north Moravia지역본부/Novy Jicin지점,1,42,,account.account_id account.frequency loan.account_id loan.amount loan.date
+98,moderate,CP+LN,row,개인 단위,1,BQ098-LN,LN,3,개인 단위,0,loan,/은행/north Moravia지역본부/Novy Jicin지점,1,6,ident:amount,account.account_id account.frequency loan.account_id loan.amount loan.date
+99,moderate,CP+LN,row,개인 단위,1,BQ099-CP,CP,3,개인 단위,0,account,/은행/Prague지역본부/Hl.m. Praha지점,1,554,,account.account_id account.date loan.account_id loan.amount loan.duration
+99,moderate,CP+LN,row,개인 단위,1,BQ099-LN,LN,3,개인 단위,0,loan,/은행/Prague지역본부/Hl.m. Praha지점,1,84,ident:amount,account.account_id account.date loan.account_id loan.amount loan.duration
+100,moderate,CP+RS,agg,부분집합,1,BQ100-CP,CP,2,부분집합,1,client,/은행/west Bohemia지역본부/Sokolov지점,8,48,,client.birth_date client.client_id client.district_id client.gender district.a2 district.district_id
+100,moderate,CP+RS,agg,부분집합,1,BQ100-RS,RS,2,지역 통계,0,district,/은행/west Bohemia지역본부/Sokolov지점,0,0,,client.birth_date client.client_id client.district_id client.gender district.a2 district.district_id
+101,simple,TA,row,개인 단위,1,BQ101-TA,TA,3,개인 단위,0,account,/은행/north Moravia지역본부/Karvina지점,1,152,,trans.account_id trans.date
+102,simple,CP+TA,row,개인 단위,3591,BQ102-CP,CP,3,개인 단위,0,account,/은행,3591,4500,,account.account_id account.date trans.account_id trans.amount
+102,simple,CP+TA,row,개인 단위,3591,BQ102-TA,TA,3,개인 단위,0,account,/은행,3591,4500,,account.account_id account.date trans.account_id trans.amount
+103,simple,CP,row,개인 단위,1,BQ103-CP,CP,3,개인 단위,0,client,/은행/north Moravia지역본부/Karvina지점,1,169,,card.disp_id card.issued client.client_id disp.client_id disp.disp_id
+104,simple,CP+TA,row,개인 단위,1,BQ104-CP,CP,3,개인 단위,0,account,/은행/north Moravia지역본부/Jesenik지점,1,48,,account.account_id account.date trans.account_id trans.amount trans.date
+104,simple,CP+TA,row,개인 단위,1,BQ104-TA,TA,3,개인 단위,0,account,/은행/north Moravia지역본부/Jesenik지점,1,48,,account.account_id account.date trans.account_id trans.amount trans.date
+105,simple,CP+LN,row,개인 단위,1,BQ105-CP,CP,3,개인 단위,0,account,/은행/west Bohemia지역본부/Tachov지점,1,50,,account.account_id account.district_id loan.account_id loan.date
+105,simple,CP+LN,row,개인 단위,1,BQ105-LN,LN,3,개인 단위,0,loan,/은행/west Bohemia지역본부/Tachov지점,1,8,,account.account_id account.district_id loan.account_id loan.date
+106,simple,CP+TA,row,개인 단위,1,BQ106-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부/Pardubice지점,1,63,,account.account_id card.disp_id card.issued disp.account_id disp.disp_id trans.account_id trans.amount
+106,simple,CP+TA,row,개인 단위,1,BQ106-TA,TA,3,개인 단위,0,account,/은행/east Bohemia지역본부/Pardubice지점,1,53,,account.account_id card.disp_id card.issued disp.account_id disp.disp_id trans.account_id trans.amount
+107,simple,CP+RS,row,개인 단위,1,BQ107-CP,CP,3,개인 단위,0,client,/은행/Prague지역본부/Hl.m. Praha지점,1,663,ident:gender|ident:birth,client.birth_date client.district_id client.gender district.a11 district.district_id
+107,simple,CP+RS,row,개인 단위,1,BQ107-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,client.birth_date client.district_id client.gender district.a11 district.district_id
+108,simple,CP+LN+TA,row,개인 단위,1,BQ108-CP,CP,3,개인 단위,0,account,/은행/south Moravia지역본부/Brno - mesto지점,1,128,,account.account_id loan.account_id loan.amount trans.account_id trans.amount trans.date
+108,simple,CP+LN+TA,row,개인 단위,1,BQ108-LN,LN,3,개인 단위,0,loan,/은행/south Moravia지역본부/Brno - mesto지점,1,24,ident:amount,account.account_id loan.account_id loan.amount trans.account_id trans.amount trans.date
+108,simple,CP+LN+TA,row,개인 단위,1,BQ108-TA,TA,3,개인 단위,0,account,/은행/south Moravia지역본부/Brno - mesto지점,1,128,,account.account_id loan.account_id loan.amount trans.account_id trans.amount trans.date
+109,simple,CP+RS,agg,부분집합,1,BQ109-CP,CP,2,부분집합,1,client,/은행/north Moravia지역본부/Jesenik지점,26,61,,client.client_id client.district_id client.gender district.a2 district.district_id
+109,simple,CP+RS,agg,부분집합,1,BQ109-RS,RS,2,지역 통계,0,district,/은행/north Moravia지역본부/Jesenik지점,0,0,,client.client_id client.district_id client.gender district.a2 district.district_id
+110,simple,CP+TA,row,개인 단위,1,BQ110-CP,CP,3,개인 단위,0,client,/은행/south Bohemia지역본부/Tabor지점,1,57,,account.account_id disp.account_id disp.disp_id trans.account_id trans.amount trans.date
+110,simple,CP+TA,row,개인 단위,1,BQ110-TA,TA,3,개인 단위,0,account,/은행/south Bohemia지역본부/Tabor지점,1,48,,account.account_id disp.account_id disp.disp_id trans.account_id trans.amount trans.date
+111,simple,CP+RS,agg,부분집합,1,BQ111-CP,CP,2,부분집합,1,account,/은행/north Bohemia지역본부/Litomerice지점,9,37,,account.account_id account.date account.district_id district.a2 district.district_id
+111,simple,CP+RS,agg,부분집합,1,BQ111-RS,RS,2,지역 통계,0,district,/은행/north Bohemia지역본부/Litomerice지점,0,0,,account.account_id account.date account.district_id district.a2 district.district_id
+112,simple,CP+RS,row,개인 단위,1,BQ112-CP,CP,3,개인 단위,0,client,/은행/west Bohemia지역본부/Tachov지점,1,59,ident:gender|ident:birth,client.birth_date client.district_id client.gender district.a2 district.district_id
+112,simple,CP+RS,row,개인 단위,1,BQ112-RS,RS,2,지역 통계,0,district,/은행/west Bohemia지역본부/Tachov지점,0,0,,client.birth_date client.district_id client.gender district.a2 district.district_id
+113,simple,CP+LN,row,개인 단위,1,BQ113-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부/Havlickuv Brod지점,1,59,ident:birth,account.account_id client.birth_date client.client_id disp.account_id disp.client_id loan.account_id loan.amount loan.date
+113,simple,CP+LN,row,개인 단위,1,BQ113-LN,LN,3,개인 단위,0,loan,/은행/east Bohemia지역본부/Havlickuv Brod지점,1,7,ident:amount,account.account_id client.birth_date client.client_id disp.account_id disp.client_id loan.account_id loan.amount loan.date
+114,simple,CP+RS,row,개인 단위,1,BQ114-CP,CP,3,개인 단위,0,account,/은행/Prague지역본부/Hl.m. Praha지점,1,554,,account.account_id account.date account.district_id district.a3 district.district_id
+114,simple,CP+RS,row,개인 단위,1,BQ114-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,account.account_id account.date account.district_id district.a3 district.district_id
+115,challenging,CP+RS,group,부분집합,1,BQ115-CP,CP,2,조직 단위,0,client,/은행/south Bohemia지역본부,43,449,,client.client_id client.district_id client.gender district.a3 district.a4 district.district_id
+115,challenging,CP+RS,group,부분집합,1,BQ115-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부,0,0,,client.client_id client.district_id client.gender district.a3 district.a4 district.district_id
+116,challenging,AB+CP+LN+TA,agg,부분집합,1,BQ116-AB,AB,2,부분집합,1,account,/은행/west Bohemia지역본부/Sokolov지점,1,38,,account.account_id loan.account_id loan.date trans.account_id trans.balance trans.date
+116,challenging,AB+CP+LN+TA,agg,부분집합,1,BQ116-CP,CP,2,부분집합,1,account,/은행/west Bohemia지역본부/Sokolov지점,1,38,,account.account_id loan.account_id loan.date trans.account_id trans.balance trans.date
+116,challenging,AB+CP+LN+TA,agg,부분집합,1,BQ116-LN,LN,2,부분집합,1,loan,/은행/west Bohemia지역본부/Sokolov지점,1,2,,account.account_id loan.account_id loan.date trans.account_id trans.balance trans.date
+116,challenging,AB+CP+LN+TA,agg,부분집합,1,BQ116-TA,TA,2,부분집합,1,account,/은행/west Bohemia지역본부/Sokolov지점,1,38,,account.account_id loan.account_id loan.date trans.account_id trans.balance trans.date
+117,moderate,LN+RM,agg,전행,1,BQ117-LN,LN,1,전행,0,loan,/은행,682,682,sum:amount,loan.amount loan.status
+117,moderate,LN+RM,agg,전행,1,BQ117-RM,RM,1,전행,0,loan,/은행,682,682,,loan.amount loan.status
+118,moderate,LN+RM,agg,부분집합,1,BQ118-LN,LN,2,부분집합,1,loan,/은행,305,682,,loan.account_id loan.amount loan.status
+118,moderate,LN+RM,agg,부분집합,1,BQ118-RM,RM,2,부분집합,1,loan,/은행,305,682,,loan.account_id loan.amount loan.status
+119,moderate,CP+RS,row,개인 단위,21,BQ119-CP,CP,3,개인 단위,0,account,/은행,21,4500,,account.account_id account.date account.district_id account.frequency district.a2 district.a3 district.district_id
+119,moderate,CP+RS,row,개인 단위,21,BQ119-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.date account.district_id account.frequency district.a2 district.a3 district.district_id
+120,moderate,CP+RS,row,개인 단위,364,BQ120-CP,CP,3,개인 단위,0,account,/은행/east Bohemia지역본부,364,544,,account.account_id account.date account.district_id account.frequency district.a3 district.district_id
+120,moderate,CP+RS,row,개인 단위,364,BQ120-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부,0,0,,account.account_id account.date account.district_id account.frequency district.a3 district.district_id
+121,simple,CP+RS,row,개인 단위,55,BQ121-CP,CP,3,개인 단위,0,account,/은행/south Bohemia지역본부/Prachatice지점,55,55,,account.account_id account.date account.district_id district.a2 district.district_id
+121,simple,CP+RS,row,개인 단위,55,BQ121-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부/Prachatice지점,0,0,,account.account_id account.date account.district_id district.a2 district.district_id
+122,simple,CP+LN+RS,row,개인 단위,1,BQ122-CP,CP,3,개인 단위,0,account,/은행/north Bohemia지역본부/Liberec지점,1,57,,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.loan_id
+122,simple,CP+LN+RS,row,개인 단위,1,BQ122-LN,LN,3,개인 단위,0,loan,/은행/north Bohemia지역본부/Liberec지점,1,7,,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.loan_id
+122,simple,CP+LN+RS,row,개인 단위,1,BQ122-RS,RS,2,지역 통계,0,district,/은행/north Bohemia지역본부/Liberec지점,0,0,,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.loan_id
+123,simple,CP+LN+RS,row,개인 단위,82,BQ123-CP,CP,3,개인 단위,0,account,/은행,82,4500,,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.amount
+123,simple,CP+LN+RS,row,개인 단위,82,BQ123-LN,LN,3,개인 단위,0,loan,/은행,82,682,ident:amount,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.amount
+123,simple,CP+LN+RS,row,개인 단위,82,BQ123-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a2 district.a3 district.district_id loan.account_id loan.amount
+124,simple,CP+LN+RS,row,개인 단위,145,BQ124-CP,CP,3,개인 단위,0,account,/은행,145,4500,,account.account_id account.district_id district.a11 district.a2 district.district_id loan.account_id loan.duration loan.loan_id
+124,simple,CP+LN+RS,row,개인 단위,145,BQ124-LN,LN,3,개인 단위,0,loan,/은행,145,682,,account.account_id account.district_id district.a11 district.a2 district.district_id loan.account_id loan.duration loan.loan_id
+124,simple,CP+LN+RS,row,개인 단위,145,BQ124-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a11 district.a2 district.district_id loan.account_id loan.duration loan.loan_id
+125,challenging,CP+LN+RM+RS,row,개인 단위,45,BQ125-CP,CP,3,개인 단위,0,account,/은행,45,4500,,account.account_id account.district_id district.a12 district.a13 district.district_id loan.account_id loan.status
+125,challenging,CP+LN+RM+RS,row,개인 단위,45,BQ125-LN,LN,3,개인 단위,0,loan,/은행,45,682,,account.account_id account.district_id district.a12 district.a13 district.district_id loan.account_id loan.status
+125,challenging,CP+LN+RM+RS,row,개인 단위,45,BQ125-RM,RM,3,개인 단위,0,loan,/은행,45,682,ident:bad,account.account_id account.district_id district.a12 district.a13 district.district_id loan.account_id loan.status
+125,challenging,CP+LN+RM+RS,row,개인 단위,45,BQ125-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a12 district.a13 district.district_id loan.account_id loan.status
+126,simple,CP+RS,agg,부분집합,1,BQ126-CP,CP,2,부분집합,1,account,/은행,1139,4500,,account.account_id account.date account.district_id district.a2 district.district_id
+126,simple,CP+RS,agg,부분집합,1,BQ126-RS,RS,1,지역 통계,0,district,/은행,0,0,,account.account_id account.date account.district_id district.a2 district.district_id
+127,simple,CP,row,개인 단위,4167,BQ127-CP,CP,3,개인 단위,0,account,/은행,4167,4500,,account.account_id account.frequency
+128,moderate,CP+RS,group,부분집합,9,BQ128-CP,CP,2,부분집합,1,client,/은행,19,5369,,client.client_id client.district_id client.gender district.a2 district.district_id
+128,moderate,CP+RS,group,부분집합,9,BQ128-RS,RS,2,지역 통계,0,district,/은행,0,0,,client.client_id client.district_id client.gender district.a2 district.district_id
+129,moderate,CP+RS+TA,row,개인 단위,10,BQ129-CP,CP,3,개인 단위,0,account,/은행,2134,4500,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.date trans.type
+129,moderate,CP+RS+TA,row,개인 단위,10,BQ129-TA,TA,3,개인 단위,0,account,/은행,2134,4500,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.date trans.type
+129,moderate,CP+RS+TA,row,개인 단위,10,BQ129-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.date trans.type
+130,moderate,CP+RS,agg,부분집합,1,BQ130-CP,CP,2,부분집합,1,client,/은행/south Bohemia지역본부,74,449,,client.client_id client.district_id disp.account_id disp.client_id disp.type district.a3 district.district_id
+130,moderate,CP+RS,agg,부분집합,1,BQ130-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부,0,0,,client.client_id client.district_id disp.account_id disp.client_id disp.type district.a3 district.district_id
+131,moderate,CP+LN+RM+RS,group,부분집합,1,BQ131-CP,CP,2,부분집합,1,account,/은행,35,4500,,account.account_id account.district_id district.a3 district.district_id loan.account_id loan.amount loan.status
+131,moderate,CP+LN+RM+RS,group,부분집합,1,BQ131-LN,LN,2,부분집합,1,loan,/은행,35,682,,account.account_id account.district_id district.a3 district.district_id loan.account_id loan.amount loan.status
+131,moderate,CP+LN+RM+RS,group,부분집합,1,BQ131-RM,RM,2,부분집합,1,loan,/은행,35,682,,account.account_id account.district_id district.a3 district.district_id loan.account_id loan.amount loan.status
+131,moderate,CP+LN+RM+RS,group,부분집합,1,BQ131-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a3 district.district_id loan.account_id loan.amount loan.status
+132,simple,CP+LN,agg,부분집합,1,BQ132-CP,CP,2,부분집합,1,client,/은행,410,5369,,account.account_id client.client_id client.gender disp.account_id disp.client_id loan.account_id loan.amount
+132,simple,CP+LN,agg,부분집합,1,BQ132-LN,LN,2,부분집합,1,loan,/은행,410,682,sum:amount,account.account_id client.client_id client.gender disp.account_id disp.client_id loan.account_id loan.amount
+133,simple,RS,row,개인 단위,1,BQ133-RS,RS,2,지역 통계,0,district,/은행,0,0,,district.a13 district.a2 district.district_id
+134,simple,CP+RS,group,부분집합,1,BQ134-CP,CP,1,전행,0,account,/은행,32,4500,,account.account_id account.district_id district.a16 district.district_id
+134,simple,CP+RS,group,부분집합,1,BQ134-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a16 district.district_id
+135,moderate,AB+CP+TA,agg,부분집합,1,BQ135-AB,AB,2,부분집합,1,account,/은행/central Bohemia지역본부/Mlada Boleslav지점,1,56,,account.account_id account.frequency trans.account_id trans.balance trans.operation
+135,moderate,AB+CP+TA,agg,부분집합,1,BQ135-CP,CP,2,부분집합,1,account,/은행/central Bohemia지역본부/Mlada Boleslav지점,1,56,,account.account_id account.frequency trans.account_id trans.balance trans.operation
+135,moderate,AB+CP+TA,agg,부분집합,1,BQ135-TA,TA,2,부분집합,1,account,/은행/central Bohemia지역본부/Mlada Boleslav지점,1,56,,account.account_id account.frequency trans.account_id trans.balance trans.operation
+136,moderate,CP+LN,agg,부분집합,1,BQ136-CP,CP,2,부분집합,1,account,/은행,65,4500,,account.account_id account.frequency loan.account_id loan.amount loan.date
+136,moderate,CP+LN,agg,부분집합,1,BQ136-LN,LN,2,부분집합,1,loan,/은행,65,682,,account.account_id account.frequency loan.account_id loan.amount loan.date
+137,moderate,CP+LN+RM+RS,agg,부분집합,1,BQ137-CP,CP,2,부분집합,1,account,/은행/Prague지역본부/Hl.m. Praha지점,47,554,,account.account_id account.district_id district.district_id loan.account_id loan.status
+137,moderate,CP+LN+RM+RS,agg,부분집합,1,BQ137-LN,LN,2,부분집합,1,loan,/은행/Prague지역본부/Hl.m. Praha지점,47,84,,account.account_id account.district_id district.district_id loan.account_id loan.status
+137,moderate,CP+LN+RM+RS,agg,부분집합,1,BQ137-RM,RM,2,부분집합,1,loan,/은행/Prague지역본부/Hl.m. Praha지점,47,84,,account.account_id account.district_id district.district_id loan.account_id loan.status
+137,moderate,CP+LN+RM+RS,agg,부분집합,1,BQ137-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,account.account_id account.district_id district.district_id loan.account_id loan.status
+138,moderate,CP+RS,agg,부분집합,1,BQ138-CP,CP,2,부분집합,1,client,/은행/north Moravia지역본부/Ostrava - mesto지점,96,180,,client.client_id client.district_id client.gender district.a15 district.district_id
+138,moderate,CP+RS,agg,부분집합,1,BQ138-RS,RS,1,지역 통계,0,district,/은행/north Moravia지역본부/Ostrava - mesto지점,0,0,,client.client_id client.district_id client.gender district.a15 district.district_id
+139,simple,CP,agg,부분집합,1,BQ139-CP,CP,2,부분집합,1,client,/은행,88,5369,,card.card_id card.disp_id card.type disp.disp_id disp.type
+140,simple,CP+RS,agg,조직 단위,1,BQ140-CP,CP,2,조직 단위,0,account,/은행/south Bohemia지역본부/Pisek지점,46,46,,account.account_id account.district_id district.a2 district.district_id
+140,simple,CP+RS,agg,조직 단위,1,BQ140-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부/Pisek지점,0,0,,account.account_id account.district_id district.a2 district.district_id
+141,simple,CP+RS+TA,group,부분집합,77,BQ141-CP,CP,2,부분집합,1,account,/은행,32,4500,,account.account_id account.district_id district.district_id trans.account_id trans.amount trans.date
+141,simple,CP+RS+TA,group,부분집합,77,BQ141-TA,TA,2,부분집합,1,account,/은행,32,4500,,account.account_id account.district_id district.district_id trans.account_id trans.amount trans.date
+141,simple,CP+RS+TA,group,부분집합,77,BQ141-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.district_id trans.account_id trans.amount trans.date
+142,simple,CP+RS+TA,row,개인 단위,32,BQ142-CP,CP,3,개인 단위,0,account,/은행/south Bohemia지역본부/Pisek지점,32,46,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.k_symbol
+142,simple,CP+RS+TA,row,개인 단위,32,BQ142-TA,TA,3,개인 단위,0,account,/은행/south Bohemia지역본부/Pisek지점,32,46,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.k_symbol
+142,simple,CP+RS+TA,row,개인 단위,32,BQ142-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부/Pisek지점,0,0,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.k_symbol
+143,simple,CP,row,개인 단위,88,BQ143-CP,CP,3,개인 단위,0,client,/은행,88,5369,,card.disp_id card.type disp.account_id disp.disp_id
+144,moderate,CP+TA,agg,부분집합,1,BQ144-CP,CP,2,부분집합,1,client,/은행,801,5369,,account.account_id card.disp_id disp.account_id disp.disp_id trans.account_id trans.amount trans.date trans.operation
+144,moderate,CP+TA,agg,부분집합,1,BQ144-TA,TA,2,부분집합,1,account,/은행,801,4500,,account.account_id card.disp_id disp.account_id disp.disp_id trans.account_id trans.amount trans.date trans.operation
+145,moderate,CP+TA,row,개인 단위,4484,BQ145-CP,CP,3,개인 단위,0,account,/은행,799,4500,,account.account_id trans.account_id trans.amount trans.date trans.operation
+145,moderate,CP+TA,row,개인 단위,4484,BQ145-TA,TA,3,개인 단위,0,account,/은행,799,4500,,account.account_id trans.account_id trans.amount trans.date trans.operation
+146,simple,CP+LN,row,개인 단위,85,BQ146-CP,CP,3,개인 단위,0,client,/은행,85,5369,ident:gender,account.account_id card.disp_id client.client_id client.gender disp.account_id disp.client_id disp.disp_id loan.account_id
+146,simple,CP+LN,row,개인 단위,85,BQ146-LN,LN,3,개인 단위,0,loan,/은행,85,682,,account.account_id card.disp_id client.client_id client.gender disp.account_id disp.client_id disp.disp_id loan.account_id
+147,simple,CP+RS,agg,부분집합,1,BQ147-CP,CP,2,부분집합,1,client,/은행/south Bohemia지역본부,231,449,,client.client_id client.district_id client.gender district.a3 district.district_id
+147,simple,CP+RS,agg,부분집합,1,BQ147-RS,RS,2,지역 통계,0,district,/은행/south Bohemia지역본부,0,0,,client.client_id client.district_id client.gender district.a3 district.district_id
+148,moderate,CP+RS,row,개인 단위,48,BQ148-CP,CP,3,개인 단위,0,client,/은행,48,5369,,account.account_id account.district_id disp.account_id disp.type district.a2 district.district_id
+148,moderate,CP+RS,row,개인 단위,48,BQ148-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id disp.account_id disp.type district.a2 district.district_id
+149,challenging,CP+RS,row,개인 단위,461,BQ149-CP,CP,3,개인 단위,0,client,/은행,461,5369,,account.account_id account.district_id disp.account_id disp.type district.a11 district.district_id
+149,challenging,CP+RS,row,개인 단위,461,BQ149-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id disp.account_id disp.type district.a11 district.district_id
+150,moderate,CP+RS+TA,agg,부분집합,1,BQ150-CP,CP,2,부분집합,1,account,/은행/north Bohemia지역본부,55,457,,account.account_id account.district_id district.a3 district.district_id trans.account_id trans.bank
+150,moderate,CP+RS+TA,agg,부분집합,1,BQ150-TA,TA,2,부분집합,1,account,/은행/north Bohemia지역본부,55,457,,account.account_id account.district_id district.a3 district.district_id trans.account_id trans.bank
+150,moderate,CP+RS+TA,agg,부분집합,1,BQ150-RS,RS,2,지역 통계,0,district,/은행/north Bohemia지역본부,0,0,,account.account_id account.district_id district.a3 district.district_id trans.account_id trans.bank
+151,moderate,CP+RS+TA,row,개인 단위,77,BQ151-CP,CP,3,개인 단위,0,account,/은행,4500,4500,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.type
+151,moderate,CP+RS+TA,row,개인 단위,77,BQ151-TA,TA,3,개인 단위,0,account,/은행,4500,4500,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.type
+151,moderate,CP+RS+TA,row,개인 단위,77,BQ151-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a2 district.district_id trans.account_id trans.type
+152,moderate,CP+RS,agg,부분집합,1,BQ152-CP,CP,2,부분집합,1,account,/은행,416,4500,,account.date account.district_id district.a15 district.district_id
+152,moderate,CP+RS,agg,부분집합,1,BQ152-RS,RS,1,지역 통계,0,district,/은행,0,0,,account.date account.district_id district.a15 district.district_id
+153,simple,CP,agg,부분집합,1,BQ153-CP,CP,2,부분집합,1,client,/은행,659,5369,,card.card_id card.disp_id card.type disp.disp_id disp.type
+154,simple,CP+RS,agg,부분집합,1,BQ154-CP,CP,2,부분집합,1,client,/은행/Prague지역본부/Hl.m. Praha지점,339,663,,client.client_id client.district_id client.gender district.a2 district.district_id
+154,simple,CP+RS,agg,부분집합,1,BQ154-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,client.client_id client.district_id client.gender district.a2 district.district_id
+155,simple,CP,agg,전행,1,BQ155-CP,CP,2,부분집합,1,client,/은행,892,5369,,card.card_id card.issued card.type
+156,simple,CP+LN,row,개인 단위,1,BQ156-CP,CP,3,개인 단위,0,client,/은행/south Moravia지역본부/Brno - mesto지점,1,155,,account.account_id disp.account_id disp.client_id disp.type loan.account_id loan.amount
+156,simple,CP+LN,row,개인 단위,1,BQ156-LN,LN,3,개인 단위,0,loan,/은행/south Moravia지역본부/Brno - mesto지점,1,24,ident:amount,account.account_id disp.account_id disp.client_id disp.type loan.account_id loan.amount
+157,simple,CP+RS,row,개인 단위,1,BQ157-CP,CP,3,개인 단위,0,account,/은행/west Bohemia지역본부/Plzen - mesto지점,1,45,,account.account_id account.district_id district.a15 district.district_id
+157,simple,CP+RS,row,개인 단위,1,BQ157-RS,RS,2,지역 통계,0,district,/은행/west Bohemia지역본부/Plzen - mesto지점,0,0,,account.account_id account.district_id district.a15 district.district_id
+158,simple,CP+RS+TA,row,개인 단위,1,BQ158-CP,CP,3,개인 단위,0,account,/은행/south Moravia지역본부/Zlin지점,1,92,,account.account_id account.district_id district.district_id order.account_id order.order_id
+158,simple,CP+RS+TA,row,개인 단위,1,BQ158-TA,TA,3,개인 단위,0,account,/은행/south Moravia지역본부/Zlin지점,1,92,,account.account_id account.district_id district.district_id order.account_id order.order_id
+158,simple,CP+RS+TA,row,개인 단위,1,BQ158-RS,RS,2,지역 통계,0,district,/은행/south Moravia지역본부/Zlin지점,0,0,,account.account_id account.district_id district.district_id order.account_id order.order_id
+159,simple,CP+TA,row,개인 단위,140,BQ159-CP,CP,3,개인 단위,0,client,/은행/north Moravia지역본부/Opava지점,1,60,,account.account_id client.client_id disp.account_id disp.client_id trans.account_id trans.operation trans.trans_id
+159,simple,CP+TA,row,개인 단위,140,BQ159-TA,TA,3,개인 단위,0,account,/은행/north Moravia지역본부/Opava지점,1,56,,account.account_id client.client_id disp.account_id disp.client_id trans.account_id trans.operation trans.trans_id
+160,simple,CP+LN,agg,부분집합,1,BQ160-CP,CP,2,부분집합,1,account,/은행,58,4500,,account.account_id account.frequency loan.account_id loan.amount
+160,simple,CP+LN,agg,부분집합,1,BQ160-LN,LN,2,부분집합,1,loan,/은행,58,682,,account.account_id account.frequency loan.account_id loan.amount
+161,simple,CP,row,개인 단위,1,BQ161-CP,CP,3,개인 단위,0,client,/은행/south Moravia지역본부/Vyskov지점,1,56,,card.disp_id card.type client.client_id disp.client_id disp.disp_id
+162,simple,CP+RS,row,개인 단위,1,BQ162-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부/Trutnov지점,1,61,,client.client_id client.district_id district.a3 district.district_id
+162,simple,CP+RS,row,개인 단위,1,BQ162-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부/Trutnov지점,0,0,,client.client_id client.district_id district.a3 district.district_id
+163,moderate,CP+LN+RM+RS,group,부분집합,1,BQ163-CP,CP,2,부분집합,1,account,/은행,1,4500,,account.account_id account.district_id district.a2 district.district_id loan.account_id loan.status
+163,moderate,CP+LN+RM+RS,group,부분집합,1,BQ163-LN,LN,2,부분집합,1,loan,/은행,1,682,,account.account_id account.district_id district.a2 district.district_id loan.account_id loan.status
+163,moderate,CP+LN+RM+RS,group,부분집합,1,BQ163-RM,RM,2,부분집합,1,loan,/은행,1,682,,account.account_id account.district_id district.a2 district.district_id loan.account_id loan.status
+163,moderate,CP+LN+RM+RS,group,부분집합,1,BQ163-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id district.a2 district.district_id loan.account_id loan.status
+164,simple,CP+TA,row,개인 단위,1,BQ164-CP,CP,3,개인 단위,0,client,/은행/north Bohemia지역본부/Chomutov지점,1,45,,account.account_id client.client_id disp.account_id disp.client_id order.account_id order.order_id
+164,simple,CP+TA,row,개인 단위,1,BQ164-TA,TA,3,개인 단위,0,account,/은행/north Bohemia지역본부/Chomutov지점,1,39,,account.account_id client.client_id disp.account_id disp.client_id order.account_id order.order_id
+165,simple,CP+RS+TA,row,개인 단위,15140,BQ165-CP,CP,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,65,65,,account.account_id account.district_id district.district_id trans.account_id trans.trans_id
+165,simple,CP+RS+TA,row,개인 단위,15140,BQ165-TA,TA,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,65,65,,account.account_id account.district_id district.district_id trans.account_id trans.trans_id
+165,simple,CP+RS+TA,row,개인 단위,15140,BQ165-RS,RS,2,지역 통계,0,district,/은행/central Bohemia지역본부/Kolin지점,0,0,,account.account_id account.district_id district.district_id trans.account_id trans.trans_id
+166,simple,CP+RS,agg,조직 단위,1,BQ166-CP,CP,2,조직 단위,0,account,/은행/north Moravia지역본부/Jesenik지점,48,48,,account.account_id account.district_id district.a2 district.district_id
+166,simple,CP+RS,agg,조직 단위,1,BQ166-RS,RS,2,지역 통계,0,district,/은행/north Moravia지역본부/Jesenik지점,0,0,,account.account_id account.district_id district.a2 district.district_id
+167,simple,CP,row,개인 단위,96,BQ167-CP,CP,3,개인 단위,0,client,/은행,96,5369,,card.disp_id card.issued card.type disp.client_id disp.disp_id
+168,moderate,CP+RS,agg,부분집합,1,BQ168-CP,CP,2,부분집합,1,client,/은행,1282,5369,,client.client_id client.district_id client.gender district.a11 district.district_id
+168,moderate,CP+RS,agg,부분집합,1,BQ168-RS,RS,1,지역 통계,0,district,/은행,0,0,,client.client_id client.district_id client.gender district.a11 district.district_id
+169,challenging,CP+LN,agg,부분집합,1,BQ169-CP,CP,2,부분집합,1,client,/은행,334,5369,,account.account_id client.client_id client.gender disp.account_id disp.client_id disp.type loan.account_id loan.amount loan.date
+169,challenging,CP+LN,agg,부분집합,1,BQ169-LN,LN,2,부분집합,1,loan,/은행,334,682,,account.account_id client.client_id client.gender disp.account_id disp.client_id disp.type loan.account_id loan.amount loan.date
+170,simple,TA,agg,부분집합,1,BQ170-TA,TA,2,부분집합,1,account,/은행,807,4500,,trans.account_id trans.date trans.operation
+171,moderate,RS,agg,전행,1,BQ171-RS,RS,1,지역 통계,0,district,/은행,0,0,,district.a16 district.a3
+172,simple,CP,agg,부분집합,1,BQ172-CP,CP,2,부분집합,1,client,/은행,13,5369,,disp.account_id disp.type
+173,challenging,CP+TA,row,개인 단위,1,BQ173-CP,CP,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,1,65,,account.account_id account.frequency order.account_id order.amount order.k_symbol
+173,challenging,CP+TA,row,개인 단위,1,BQ173-TA,TA,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,1,65,,account.account_id account.frequency order.account_id order.amount order.k_symbol
+174,simple,CP,row,개인 단위,1,BQ174-CP,CP,3,개인 단위,0,client,/은행/south Moravia지역본부/Brno - mesto지점,1,155,ident:birth,account.account_id client.birth_date client.client_id disp.account_id disp.client_id
+175,moderate,CP,agg,부분집합,1,BQ175-CP,CP,2,부분집합,1,client,/은행,93,5369,,account.account_id account.frequency disp.account_id disp.type
+176,simple,CP+LN+RM,row,개인 단위,1,BQ176-CP,CP,3,개인 단위,0,client,/은행/south Bohemia지역본부/Prachatice지점,1,66,,account.account_id client.client_id disp.account_id disp.client_id loan.account_id loan.amount loan.status
+176,simple,CP+LN+RM,row,개인 단위,1,BQ176-LN,LN,3,개인 단위,0,loan,/은행/south Bohemia지역본부/Prachatice지점,1,14,ident:amount,account.account_id client.client_id disp.account_id disp.client_id loan.account_id loan.amount loan.status
+176,simple,CP+LN+RM,row,개인 단위,1,BQ176-RM,RM,3,개인 단위,0,loan,/은행/south Bohemia지역본부/Prachatice지점,1,14,ident:bad,account.account_id client.client_id disp.account_id disp.client_id loan.account_id loan.amount loan.status
+177,simple,AB+CP+TA,row,개인 단위,1,BQ177-AB,AB,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,1,65,,account.account_id client.client_id client.gender disp.account_id disp.client_id trans.account_id trans.balance trans.trans_id
+177,simple,AB+CP+TA,row,개인 단위,1,BQ177-CP,CP,3,개인 단위,0,client,/은행/central Bohemia지역본부/Kolin지점,1,71,ident:gender,account.account_id client.client_id client.gender disp.account_id disp.client_id trans.account_id trans.balance trans.trans_id
+177,simple,AB+CP+TA,row,개인 단위,1,BQ177-TA,TA,3,개인 단위,0,account,/은행/central Bohemia지역본부/Kolin지점,1,65,,account.account_id client.client_id client.gender disp.account_id disp.client_id trans.account_id trans.balance trans.trans_id
+178,simple,CP,row,개인 단위,1,BQ178-CP,CP,3,개인 단위,0,client,/은행/south Moravia지역본부/Prostejov지점,1,61,,card.disp_id card.type client.client_id disp.client_id disp.disp_id
+179,simple,CP+TA,agg,부분집합,1,BQ179-CP,CP,2,부분집합,1,client,/은행/north Moravia지역본부/Karvina지점,1,169,,account.account_id client.client_id disp.account_id disp.client_id trans.account_id trans.amount trans.date
+179,simple,CP+TA,agg,부분집합,1,BQ179-TA,TA,2,부분집합,1,account,/은행/north Moravia지역본부/Karvina지점,1,152,,account.account_id client.client_id disp.account_id disp.client_id trans.account_id trans.amount trans.date
+180,moderate,CP+RS,row,개인 단위,3,BQ180-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부,3,660,ident:birth,account.account_id account.district_id client.birth_date client.client_id client.district_id disp.account_id disp.client_id district.a3 district.district_id
+180,moderate,CP+RS,row,개인 단위,3,BQ180-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부,0,0,,account.account_id account.district_id client.birth_date client.client_id client.district_id disp.account_id disp.client_id district.a3 district.district_id
+181,simple,CP+LN,row,개인 단위,3,BQ181-CP,CP,3,개인 단위,0,client,/은행,3,5369,ident:gender,account.account_id client.client_id client.gender disp.account_id disp.client_id loan.account_id loan.amount
+181,simple,CP+LN,row,개인 단위,3,BQ181-LN,LN,3,개인 단위,0,loan,/은행,3,682,ident:amount,account.account_id client.client_id client.gender disp.account_id disp.client_id loan.account_id loan.amount
+182,moderate,CP+TA,agg,부분집합,1,BQ182-CP,CP,2,부분집합,1,client,/은행,45,5369,,account.account_id client.birth_date client.client_id client.gender disp.account_id disp.client_id trans.account_id trans.amount trans.k_symbol
+182,moderate,CP+TA,agg,부분집합,1,BQ182-TA,TA,2,부분집합,1,account,/은행,45,4500,,account.account_id client.birth_date client.client_id client.gender disp.account_id disp.client_id trans.account_id trans.amount trans.k_symbol
+183,simple,CP+RS,agg,부분집합,1,BQ183-CP,CP,2,부분집합,1,account,/은행/central Bohemia지역본부/Beroun지점,8,50,,account.account_id account.date account.district_id district.a2 district.district_id
+183,simple,CP+RS,agg,부분집합,1,BQ183-RS,RS,2,지역 통계,0,district,/은행/central Bohemia지역본부/Beroun지점,0,0,,account.account_id account.date account.district_id district.a2 district.district_id
+184,simple,CP,agg,부분집합,1,BQ184-CP,CP,2,부분집합,1,client,/은행,71,5369,,card.disp_id card.type client.client_id client.gender disp.client_id disp.disp_id
+185,moderate,CP+RS,agg,조직 단위,1,BQ185-CP,CP,2,조직 단위,0,client,/은행/Prague지역본부/Hl.m. Praha지점,663,663,,client.client_id client.district_id client.gender district.a3 district.district_id
+185,moderate,CP+RS,agg,조직 단위,1,BQ185-RS,RS,2,지역 통계,0,district,/은행/Prague지역본부/Hl.m. Praha지점,0,0,,client.client_id client.district_id client.gender district.a3 district.district_id
+186,moderate,CP+RS,agg,부분집합,1,BQ186-CP,CP,2,부분집합,1,client,/은행,247,5369,,account.account_id account.district_id account.frequency client.client_id client.district_id client.gender disp.account_id disp.client_id district.district_id
+186,moderate,CP+RS,agg,부분집합,1,BQ186-RS,RS,1,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id account.frequency client.client_id client.district_id client.gender disp.account_id disp.client_id district.district_id
+187,simple,CP,agg,부분집합,1,BQ187-CP,CP,2,부분집합,1,client,/은행,240,5369,,account.account_id account.frequency disp.account_id disp.type
+188,moderate,CP+LN,row,개인 단위,1,BQ188-CP,CP,3,개인 단위,0,account,/은행/north Bohemia지역본부/Chomutov지점,1,39,,account.account_id account.date loan.account_id loan.amount loan.duration
+188,moderate,CP+LN,row,개인 단위,1,BQ188-LN,LN,3,개인 단위,0,loan,/은행/north Bohemia지역본부/Chomutov지점,1,9,ident:amount,account.account_id account.date loan.account_id loan.amount loan.duration
+189,moderate,CP+RS,row,개인 단위,1,BQ189-CP,CP,3,개인 단위,0,client,/은행/east Bohemia지역본부/Trutnov지점,1,61,ident:gender|ident:birth,account.account_id account.district_id client.birth_date client.client_id client.district_id client.gender disp.account_id disp.client_id district.a11 district.district_id
+189,moderate,CP+RS,row,개인 단위,1,BQ189-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부/Trutnov지점,0,0,,account.account_id account.district_id client.birth_date client.client_id client.district_id client.gender disp.account_id disp.client_id district.a11 district.district_id
+190,simple,CP+RS,agg,부분집합,1,BQ190-CP,CP,2,부분집합,1,client,/은행/east Bohemia지역본부,6,660,,client.birth_date client.client_id client.district_id district.a3 district.district_id
+190,simple,CP+RS,agg,부분집합,1,BQ190-RS,RS,2,지역 통계,0,district,/은행/east Bohemia지역본부,0,0,,client.birth_date client.client_id client.district_id district.a3 district.district_id
+191,simple,CP+LN,agg,부분집합,1,BQ191-CP,CP,2,부분집합,1,account,/은행,15,4500,,account.account_id account.frequency loan.account_id loan.duration
+191,simple,CP+LN,agg,부분집합,1,BQ191-LN,LN,2,부분집합,1,loan,/은행,15,682,,account.account_id account.frequency loan.account_id loan.duration
+192,moderate,CP+LN+RM,agg,부분집합,1,BQ192-CP,CP,2,부분집합,1,account,/은행,21,4500,,account.account_id account.frequency loan.account_id loan.amount loan.status
+192,moderate,CP+LN+RM,agg,부분집합,1,BQ192-LN,LN,2,부분집합,1,loan,/은행,21,682,sum:amount,account.account_id account.frequency loan.account_id loan.amount loan.status
+192,moderate,CP+LN+RM,agg,부분집합,1,BQ192-RM,RM,2,부분집합,1,loan,/은행,21,682,,account.account_id account.frequency loan.account_id loan.amount loan.status
+193,moderate,CP+RS,row,개인 단위,4500,BQ193-CP,CP,3,개인 단위,0,client,/은행,4500,5369,,account.account_id account.district_id disp.account_id disp.client_id disp.type district.a2 district.district_id
+193,moderate,CP+RS,row,개인 단위,4500,BQ193-RS,RS,2,지역 통계,0,district,/은행,0,0,,account.account_id account.district_id disp.account_id disp.client_id disp.type district.a2 district.district_id
+194,moderate,CP,row,개인 단위,88,BQ194-CP,CP,3,개인 단위,0,client,/은행,88,5369,ident:birth,card.disp_id card.type client.birth_date client.client_id disp.client_id disp.disp_id disp.type

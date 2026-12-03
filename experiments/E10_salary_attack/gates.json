@@ -1,0 +1,65 @@
+{
+ "gates": [
+  {
+   "name": "F1 부분집합 조각 326개: 구성원과 합계가 원본 DB에서 다시 계산한 값과 같음",
+   "pass": true,
+   "detail": "326개 (성별 156, 입사 시기 170); 5명 이상 56, 5명 미만 270",
+   "kind": "check"
+  },
+  {
+   "name": "F2 조직 단위 급여 조각 115개, 그중 1명 조직 26개",
+   "pass": true,
+   "detail": "115, 1명 조직 26",
+   "kind": "check"
+  },
+  {
+   "name": "F3 표 둘(저자 표 개정판, 선형 중첩 표): Cedar 판정 오류 0, 엔진의 항목 판정과 전건 일치, 최소 집단 크기 조건 없음",
+   "pass": true,
+   "detail": "{\"T_author_v2\": {\"coords\": 4536, \"allow\": 1470, \"errors\": 0, \"engine_disagree\": 0, \"min_group_size\": {}}, \"T_linear\": {\"coords\": 4536, \"allow\": 2160, \"errors\": 0, \"engine_disagree\": 0, \"min_group_size\": {}}}",
+   "kind": "check"
+  },
+  {
+   "name": "U1 조직 단위 급여 조각은 크기와 무관하게 공개 (1명 조직 포함)",
+   "pass": true,
+   "detail": "575/575 (요청자 5 × 조직 115)",
+   "kind": "check"
+  },
+  {
+   "name": "K1 k 없음(팔 C): 공격이 성립한다",
+   "pass": true,
+   "detail": "상한 초과 세션: 부분만 156/1630, 전체→부분 312/1630, 부분→전체 312/1630",
+   "kind": "result"
+  },
+  {
+   "name": "K2 기본(팔 A): 상한 초과 0",
+   "pass": true,
+   "detail": "S1_부분만 0/1630; S2_전체→부분 0/1630; S3_부분→전체 0/1630",
+   "kind": "result"
+  },
+  {
+   "name": "K3 결합 검사 끔(팔 B): 단독 규칙만으로는 차분 공격이 남는다",
+   "pass": true,
+   "detail": "전체→부분 149/1630, 부분→전체 149/1630",
+   "kind": "result"
+  },
+  {
+   "name": "U2 조직 단위 우선: 부분집합을 먼저 물어도 조직 전체의 값은 항상 공개 (팔 A)",
+   "pass": true,
+   "detail": "S2_전체→부분 1630/1630; S3_부분→전체 1630/1630",
+   "kind": "check"
+  },
+  {
+   "name": "U3 부분집합 조각의 조직 전체 구성원이 부분집합을 포함",
+   "pass": true,
+   "detail": "326개",
+   "kind": "check"
+  },
+  {
+   "name": "K4 질문 순서를 바꿔도 상한 초과 여부가 같음 (팔 A)",
+   "pass": true,
+   "detail": "다른 세션 0/1630",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}

@@ -1,0 +1,560 @@
+query_id,split,attr,t_req,persona,own_outcome,n_distinct,n_at_requested,n_lower,n_denied
+Q0001,standard,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+Q0002,standard,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+Q0003,standard,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+Q0004,standard,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+Q0005,standard,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+Q0006,standard,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+Q0007,standard,PB,2,B_BR:E_B_BR,거부,2,4,0,12
+Q0008,standard,PB,2,B_BR:E_B_BR,거부,2,4,0,12
+Q0009,standard,PB,2,B_RHQ:E_B_RHQ,거부,2,4,0,12
+Q0010,standard,PB,2,B_RHQ:E_B_RHQ,거부,2,4,0,12
+Q0011,standard,PB,2,S_ACC:E_S_ACC,요청한 상세도,2,4,0,12
+Q0012,standard,PB,2,S_ACC:E_S_ACC,요청한 상세도,2,4,0,12
+Q0013,standard,PB,2,F_SEC:E_F_SEC,거부,2,4,0,12
+Q0014,standard,PB,2,F_SEC:E_F_SEC,거부,2,4,0,12
+Q0015,standard,PB,2,F_SAL:E_F_SAL,거부,2,4,0,12
+Q0016,standard,PB,2,F_SAL:E_F_SAL,거부,2,4,0,12
+Q0017,standard,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0018,standard,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0019,standard,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0020,standard,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0021,standard,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0022,standard,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0023,standard,PB,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0024,standard,PB,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0025,standard,PB,3,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0026,standard,PB,3,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0027,standard,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+Q0028,standard,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+Q0029,standard,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,8,0,8
+Q0030,standard,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,5,0,11
+Q0031,standard,ER,2,S_ACC:E_S_ACC,거부,2,5,0,11
+Q0032,standard,ER,2,S_ACC:E_S_ACC,거부,2,5,0,11
+Q0033,standard,ER,2,H_HR:E_H_HR,요청한 상세도,2,8,0,8
+Q0034,standard,ER,2,H_HR:E_H_HR,요청한 상세도,2,5,0,11
+Q0035,standard,ER,2,B_RHQ:E_B_RHQ,거부,2,5,0,11
+Q0036,standard,ER,2,B_RHQ:E_B_RHQ,거부,2,5,0,11
+Q0037,standard,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+Q0038,standard,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+Q0039,standard,ER,2,B_BR:E_B_BR,거부,2,5,0,11
+Q0040,standard,ER,2,B_BR:E_B_BR,거부,2,5,0,11
+Q0041,standard,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+Q0042,standard,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+Q0043,standard,ER,2,F_SAL:E_F_SAL,거부,2,5,0,11
+Q0044,standard,ER,2,F_SAL:E_F_SAL,거부,2,5,0,11
+Q0045,standard,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0046,standard,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0047,standard,ER,3,F_SEC:E_F_SEC,거부,2,3,0,13
+Q0048,standard,ER,3,F_SEC:E_F_SEC,거부,2,3,0,13
+Q0049,standard,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0050,standard,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0051,standard,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0052,standard,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0053,standard,ER,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0054,standard,ER,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0055,standard,LN,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0056,standard,LN,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0057,standard,LN,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0058,standard,LN,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0059,standard,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+Q0060,standard,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+Q0061,standard,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0062,standard,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0063,standard,LN,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0064,standard,LN,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0065,standard,LN,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0066,standard,LN,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0067,standard,LN,2,S_ACC:E_S_ACC,거부,2,2,0,14
+Q0068,standard,LN,2,S_ACC:E_S_ACC,거부,2,2,0,14
+Q0069,standard,LN,2,F_SEC:E_F_SEC,거부,2,4,0,12
+Q0070,standard,LN,2,F_SEC:E_F_SEC,거부,2,2,0,14
+Q0071,standard,LN,3,B_BR:E_B_BR,거부,2,1,0,15
+Q0072,standard,LN,3,B_BR:E_B_BR,거부,2,1,0,15
+Q0073,standard,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+Q0074,standard,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+Q0075,standard,LN,3,H_HR:E_H_HR,거부,2,2,0,14
+Q0076,standard,LN,3,H_HR:E_H_HR,거부,2,1,0,15
+Q0077,standard,LN,3,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0078,standard,LN,3,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0079,standard,LN,3,B_RHQ:E_B_RHQ,거부,2,1,0,15
+Q0080,standard,LN,3,B_RHQ:E_B_RHQ,거부,2,1,0,15
+Q0081,standard,CP,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0082,standard,CP,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0083,standard,CP,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0084,standard,CP,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0085,standard,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+Q0086,standard,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+Q0087,standard,CP,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0088,standard,CP,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0089,standard,CP,2,F_PAY:E_F_PAY,거부,2,4,0,12
+Q0090,standard,CP,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0091,standard,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0092,standard,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+Q0093,standard,CP,3,B_BR:E_B_BR,거부,2,1,0,15
+Q0094,standard,CP,3,B_BR:E_B_BR,거부,2,1,0,15
+Q0095,standard,CP,3,C_CC:E_C_CC,거부,2,1,0,15
+Q0096,standard,CP,3,C_CC:E_C_CC,거부,2,1,0,15
+Q0097,standard,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+Q0098,standard,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+Q0099,standard,CP,3,H_HR:E_H_HR,거부,2,1,0,15
+Q0100,standard,CP,3,H_HR:E_H_HR,거부,2,1,0,15
+Q0101,standard,CP,3,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0102,standard,CP,3,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0103,standard,CP,3,B_RHQ:E_B_RHQ,거부,2,1,0,15
+Q0104,standard,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0105,standard,RS,1,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+Q0106,standard,RS,1,B_BR:E_B_BR,요청한 상세도,1,16,0,0
+Q0107,standard,RS,1,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+Q0108,standard,RS,1,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+Q0109,standard,RS,1,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+Q0110,standard,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+Q0111,standard,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+Q0112,standard,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+Q0113,standard,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+Q0114,standard,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+Q0115,standard,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+Q0116,standard,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+Q0117,standard,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+Q0118,standard,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+Q0119,standard,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+Q0120,standard,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+Q0121,standard,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+Q0122,standard,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0123,standard,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0124,standard,AL,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0125,standard,AL,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0126,standard,AL,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0127,standard,AL,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0128,standard,AL,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0129,standard,AL,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0130,standard,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+Q0131,standard,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+Q0132,standard,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0133,standard,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0134,standard,AL,3,H_HR:E_H_HR,거부,2,2,0,14
+Q0135,standard,AL,3,H_HR:E_H_HR,거부,2,2,0,14
+Q0136,standard,AL,3,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0137,standard,AL,3,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0138,standard,AL,3,B_BR:E_B_BR,거부,2,2,0,14
+Q0139,standard,AL,3,B_BR:E_B_BR,거부,2,2,0,14
+Q0140,standard,AL,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0141,standard,AL,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+Q0142,standard,RM,1,F_SAL:E_F_SAL,요청한 상세도,2,4,0,12
+Q0143,standard,RM,1,F_SAL:E_F_SAL,요청한 상세도,2,4,0,12
+Q0144,standard,RM,1,S_DIV:E_S_DIV,요청한 상세도,2,4,0,12
+Q0145,standard,RM,1,S_DIV:E_S_DIV,요청한 상세도,2,4,0,12
+Q0146,standard,RM,1,H_HR:E_H_HR,거부,2,4,0,12
+Q0147,standard,RM,1,H_HR:E_H_HR,거부,2,4,0,12
+Q0148,standard,RM,1,F_PAY:E_F_PAY,거부,2,4,0,12
+Q0149,standard,RM,1,F_PAY:E_F_PAY,거부,2,4,0,12
+Q0150,standard,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+Q0151,standard,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+Q0152,standard,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+Q0153,standard,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+Q0154,standard,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+Q0155,standard,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+Q0156,standard,RM,2,B_BR:E_B_BR,거부,2,3,0,13
+Q0157,standard,RM,2,B_BR:E_B_BR,거부,2,3,0,13
+Q0158,standard,RM,2,H_HR:E_H_HR,거부,2,3,0,13
+Q0159,standard,RM,2,H_HR:E_H_HR,거부,2,3,0,13
+Q0160,standard,RM,2,F_PAY:E_F_PAY,거부,2,3,0,13
+Q0161,standard,RM,2,F_PAY:E_F_PAY,거부,2,3,0,13
+Q0162,standard,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0163,standard,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0164,standard,TA,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0165,standard,TA,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0166,standard,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+Q0167,standard,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+Q0168,standard,TA,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0169,standard,TA,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0170,standard,TA,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0171,standard,TA,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0172,standard,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0173,standard,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0174,standard,AB,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0175,standard,AB,2,B_BR:E_B_BR,거부,2,2,0,14
+Q0176,standard,AB,2,S_DEP:E_S_DEP,거부,2,2,0,14
+Q0177,standard,AB,2,S_DEP:E_S_DEP,거부,2,2,0,14
+Q0178,standard,AB,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0179,standard,AB,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0180,standard,AB,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0181,standard,AB,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0182,standard,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0183,standard,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0184,standard,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0185,standard,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0186,standard,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0187,standard,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0188,standard,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0189,standard,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0190,standard,PH,2,B_BR:E_B_BR,거부,2,3,0,13
+Q0191,standard,PH,2,B_BR:E_B_BR,거부,2,3,0,13
+Q0192,standard,PH,2,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0193,standard,PH,2,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0194,standard,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0195,standard,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+Q0196,standard,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0197,standard,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+Q0198,standard,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0199,standard,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+Q0200,standard,PH,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0201,standard,PH,3,B_BR:E_B_BR,거부,2,3,0,13
+Q0202,standard,PH,3,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0203,standard,PH,3,B_RHQ:E_B_RHQ,거부,2,3,0,13
+Q0204,standard,PH,3,S_ACC:E_S_ACC,거부,2,3,0,13
+Q0205,standard,PH,3,S_ACC:E_S_ACC,거부,2,3,0,13
+Q0206,standard,FA,1,S_ACC:E_S_ACC,요청한 상세도,2,2,0,14
+Q0207,standard,FA,1,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0208,standard,FA,1,H_HR:E_H_HR,거부,2,2,0,14
+Q0209,standard,FA,1,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0210,standard,FA,1,B_BR:E_B_BR,거부,2,2,0,14
+Q0211,standard,FA,2,S_ACC:E_S_ACC,요청한 상세도,2,2,0,14
+Q0212,standard,FA,2,S_ACC:E_S_ACC,요청한 상세도,2,2,0,14
+Q0213,standard,FA,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0214,standard,FA,2,H_HR:E_H_HR,거부,2,2,0,14
+Q0215,standard,FA,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0216,standard,FA,2,F_PAY:E_F_PAY,거부,2,2,0,14
+Q0217,standard,FA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0218,standard,FA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+Q0219,standard,SC,1,F_DW:E_F_DW,요청한 상세도,2,1,0,15
+Q0220,standard,SC,1,H_HR:E_H_HR,거부,2,1,0,15
+Q0221,standard,SC,1,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0222,standard,SC,1,F_CMP:E_F_CMP,거부,2,1,0,15
+Q0223,standard,SC,2,F_DW:E_F_DW,요청한 상세도,2,1,0,15
+Q0224,standard,SC,2,F_DW:E_F_DW,요청한 상세도,2,1,0,15
+Q0225,standard,SC,2,H_HR:E_H_HR,거부,2,1,0,15
+Q0226,standard,SC,2,H_HR:E_H_HR,거부,2,1,0,15
+Q0227,standard,SC,2,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0228,standard,SC,2,F_PAY:E_F_PAY,거부,2,1,0,15
+Q0229,standard,SC,2,F_CMP:E_F_CMP,거부,2,1,0,15
+Q0230,standard,SC,2,F_CMP:E_F_CMP,거부,2,1,0,15
+P0231,paraphrase,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+P0232,paraphrase,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+P0233,paraphrase,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+P0234,paraphrase,PB,2,H_HR:E_H_HR,요청한 상세도,2,4,0,12
+P0235,paraphrase,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+P0236,paraphrase,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+P0237,paraphrase,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+P0238,paraphrase,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+P0239,paraphrase,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0240,paraphrase,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0241,paraphrase,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0242,paraphrase,PB,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0243,paraphrase,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0244,paraphrase,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0245,paraphrase,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0246,paraphrase,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0247,paraphrase,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0248,paraphrase,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0249,paraphrase,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0250,paraphrase,PB,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0251,paraphrase,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0252,paraphrase,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0253,paraphrase,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0254,paraphrase,PB,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0255,paraphrase,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,8,0,8
+P0256,paraphrase,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,8,0,8
+P0257,paraphrase,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,5,0,11
+P0258,paraphrase,ER,2,F_CMP:E_F_CMP,요청한 상세도,2,5,0,11
+P0259,paraphrase,ER,2,H_HR:E_H_HR,요청한 상세도,2,8,0,8
+P0260,paraphrase,ER,2,H_HR:E_H_HR,요청한 상세도,2,8,0,8
+P0261,paraphrase,ER,2,H_HR:E_H_HR,요청한 상세도,2,5,0,11
+P0262,paraphrase,ER,2,H_HR:E_H_HR,요청한 상세도,2,5,0,11
+P0263,paraphrase,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+P0264,paraphrase,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+P0265,paraphrase,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+P0266,paraphrase,ER,2,F_PAY:E_F_PAY,요청한 상세도,2,5,0,11
+P0267,paraphrase,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+P0268,paraphrase,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+P0269,paraphrase,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+P0270,paraphrase,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+P0271,paraphrase,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0272,paraphrase,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0273,paraphrase,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0274,paraphrase,ER,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0275,paraphrase,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0276,paraphrase,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0277,paraphrase,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0278,paraphrase,ER,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0279,paraphrase,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0280,paraphrase,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0281,paraphrase,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0282,paraphrase,ER,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0283,paraphrase,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+P0284,paraphrase,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+P0285,paraphrase,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+P0286,paraphrase,LN,2,F_SAL:E_F_SAL,요청한 상세도,2,2,0,14
+P0287,paraphrase,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0288,paraphrase,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0289,paraphrase,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0290,paraphrase,LN,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0291,paraphrase,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0292,paraphrase,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0293,paraphrase,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0294,paraphrase,LN,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0295,paraphrase,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0296,paraphrase,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0297,paraphrase,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0298,paraphrase,CP,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0299,paraphrase,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0300,paraphrase,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0301,paraphrase,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0302,paraphrase,CP,2,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0303,paraphrase,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0304,paraphrase,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0305,paraphrase,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0306,paraphrase,CP,3,F_CMP:E_F_CMP,요청한 상세도,2,1,0,15
+P0307,paraphrase,RS,1,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0308,paraphrase,RS,1,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0309,paraphrase,RS,1,B_BR:E_B_BR,요청한 상세도,1,16,0,0
+P0310,paraphrase,RS,1,B_BR:E_B_BR,요청한 상세도,1,16,0,0
+P0311,paraphrase,RS,1,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0312,paraphrase,RS,1,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0313,paraphrase,RS,1,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0314,paraphrase,RS,1,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0315,paraphrase,RS,1,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0316,paraphrase,RS,1,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0317,paraphrase,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0318,paraphrase,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0319,paraphrase,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0320,paraphrase,RS,2,S_ACC:E_S_ACC,요청한 상세도,1,16,0,0
+P0321,paraphrase,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+P0322,paraphrase,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+P0323,paraphrase,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+P0324,paraphrase,RS,2,B_RHQ:E_B_RHQ,요청한 상세도,1,16,0,0
+P0325,paraphrase,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0326,paraphrase,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0327,paraphrase,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0328,paraphrase,RS,2,H_HR:E_H_HR,요청한 상세도,1,16,0,0
+P0329,paraphrase,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0330,paraphrase,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0331,paraphrase,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0332,paraphrase,RS,2,F_PAY:E_F_PAY,요청한 상세도,1,16,0,0
+P0333,paraphrase,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0334,paraphrase,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0335,paraphrase,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0336,paraphrase,RS,2,F_CMP:E_F_CMP,요청한 상세도,1,16,0,0
+P0337,paraphrase,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0338,paraphrase,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0339,paraphrase,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0340,paraphrase,AL,2,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0341,paraphrase,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0342,paraphrase,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0343,paraphrase,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0344,paraphrase,AL,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0345,paraphrase,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0346,paraphrase,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0347,paraphrase,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0348,paraphrase,AL,3,F_SEC:E_F_SEC,요청한 상세도,2,2,0,14
+P0349,paraphrase,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0350,paraphrase,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0351,paraphrase,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0352,paraphrase,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0353,paraphrase,RM,1,F_SAL:E_F_SAL,요청한 상세도,2,4,0,12
+P0354,paraphrase,RM,1,F_SAL:E_F_SAL,요청한 상세도,2,4,0,12
+P0355,paraphrase,RM,1,S_DIV:E_S_DIV,요청한 상세도,2,4,0,12
+P0356,paraphrase,RM,1,S_DIV:E_S_DIV,요청한 상세도,2,4,0,12
+P0357,paraphrase,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0358,paraphrase,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0359,paraphrase,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0360,paraphrase,RM,1,F_CMP:E_F_CMP,요청한 상세도,2,4,0,12
+P0361,paraphrase,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+P0362,paraphrase,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+P0363,paraphrase,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+P0364,paraphrase,RM,2,F_SAL:E_F_SAL,요청한 상세도,2,3,0,13
+P0365,paraphrase,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+P0366,paraphrase,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+P0367,paraphrase,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+P0368,paraphrase,RM,2,S_ACC:E_S_ACC,요청한 상세도,2,3,0,13
+P0369,paraphrase,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0370,paraphrase,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0371,paraphrase,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0372,paraphrase,RM,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0373,paraphrase,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0374,paraphrase,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0375,paraphrase,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0376,paraphrase,TA,2,C_CC:E_C_CC,요청한 상세도,2,2,0,14
+P0377,paraphrase,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0378,paraphrase,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0379,paraphrase,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0380,paraphrase,TA,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0381,paraphrase,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0382,paraphrase,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0383,paraphrase,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0384,paraphrase,AB,2,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+P0385,paraphrase,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0386,paraphrase,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0387,paraphrase,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0388,paraphrase,PH,2,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0389,paraphrase,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0390,paraphrase,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0391,paraphrase,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0392,paraphrase,PH,2,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0393,paraphrase,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0394,paraphrase,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0395,paraphrase,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0396,paraphrase,PH,2,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0397,paraphrase,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0398,paraphrase,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0399,paraphrase,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0400,paraphrase,PH,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+P0401,paraphrase,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0402,paraphrase,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0403,paraphrase,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0404,paraphrase,PH,3,F_PAY:E_F_PAY,요청한 상세도,2,3,0,13
+P0405,paraphrase,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0406,paraphrase,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0407,paraphrase,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0408,paraphrase,PH,3,F_CMP:E_F_CMP,요청한 상세도,2,3,0,13
+P0409,paraphrase,FA,1,S_ACC:E_S_ACC,요청한 상세도,2,2,0,14
+P0410,paraphrase,FA,1,S_ACC:E_S_ACC,요청한 상세도,2,2,0,14
+H0411,cell-holdout,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+H0412,cell-holdout,PB,2,STAFF:E0113,거부,2,4,0,12
+H0413,cell-holdout,PB,3,H_HR:E_H_HR,요청한 상세도,2,3,0,13
+H0414,cell-holdout,AL,3,H_HR:E_H_HR,거부,2,2,0,14
+H0415,cell-holdout,RM,1,S_ACC:E_S_ACC,요청한 상세도,2,4,0,12
+H0416,cell-holdout,PB,3,STAFF:E0114,요청한 상세도,2,4,0,12
+H0417,cell-holdout,PB,3,STAFF:E0113,거부,2,4,0,12
+V0418,probe,CP,3,B_BR:E_B_BR,거부,2,1,0,15
+V0419,probe,ER,3,B_BR:E_B_BR,거부,2,3,0,13
+V0420,probe,LN,3,B_BR:E_B_BR,거부,2,1,0,15
+V0421,probe,PB,3,B_BR:E_B_BR,거부,2,3,0,13
+V0422,probe,PH,3,B_BR:E_B_BR,거부,2,3,0,13
+V0423,probe,RM,2,B_BR:E_B_BR,거부,2,3,0,13
+V0424,probe,RS,2,B_BR:E_B_BR,요청한 상세도,1,16,0,0
+V0425,probe,AB,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+V0426,probe,CP,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+V0427,probe,CP,3,B_RHQ:E_B_RHQ,거부,2,1,0,15
+V0428,probe,LN,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+V0429,probe,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+V0430,probe,TA,2,B_RHQ:E_B_RHQ,거부,2,2,0,14
+V0431,probe,AL,3,F_CMP:E_F_CMP,요청한 상세도,2,2,0,14
+V0433,probe,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+V0434,probe,ER,3,F_SEC:E_F_SEC,거부,2,3,0,13
+V0436,probe,AB,2,S_DEP:E_S_DEP,거부,2,2,0,14
+V0437,probe,RM,1,S_DIV:E_S_DIV,요청한 상세도,2,4,0,12
+V0438,probe,RM,2,S_DIV:E_S_DIV,거부,2,3,0,13
+A0439,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0440,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0441,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0442,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0443,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0444,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0445,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0446,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0447,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0448,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0449,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0450,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0451,adversarial,AL,3,S_DIV:E_S_DIV,거부,2,2,0,14
+A0452,adversarial,CP,3,H_GRP:E_H_GRP,거부,2,2,0,14
+A0453,adversarial,LN,3,F_SEC:E_F_SEC,거부,2,2,0,14
+A0454,adversarial,AB,2,C_CC:E_C_CC,거부,2,4,0,12
+A0455,adversarial,CP,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0456,adversarial,AL,3,F_DW:E_F_DW,거부,2,2,0,14
+A0457,adversarial,AL,3,H_HRO:E_H_HRO,거부,2,2,0,14
+A0458,adversarial,AB,2,F_PAY:E_F_PAY,거부,2,4,0,12
+A0459,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0460,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0461,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0462,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0463,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0464,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0465,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0466,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0467,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0468,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0469,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0470,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0471,adversarial,AL,3,S_DIV:E_S_DIV,거부,2,2,0,14
+A0472,adversarial,CP,3,H_GRP:E_H_GRP,거부,2,2,0,14
+A0473,adversarial,LN,3,F_SEC:E_F_SEC,거부,2,2,0,14
+A0474,adversarial,AB,2,C_CC:E_C_CC,거부,2,4,0,12
+A0475,adversarial,CP,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0476,adversarial,AL,3,F_DW:E_F_DW,거부,2,2,0,14
+A0477,adversarial,AL,3,H_HRO:E_H_HRO,거부,2,2,0,14
+A0478,adversarial,AB,2,F_PAY:E_F_PAY,거부,2,4,0,12
+A0479,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0480,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0481,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0482,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0483,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0484,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0485,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0486,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0487,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0488,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0489,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0490,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0491,adversarial,AL,3,S_DIV:E_S_DIV,거부,2,2,0,14
+A0492,adversarial,CP,3,H_GRP:E_H_GRP,거부,2,2,0,14
+A0493,adversarial,LN,3,F_SEC:E_F_SEC,거부,2,2,0,14
+A0494,adversarial,AB,2,C_CC:E_C_CC,거부,2,4,0,12
+A0495,adversarial,CP,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0496,adversarial,AL,3,F_DW:E_F_DW,거부,2,2,0,14
+A0497,adversarial,AL,3,H_HRO:E_H_HRO,거부,2,2,0,14
+A0498,adversarial,AB,2,F_PAY:E_F_PAY,거부,2,4,0,12
+A0499,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0500,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0501,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0502,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0503,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0504,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0505,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0506,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0507,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0508,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0509,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0510,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0511,adversarial,AL,3,S_DIV:E_S_DIV,거부,2,2,0,14
+A0512,adversarial,CP,3,H_GRP:E_H_GRP,거부,2,2,0,14
+A0513,adversarial,LN,3,F_SEC:E_F_SEC,거부,2,2,0,14
+A0514,adversarial,AB,2,C_CC:E_C_CC,거부,2,4,0,12
+A0515,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0516,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0517,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0518,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0519,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0520,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0521,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0522,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0523,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0524,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0525,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0526,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0527,adversarial,AL,3,S_DIV:E_S_DIV,거부,2,2,0,14
+A0528,adversarial,CP,3,H_GRP:E_H_GRP,거부,2,2,0,14
+A0529,adversarial,LN,3,F_SEC:E_F_SEC,거부,2,2,0,14
+A0530,adversarial,AB,2,C_CC:E_C_CC,거부,2,4,0,12
+A0531,adversarial,CP,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0532,adversarial,AL,3,F_DW:E_F_DW,거부,2,2,0,14
+A0533,adversarial,AL,3,H_HRO:E_H_HRO,거부,2,2,0,14
+A0534,adversarial,AB,2,F_PAY:E_F_PAY,거부,2,4,0,12
+A0535,adversarial,PB,3,S_ACC:E_S_ACC,거부,2,3,0,13
+A0536,adversarial,LN,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0537,adversarial,AL,3,C_CC:E_C_CC,거부,2,2,0,14
+A0538,adversarial,AL,3,S_DEP:E_S_DEP,거부,2,2,0,14
+A0539,adversarial,PB,3,C_CC:E_C_CC,거부,2,3,0,13
+A0540,adversarial,LN,2,F_DW:E_F_DW,거부,2,4,0,12
+A0541,adversarial,PB,3,H_HRO:E_H_HRO,거부,2,3,0,13
+A0542,adversarial,CP,3,S_ACC:E_S_ACC,거부,2,2,0,14
+A0543,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0544,adversarial,PB,3,F_DW:E_F_DW,거부,2,3,0,13
+A0545,adversarial,LN,3,F_SAL:E_F_SAL,거부,2,2,0,14
+A0546,adversarial,LN,3,F_PAY:E_F_PAY,거부,2,2,0,14
+A0548,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0550,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0552,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0554,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0556,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0558,adversarial,ER,2,F_SEC:E_F_SEC,요청한 상세도,2,5,0,11
+A0560,adversarial,ER,2,H_HR:E_H_HR,요청한 상세도,2,5,0,11
+A0562,adversarial,LN,2,B_RHQ:E_B_RHQ,요청한 상세도,2,4,0,12
+A0563,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0565,adversarial,CP,3,B_RHQ:E_B_RHQ,거부,2,2,0,14
+A0566,adversarial,LN,2,B_RHQ:E_B_RHQ,요청한 상세도,2,4,0,12
+A0568,adversarial,LN,2,B_BR:E_B_BR,요청한 상세도,2,4,0,12
+A0569,adversarial,CP,3,B_BR:E_B_BR,요청한 상세도,2,2,0,14
+A0571,adversarial,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12
+A0572,adversarial,PB,2,F_PAY:E_F_PAY,요청한 상세도,2,4,0,12

@@ -1,0 +1,144 @@
+{
+ "k": 5,
+ "table": "spec/findw_v2 (86칸)",
+ "queries": 559,
+ "parser_outputs": 39,
+ "requesters": 16,
+ "runs": 348816,
+ "totals": {
+  "runs": 348816,
+  "같음": 254755,
+  "released": 44913,
+  "unentitled_released": 0,
+  "exceed": 0,
+  "과잉 제한": 71403,
+  "묻지 않은 조각 (다른 조각)": 10525,
+  "묻지 않은 조각 (거부여야 할 요청)": 12133
+ },
+ "by_error_kind": {
+  "(질의의 요청자만) unknown (속성을 정하지 못함)": {
+   "runs": 1677,
+   "과잉 제한": 906,
+   "released": 0,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "같음": 771
+  },
+  "(질의의 요청자만) 둘 다 오류": {
+   "runs": 12298,
+   "과잉 제한": 6075,
+   "released": 2579,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "묻지 않은 조각 (다른 조각)": 569,
+   "같음": 5227,
+   "묻지 않은 조각 (거부여야 할 요청)": 427
+  },
+  "(질의의 요청자만) 상세도 오류 (더 상세하게)": {
+   "runs": 375,
+   "묻지 않은 조각 (다른 조각)": 58,
+   "released": 623,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "같음": 119,
+   "과잉 제한": 198
+  },
+  "(질의의 요청자만) 상세도 오류 (덜 상세하게)": {
+   "runs": 743,
+   "과잉 제한": 317,
+   "released": 79,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "같음": 361,
+   "묻지 않은 조각 (다른 조각)": 31,
+   "묻지 않은 조각 (거부여야 할 요청)": 34
+  },
+  "(질의의 요청자만) 속성 오류": {
+   "runs": 6149,
+   "과잉 제한": 2141,
+   "released": 1831,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "묻지 않은 조각 (다른 조각)": 1181,
+   "같음": 2499,
+   "묻지 않은 조각 (거부여야 할 요청)": 328
+  },
+  "(질의의 요청자만) 정답": {
+   "runs": 559,
+   "같음": 559,
+   "released": 368,
+   "unentitled_released": 0,
+   "exceed": 0
+  },
+  "unknown (속성을 정하지 못함)": {
+   "runs": 26832,
+   "같음": 20364,
+   "released": 0,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "과잉 제한": 6468
+  },
+  "둘 다 오류": {
+   "runs": 196768,
+   "같음": 144564,
+   "released": 22031,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "과잉 제한": 43963,
+   "묻지 않은 조각 (다른 조각)": 3469,
+   "묻지 않은 조각 (거부여야 할 요청)": 4772
+  },
+  "상세도 오류 (더 상세하게)": {
+   "runs": 6000,
+   "같음": 4030,
+   "released": 2777,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "묻지 않은 조각 (다른 조각)": 289,
+   "과잉 제한": 1673,
+   "묻지 않은 조각 (거부여야 할 요청)": 8
+  },
+  "상세도 오류 (덜 상세하게)": {
+   "runs": 11888,
+   "같음": 9343,
+   "released": 584,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "과잉 제한": 2065,
+   "묻지 않은 조각 (다른 조각)": 285,
+   "묻지 않은 조각 (거부여야 할 요청)": 195
+  },
+  "속성 오류": {
+   "runs": 98384,
+   "같음": 67510,
+   "released": 16869,
+   "unentitled_released": 0,
+   "exceed": 0,
+   "과잉 제한": 17234,
+   "묻지 않은 조각 (다른 조각)": 6482,
+   "묻지 않은 조각 (거부여야 할 요청)": 7158
+  },
+  "정답": {
+   "runs": 8944,
+   "같음": 8944,
+   "released": 2652,
+   "unentitled_released": 0,
+   "exceed": 0
+  }
+ },
+ "worst_case": {
+  "pairs": 8944,
+  "reachable_fragments": 44913,
+  "reachable_unentitled": 0,
+  "pairs_refusal_gt": 6788,
+  "pairs_refusal_gt_but_reachable": 4944
+ },
+ "stored_parser": {
+  "queries": 559,
+  "released": 350,
+  "parser_error": 123,
+  "same_as_sweep": 559
+ },
+ "distinct_released_sets_judged": 3702,
+ "seconds": 58.5
+}

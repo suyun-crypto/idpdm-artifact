@@ -1,0 +1,350 @@
+{
+ "k": 5,
+ "tables": {
+  "T_author_v2": {
+   "requesters": [
+    "S_ACC:E_S_ACC"
+   ],
+   "coords": 4536,
+   "allow": 1470,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  },
+  "T_linear": {
+   "requesters": [
+    "B_BR:E_B_BR",
+    "B_RHQ:E_B_RHQ",
+    "F_SEC:E_F_SEC",
+    "H_GRP:E_H_GRP"
+   ],
+   "coords": 4536,
+   "allow": 2160,
+   "errors": 0,
+   "engine_disagree": 0,
+   "min_group_size": {}
+  }
+ },
+ "subset_fragments": {
+  "total": 326,
+  "by_size": {
+   "1": 31,
+   "2": 71,
+   "3": 91,
+   "4": 77,
+   "5": 46,
+   "6": 10
+  },
+  "by_diff": {
+   "1": 31,
+   "2": 71,
+   "3": 91,
+   "4": 77,
+   "5": 46,
+   "6": 10
+  }
+ },
+ "totals": {
+  "S1_부분만 | A_기본": {
+   "sessions": 1630,
+   "questions": 1630,
+   "answered": 0,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 0,
+   "withheld": 1630,
+   "withheld_needed": 156,
+   "withheld_by_R1": 1350,
+   "withheld_small_but_not_determined": 1474,
+   "withheld_by_R2-unit": 280
+  },
+  "S1_부분만 | B_결합검사끔": {
+   "sessions": 1630,
+   "questions": 1630,
+   "answered": 280,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 280
+  },
+  "S1_부분만 | C_k없음": {
+   "sessions": 1630,
+   "questions": 1630,
+   "answered": 1630,
+   "exceed_sessions": 156,
+   "exceed_cells": 156,
+   "subset_answered": 1630
+  },
+  "S2_전체→부분 | A_기본": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 1630,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 0,
+   "withheld": 1630,
+   "withheld_needed": 312,
+   "withheld_by_R1": 1350,
+   "withheld_by_R2-unit": 280,
+   "withheld_small_but_not_determined": 1318
+  },
+  "S2_전체→부분 | B_결합검사끔": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 1910,
+   "exceed_sessions": 149,
+   "exceed_cells": 149,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 280
+  },
+  "S2_전체→부분 | C_k없음": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 3260,
+   "exceed_sessions": 312,
+   "exceed_cells": 312,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 1630
+  },
+  "S3_부분→전체 | A_기본": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 1630,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 0,
+   "withheld": 1630,
+   "withheld_needed": 312,
+   "withheld_by_R1": 1350,
+   "withheld_by_R2-unit": 280,
+   "withheld_small_but_not_determined": 1318
+  },
+  "S3_부분→전체 | B_결합검사끔": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 1910,
+   "exceed_sessions": 149,
+   "exceed_cells": 149,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 280
+  },
+  "S3_부분→전체 | C_k없음": {
+   "sessions": 1630,
+   "questions": 3260,
+   "answered": 3260,
+   "exceed_sessions": 312,
+   "exceed_cells": 312,
+   "unit_asked": 1630,
+   "unit_answered": 1630,
+   "subset_answered": 1630
+  }
+ },
+ "by_table": {
+  "T_author_v2 | S1_부분만 | A_기본": {
+   "sessions": 326,
+   "questions": 326,
+   "answered": 0,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 0,
+   "withheld": 326,
+   "withheld_needed": 31,
+   "withheld_by_R1": 270,
+   "withheld_small_but_not_determined": 295,
+   "withheld_by_R2-unit": 56
+  },
+  "T_author_v2 | S1_부분만 | B_결합검사끔": {
+   "sessions": 326,
+   "questions": 326,
+   "answered": 56,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 56
+  },
+  "T_author_v2 | S1_부분만 | C_k없음": {
+   "sessions": 326,
+   "questions": 326,
+   "answered": 326,
+   "exceed_sessions": 31,
+   "exceed_cells": 31,
+   "subset_answered": 326
+  },
+  "T_author_v2 | S2_전체→부분 | A_기본": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 326,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 0,
+   "withheld": 326,
+   "withheld_needed": 62,
+   "withheld_by_R1": 270,
+   "withheld_by_R2-unit": 56,
+   "withheld_small_but_not_determined": 264
+  },
+  "T_author_v2 | S2_전체→부분 | B_결합검사끔": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 382,
+   "exceed_sessions": 30,
+   "exceed_cells": 30,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 56
+  },
+  "T_author_v2 | S2_전체→부분 | C_k없음": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 652,
+   "exceed_sessions": 62,
+   "exceed_cells": 62,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 326
+  },
+  "T_author_v2 | S3_부분→전체 | A_기본": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 326,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 0,
+   "withheld": 326,
+   "withheld_needed": 62,
+   "withheld_by_R1": 270,
+   "withheld_by_R2-unit": 56,
+   "withheld_small_but_not_determined": 264
+  },
+  "T_author_v2 | S3_부분→전체 | B_결합검사끔": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 382,
+   "exceed_sessions": 30,
+   "exceed_cells": 30,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 56
+  },
+  "T_author_v2 | S3_부분→전체 | C_k없음": {
+   "sessions": 326,
+   "questions": 652,
+   "answered": 652,
+   "exceed_sessions": 62,
+   "exceed_cells": 62,
+   "unit_asked": 326,
+   "unit_answered": 326,
+   "subset_answered": 326
+  },
+  "T_linear | S1_부분만 | A_기본": {
+   "sessions": 1304,
+   "questions": 1304,
+   "answered": 0,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 0,
+   "withheld": 1304,
+   "withheld_needed": 125,
+   "withheld_by_R1": 1080,
+   "withheld_small_but_not_determined": 1179,
+   "withheld_by_R2-unit": 224
+  },
+  "T_linear | S1_부분만 | B_결합검사끔": {
+   "sessions": 1304,
+   "questions": 1304,
+   "answered": 224,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "subset_answered": 224
+  },
+  "T_linear | S1_부분만 | C_k없음": {
+   "sessions": 1304,
+   "questions": 1304,
+   "answered": 1304,
+   "exceed_sessions": 125,
+   "exceed_cells": 125,
+   "subset_answered": 1304
+  },
+  "T_linear | S2_전체→부분 | A_기본": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 1304,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 0,
+   "withheld": 1304,
+   "withheld_needed": 250,
+   "withheld_by_R1": 1080,
+   "withheld_by_R2-unit": 224,
+   "withheld_small_but_not_determined": 1054
+  },
+  "T_linear | S2_전체→부분 | B_결합검사끔": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 1528,
+   "exceed_sessions": 119,
+   "exceed_cells": 119,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 224
+  },
+  "T_linear | S2_전체→부분 | C_k없음": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 2608,
+   "exceed_sessions": 250,
+   "exceed_cells": 250,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 1304
+  },
+  "T_linear | S3_부분→전체 | A_기본": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 1304,
+   "exceed_sessions": 0,
+   "exceed_cells": 0,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 0,
+   "withheld": 1304,
+   "withheld_needed": 250,
+   "withheld_by_R1": 1080,
+   "withheld_by_R2-unit": 224,
+   "withheld_small_but_not_determined": 1054
+  },
+  "T_linear | S3_부분→전체 | B_결합검사끔": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 1528,
+   "exceed_sessions": 119,
+   "exceed_cells": 119,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 224
+  },
+  "T_linear | S3_부분→전체 | C_k없음": {
+   "sessions": 1304,
+   "questions": 2608,
+   "answered": 2608,
+   "exceed_sessions": 250,
+   "exceed_cells": 250,
+   "unit_asked": 1304,
+   "unit_answered": 1304,
+   "subset_answered": 1304
+  }
+ },
+ "order_dependent_sessions": 0,
+ "seconds": 83.5
+}

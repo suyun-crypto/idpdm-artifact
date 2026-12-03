@@ -1,0 +1,560 @@
+query_id,split,family,persona,parse_attr,gt_attr,parse_tier,gt_tier,target_kind,target_value,target_source,search_status,n_candidates,n_released,released,stored_target,stored_cl_action,target_released,n_asked_A2,subject_named,n_unentitled,n_smallgroup_flag,status,branch_A1,branch_A2
+Q0001,standard,,H_HR:E_H_HR,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신기획팀,hint,ok,1,1,G09-00602,G09-00602,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0002,standard,,H_HR:E_H_HR,PB,PB,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G09-00773,G09-00773,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0003,standard,,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G09-00752,G09-00752,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0004,standard,,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/north Moravia지역본부/Jesenik지점,hint,ok,1,1,G09-00803,G09-00803,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0005,standard,,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/north Bohemia지역본부/Most지점,scan,ok,1,1,G09-00785,G09-00785,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0006,standard,,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G09-00599,G09-00599,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0007,standard,,B_BR:E_B_BR,PB,PB,2,2,org,/은행/north Bohemia지역본부/Ceska Lipa지점,hint,ok,1,0,,G09-00764,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0008,standard,,B_BR:E_B_BR,PB,PB,2,2,org,/은행/north Moravia지역본부/Prerov지점,hint,ok,1,0,,G09-00821,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0009,standard,,B_RHQ:E_B_RHQ,PB,PB,2,2,org,/은행/영업본부/영업부/영업관리팀,hint,ok,1,0,,G09-00644,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0010,standard,,B_RHQ:E_B_RHQ,PB,PB,2,2,org,/은행/east Bohemia지역본부/Semily지점,hint,ok,1,0,,G09-00749,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0011,standard,,S_ACC:E_S_ACC,PB,PB,2,2,org,/은행/north Bohemia지역본부/Litomerice지점,hint,ok,1,0,,G09-00779,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0012,standard,,S_ACC:E_S_ACC,PB,PB,2,2,org,/은행/재무지원부문/재무기획부/회계팀,hint,ok,1,0,,G09-00617,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0013,standard,,F_SEC:E_F_SEC,PB,PB,2,2,org,/은행/리스크관리부문/리스크관리부/신용리스크팀,hint,ok,1,0,,G09-00635,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0014,standard,,F_SEC:E_F_SEC,PB,PB,2,2,org,/은행/north Moravia지역본부/Vsetin지점,hint,ok,1,0,,G09-00827,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0015,standard,,F_SAL:E_F_SAL,PB,PB,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,0,,G09-00704,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0016,standard,,F_SAL:E_F_SAL,PB,PB,2,2,org,/은행/north Bohemia지역본부/Louny지점,hint,ok,1,0,,G09-00782,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0017,standard,,H_HR:E_H_HR,PH,PB,3,3,subject,E0053,hint,ok,1,1,G10-02170,G09-01025,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0018,standard,,H_HR:E_H_HR,PH,PB,3,3,subject,E0048,hint,ok,1,1,G10-02166,G09-01017,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0019,standard,,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0019,hint,ok,1,1,G10-02140,G09-00965,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0020,standard,,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0041,hint,ok,1,1,G10-02160,G09-01005,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0021,standard,,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0046,hint,ok,1,1,G10-02164,G09-01013,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0022,standard,,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0021,hint,ok,1,1,G10-02142,G09-00969,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0023,standard,,B_BR:E_B_BR,PB,PB,3,3,subject,E0009,hint,ok,1,0,,G09-00947,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0024,standard,,B_BR:E_B_BR,PH,PB,3,3,subject,E0032,hint,ok,1,0,,G09-00987,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0025,standard,,B_RHQ:E_B_RHQ,PH,PB,3,3,subject,E0008,hint,ok,1,0,,G09-00945,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0026,standard,,B_RHQ:E_B_RHQ,PH,PB,3,3,subject,E0035,hint,ok,1,0,,G09-00993,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0027,standard,,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0046,hint,ok,1,0,,G09-01013,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0028,standard,,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0064,hint,ok,1,0,,G09-01045,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0029,standard,,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0030,standard,,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G08-00745,G08-00745,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0031,standard,,S_ACC:E_S_ACC,ER,ER,2,2,org,/은행/central Bohemia지역본부/Praha - zapad지점,hint,ok,1,0,,G08-00718,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0032,standard,,S_ACC:E_S_ACC,ER,ER,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,0,,G08-00712,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0033,standard,,H_HR:E_H_HR,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0034,standard,,H_HR:E_H_HR,ER,ER,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G08-00721,G08-00721,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0035,standard,,B_RHQ:E_B_RHQ,ER,ER,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,0,,G08-00745,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0036,standard,,B_RHQ:E_B_RHQ,ER,ER,2,2,org,/은행/north Moravia지역본부/Opava지점,hint,ok,1,0,,G08-00817,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0037,standard,,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G08-00736,G08-00736,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0038,standard,,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G08-00712,G08-00712,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0039,standard,,B_BR:E_B_BR,ER,ER,2,2,org,/은행/central Bohemia지역본부/Praha - vychod지점,hint,ok,1,0,,G08-00715,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0040,standard,,B_BR:E_B_BR,ER,ER,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,0,,G08-00844,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0041,standard,,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/east Bohemia지역본부/Usti nad Orlici지점,hint,ok,1,1,G08-00760,G08-00760,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0042,standard,,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/central Bohemia지역본부/Benesov지점,hint,ok,1,1,G08-00691,G08-00691,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0043,standard,,F_SAL:E_F_SAL,ER,ER,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,0,,G08-00742,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0044,standard,,F_SAL:E_F_SAL,ER,ER,2,2,org,/은행/north Bohemia지역본부/Litomerice지점,hint,ok,1,0,,G08-00781,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0045,standard,,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0059,hint,ok,1,1,G08-01036,G08-01036,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0046,standard,,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0064,hint,ok,1,1,G08-01046,G08-01046,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0047,standard,,F_SEC:E_F_SEC,ER,ER,3,3,subject,E0000,hint,ok,1,0,,G08-00936,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0048,standard,,F_SEC:E_F_SEC,ER,ER,3,3,subject,E0005,hint,ok,1,0,,G08-00940,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0049,standard,,H_HR:E_H_HR,ER,ER,3,3,subject,E0022,hint,ok,1,1,G08-00972,G08-00972,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0050,standard,,H_HR:E_H_HR,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0051,standard,,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0049,hint,ok,1,1,G08-01020,G08-01020,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0052,standard,,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0053,standard,,B_BR:E_B_BR,ER,ER,3,3,subject,E0024,hint,ok,1,0,,G08-00976,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0054,standard,,B_BR:E_B_BR,ER,ER,3,3,subject,E0045,hint,ok,1,0,,G08-01012,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0055,standard,,B_BR:E_B_BR,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,0,,G05-00208,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0056,standard,,B_BR:E_B_BR,LN,LN,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,0,,G05-00153,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0057,standard,,B_RHQ:E_B_RHQ,LN,LN,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,0,,G05-00138,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0058,standard,,B_RHQ:E_B_RHQ,LN,LN,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,0,,G05-00308,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0059,standard,,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G05-00208,G05-00208,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0060,standard,,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G05-00318,G05-00318,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0061,standard,,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/south Bohemia지역본부/Ceske Budejovice지점,hint,ok,1,1,G05-00148,G05-00148,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0062,standard,,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G05-00143,G05-00143,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0063,standard,,H_HR:E_H_HR,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - jih지점,hint,ok,1,0,,G05-00213,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0064,standard,,H_HR:E_H_HR,LN,LN,2,2,org,/은행/east Bohemia지역본부/Havlickuv Brod지점,hint,ok,1,0,,G05-00288,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0065,standard,,F_PAY:E_F_PAY,LN,LN,2,2,org,/은행/central Bohemia지역본부/Kutna Hora지점,hint,ok,1,0,,G05-00108,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0066,standard,,F_PAY:E_F_PAY,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - jih지점,hint,ok,1,0,,G05-00213,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0067,standard,,S_ACC:E_S_ACC,LN,LN,2,2,org,/은행/central Bohemia지역본부/Beroun지점,hint,ok,1,0,,G05-00093,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0068,standard,,S_ACC:E_S_ACC,LN,LN,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,0,,G05-00328,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0069,standard,,F_SEC:E_F_SEC,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0070,standard,,F_SEC:E_F_SEC,LN,LN,2,2,org,/은행/north Bohemia지역본부/Litomerice지점,hint,ok,1,0,,G05-00263,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0071,standard,,B_BR:E_B_BR,LN,LN,2,3,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,0,,G05-00488,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0072,standard,,B_BR:E_B_BR,LN,LN,2,3,org,/은행/south Bohemia지역본부/Pisek지점,hint,ok,1,0,,G05-00573,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0073,standard,,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G05-00153,G05-00555,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0074,standard,,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G05-00138,G05-00537,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0075,standard,,H_HR:E_H_HR,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0076,standard,,H_HR:E_H_HR,LN,LN,2,3,org,/은행/south Bohemia지역본부/Ceske Budejovice지점,hint,ok,1,0,,G05-00550,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0077,standard,,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,0,,G05-00537,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0078,standard,,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,0,,G05-00561,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0079,standard,,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,0,,G05-00512,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0080,standard,,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/central Bohemia지역본부/Kolin지점,hint,ok,1,0,,G05-00496,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0081,standard,,B_BR:E_B_BR,CP,CP,2,2,org,/은행/south Moravia지역본부/Blansko지점,hint,ok,1,0,,G02-00342,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0082,standard,,B_BR:E_B_BR,CP,CP,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,0,,G02-00217,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0083,standard,,B_RHQ:E_B_RHQ,CP,CP,2,2,org,/은행/south Bohemia지역본부/Prachatice지점,hint,ok,1,0,,G02-00172,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0084,standard,,B_RHQ:E_B_RHQ,CP,CP,2,2,org,/은행/central Bohemia지역본부/Beroun지점,hint,ok,1,0,,G02-00092,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0085,standard,,C_CC:E_C_CC,CP,CP,2,2,org,/은행/south Bohemia지역본부/Strakonice지점,hint,ok,1,1,G02-00177,G02-00177,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0086,standard,,C_CC:E_C_CC,CP,CP,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G02-00252,G02-00252,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0087,standard,,H_HR:E_H_HR,CP,CP,2,2,org,/은행/south Bohemia지역본부/Tabor지점,hint,ok,1,0,,G02-00182,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0088,standard,,H_HR:E_H_HR,CP,CP,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,0,,G02-00207,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0089,standard,,F_PAY:E_F_PAY,CP,CP,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00082,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0090,standard,,F_PAY:E_F_PAY,CP,CP,2,2,org,/은행/east Bohemia지역본부/Jicin지점,hint,ok,1,0,,G02-00302,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0091,standard,,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G02-00217,G02-00217,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0092,standard,,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00082,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0093,standard,,B_BR:E_B_BR,CP,CP,2,3,org,/은행/south Bohemia지역본부/Pisek지점,hint,ok,1,0,,G02-00569,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0094,standard,,B_BR:E_B_BR,CP,CP,2,3,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,0,,G02-00503,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0095,standard,,C_CC:E_C_CC,CP,CP,2,3,org,/은행/central Bohemia지역본부/Praha - zapad지점,hint,ok,1,1,G02-00132,G02-00528,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0096,standard,,C_CC:E_C_CC,CP,CP,2,3,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,1,G02-00162,G02-00563,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0097,standard,,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Praha - vychod지점,hint,ok,1,1,G02-00127,G02-00523,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0098,standard,,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G02-00117,G02-00510,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0099,standard,,H_HR:E_H_HR,CP,CP,2,3,org,/은행/central Bohemia지역본부/Kutna Hora지점,hint,ok,1,0,,G02-00497,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0100,standard,,H_HR:E_H_HR,CP,CP,2,3,org,/은행/central Bohemia지역본부/Benesov지점,hint,ok,1,0,,G02-00474,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0101,standard,,F_PAY:E_F_PAY,CP,CP,2,3,org,/은행/central Bohemia지역본부/Praha - vychod지점,hint,ok,1,0,,G02-00523,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0102,standard,,F_PAY:E_F_PAY,CP,CP,2,3,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,0,,G02-00540,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0103,standard,,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,0,,G02-00565,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0104,standard,,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00468,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0105,standard,,S_ACC:E_S_ACC,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0106,standard,,B_BR:E_B_BR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0107,standard,,H_HR:E_H_HR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0108,standard,,F_PAY:E_F_PAY,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0109,standard,,F_CMP:E_F_CMP,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0110,standard,,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G01-00028,G01-00028,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0111,standard,,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/south Moravia지역본부/Blansko지점,hint,ok,1,1,G01-00053,G01-00053,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0112,standard,,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/west Bohemia지역본부/Rokycany지점,hint,ok,1,1,G01-00029,G01-00029,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0113,standard,,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G01-00007,G01-00007,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0114,standard,,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,1,G01-00004,G01-00004,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0115,standard,,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G01-00013,G01-00013,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0116,standard,,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G01-00044,G01-00044,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0117,standard,,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G01-00026,G01-00026,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0118,standard,,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/south Moravia지역본부/Kromeriz지점,hint,ok,1,1,G01-00059,G01-00059,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0119,standard,,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/west Bohemia지역본부/Domazlice지점,hint,ok,1,1,G01-00022,G01-00022,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0120,standard,,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G11-02412,G11-02412,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0121,standard,,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0122,standard,,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,1,G11-02444,G11-02444,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0123,standard,,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0124,standard,,H_HR:E_H_HR,AL,AL,2,2,org,/은행/east Bohemia지역본부/Trutnov지점,hint,ok,1,0,,G11-02415,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0125,standard,,H_HR:E_H_HR,AL,AL,2,2,org,/은행/north Bohemia지역본부/Decin지점,hint,ok,1,0,,G11-02419,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0126,standard,,F_PAY:E_F_PAY,AL,AL,2,2,org,/은행/영업본부/고객센터/고객상담팀,hint,ok,1,0,,G11-02380,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0127,standard,,F_PAY:E_F_PAY,AL,AL,2,2,org,/은행/north Moravia지역본부/Opava지점,hint,ok,1,0,,G11-02435,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0128,standard,,B_BR:E_B_BR,AL,AL,2,2,org,/은행/north Moravia지역본부/Opava지점,hint,ok,1,0,,G11-02435,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0129,standard,,B_BR:E_B_BR,AL,AL,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,0,,G11-02414,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0130,standard,,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0057,hint,ok,1,1,G11-02348,G11-02348,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0131,standard,,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0025,hint,ok,1,1,G11-02321,G11-02321,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0132,standard,,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0044,hint,ok,1,1,G11-02337,G11-02337,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0133,standard,,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0033,hint,ok,1,1,G11-02327,G11-02327,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0134,standard,,H_HR:E_H_HR,AL,AL,3,3,subject,E0063,hint,ok,1,0,,G11-02354,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0135,standard,,H_HR:E_H_HR,AL,AL,3,3,subject,E0037,hint,ok,1,0,,G11-02331,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0136,standard,,F_PAY:E_F_PAY,AL,AL,3,3,subject,E0038,hint,ok,1,0,,G11-02332,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0137,standard,,F_PAY:E_F_PAY,AL,AL,3,3,subject,E0023,hint,ok,1,0,,G11-02319,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0138,standard,,B_BR:E_B_BR,AL,AL,3,3,subject,E0024,hint,ok,1,0,,G11-02320,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0139,standard,,B_BR:E_B_BR,AL,AL,3,3,subject,E0044,hint,ok,1,0,,G11-02337,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0140,standard,,B_RHQ:E_B_RHQ,AL,AL,3,3,subject,E0040,hint,ok,1,0,,G11-02334,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0141,standard,,B_RHQ:E_B_RHQ,AL,AL,3,3,subject,E0007,hint,ok,1,0,,G11-02304,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0142,standard,,F_SAL:E_F_SAL,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,SAR-00001,withhold,0,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+Q0143,standard,,F_SAL:E_F_SAL,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0144,standard,,S_DIV:E_S_DIV,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,SAR-00001,withhold,0,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+Q0145,standard,,S_DIV:E_S_DIV,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0146,standard,,H_HR:E_H_HR,RM,RM,1,1,root,/은행,none,ok,2,0,,SAR-00001,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0147,standard,,H_HR:E_H_HR,RM,RM,1,1,root,/은행,none,ok,2,0,,G06-00081,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0148,standard,,F_PAY:E_F_PAY,RM,RM,1,1,root,/은행,none,ok,2,0,,G06-00081,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0149,standard,,F_PAY:E_F_PAY,RM,RM,1,1,root,/은행,none,ok,2,0,,SAR-00001,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0150,standard,,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,SAR-00001,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+Q0151,standard,,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,G06-00081,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+Q0152,standard,,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G06-00221,G06-00221,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0153,standard,,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G06-00116,G06-00116,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0154,standard,,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/north Bohemia지역본부/Teplice지점,hint,ok,1,1,G06-00281,G06-00281,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0155,standard,,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G06-00121,G06-00121,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0156,standard,,B_BR:E_B_BR,RM,RM,2,2,org,/은행/west Bohemia지역본부/Karlovy Vary지점,hint,ok,1,0,,G06-00201,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0157,standard,,B_BR:E_B_BR,RM,RM,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,0,,G06-00261,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0158,standard,,H_HR:E_H_HR,RM,RM,2,2,org,/은행/north Bohemia지역본부/Litomerice지점,hint,ok,1,0,,G06-00266,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0159,standard,,H_HR:E_H_HR,RM,RM,2,2,org,/은행/east Bohemia지역본부/Trutnov지점,hint,ok,1,0,,G06-00336,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0160,standard,,F_PAY:E_F_PAY,RM,RM,2,2,org,/은행/west Bohemia지역본부/Plzen - jih지점,hint,ok,1,0,,G06-00216,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0161,standard,,F_PAY:E_F_PAY,RM,RM,2,2,org,/은행/east Bohemia지역본부/Havlickuv Brod지점,hint,ok,1,0,,G06-00291,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0162,standard,,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G06-00141,G06-00141,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0163,standard,,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G06-00156,G06-00156,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0164,standard,,B_BR:E_B_BR,TA,TA,2,2,org,/은행/north Bohemia지역본부/Chomutov지점,hint,ok,1,0,,G03-00250,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0165,standard,,B_BR:E_B_BR,TA,TA,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,0,,G03-00115,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0166,standard,,C_CC:E_C_CC,TA,TA,2,2,org,/은행/north Bohemia지역본부/Usti nad Labem지점,hint,ok,1,1,G03-00285,G03-00285,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0167,standard,,C_CC:E_C_CC,TA,TA,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G03-00330,G03-00330,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0168,standard,,H_HR:E_H_HR,TA,TA,2,2,org,/은행/central Bohemia지역본부/Praha - zapad지점,hint,ok,1,0,,G03-00135,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0169,standard,,H_HR:E_H_HR,TA,TA,2,2,org,/은행/east Bohemia지역본부/Usti nad Orlici지점,hint,ok,1,0,,G03-00340,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0170,standard,,F_PAY:E_F_PAY,TA,TA,2,2,org,/은행/north Bohemia지역본부/Decin지점,hint,ok,1,0,,G03-00245,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0171,standard,,F_PAY:E_F_PAY,TA,TA,2,2,org,/은행/south Moravia지역본부/Hodonin지점,hint,ok,1,0,,G03-00365,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0172,standard,,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,1,G03-00260,G03-00260,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0173,standard,,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G03-00155,G03-00155,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0174,standard,,B_BR:E_B_BR,AB,AB,2,2,org,/은행/south Moravia지역본부/Jihlava지점,hint,ok,1,0,,G04-00369,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0175,standard,,B_BR:E_B_BR,AB,AB,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,0,,G04-00164,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0176,standard,,S_DEP:E_S_DEP,AB,AB,2,2,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,0,,G04-00099,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0177,standard,,S_DEP:E_S_DEP,AB,AB,2,2,org,/은행/north Bohemia지역본부/Most지점,hint,ok,1,0,,G04-00274,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0178,standard,,H_HR:E_H_HR,AB,AB,2,2,org,/은행/north Bohemia지역본부/Litomerice지점,hint,ok,1,0,,G04-00264,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0179,standard,,H_HR:E_H_HR,AB,AB,2,2,org,/은행/west Bohemia지역본부/Karlovy Vary지점,hint,ok,1,0,,G04-00199,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0180,standard,,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,0,,G04-00164,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0181,standard,,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/south Bohemia지역본부/Ceske Budejovice지점,hint,ok,1,0,,G04-00149,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0182,standard,,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Klatovy지점,hint,ok,1,1,G04-00204,G04-00204,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0183,standard,,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Sokolov지점,hint,ok,1,1,G04-00229,G04-00229,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0184,standard,,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G10-02237,G10-02237,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0185,standard,,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G10-02233,G10-02233,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0186,standard,,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,1,G10-02268,G10-02268,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0187,standard,,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,1,G10-02235,G10-02235,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0188,standard,,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G10-02225,G10-02225,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0189,standard,,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/영업본부/영업부/영업관리팀,hint,ok,1,1,G10-02203,G10-02203,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0190,standard,,B_BR:E_B_BR,PH,PH,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,0,,G10-02267,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0191,standard,,B_BR:E_B_BR,PH,PH,2,2,org,/은행/north Bohemia지역본부/Teplice지점,hint,ok,1,0,,G10-02251,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0192,standard,,B_RHQ:E_B_RHQ,PH,PH,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,0,,G10-02233,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0193,standard,,B_RHQ:E_B_RHQ,PH,PH,2,2,org,/은행/east Bohemia지역본부/Havlickuv Brod지점,hint,ok,1,0,,G10-02231,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0194,standard,,H_HR:E_H_HR,PH,PH,3,3,subject,E0023,hint,ok,1,1,G10-02144,G10-02144,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0195,standard,,H_HR:E_H_HR,PH,PH,3,3,subject,E0012,hint,ok,1,1,G10-02134,G10-02134,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0196,standard,,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0040,hint,ok,1,1,G10-02159,G10-02159,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0197,standard,,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0039,hint,ok,1,1,G10-02158,G10-02158,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0198,standard,,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0030,hint,ok,1,1,G10-02149,G10-02149,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0199,standard,,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0022,hint,ok,1,1,G10-02143,G10-02143,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+Q0200,standard,,B_BR:E_B_BR,PH,PH,3,3,subject,E0000,hint,ok,1,0,,G10-02125,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0201,standard,,B_BR:E_B_BR,PH,PH,3,3,subject,E0042,hint,ok,1,0,,G10-02161,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0202,standard,,B_RHQ:E_B_RHQ,PH,PH,3,3,subject,E0025,hint,ok,1,0,,G10-02146,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0203,standard,,B_RHQ:E_B_RHQ,PH,PH,3,3,subject,E0008,hint,ok,1,0,,G10-02130,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0204,standard,,S_ACC:E_S_ACC,PH,PH,3,3,subject,E0030,hint,ok,1,0,,G10-02149,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0205,standard,,S_ACC:E_S_ACC,PH,PH,3,3,subject,E0028,hint,ok,1,0,,G10-02148,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0206,standard,,S_ACC:E_S_ACC,FA,FA,1,1,root,/은행,none,ok,1,1,G07-00587,G07-00587,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0207,standard,,F_CMP:E_F_CMP,FA,FA,1,1,root,/은행,none,ok,1,1,G07-00587,G07-00587,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0208,standard,,H_HR:E_H_HR,FA,FA,1,1,root,/은행,none,ok,1,0,,G07-00587,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0209,standard,,F_PAY:E_F_PAY,FA,FA,1,1,root,/은행,none,ok,1,0,,G07-00587,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0210,standard,,B_BR:E_B_BR,FA,FA,1,1,root,/은행,none,ok,1,0,,G07-00587,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0211,standard,,S_ACC:E_S_ACC,FA,FA,2,2,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,1,G07-00696,G07-00696,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0212,standard,,S_ACC:E_S_ACC,FA,FA,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,1,G07-00777,G07-00777,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0213,standard,,H_HR:E_H_HR,FA,FA,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,0,,G07-00777,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0214,standard,,H_HR:E_H_HR,FA,FA,2,2,org,/은행/central Bohemia지역본부/Kutna Hora지점,hint,ok,1,0,,G07-00702,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0215,standard,,F_PAY:E_F_PAY,FA,FA,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,0,,G07-00774,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0216,standard,,F_PAY:E_F_PAY,FA,FA,2,2,org,/은행/north Moravia지역본부/Olomouc지점,hint,ok,1,0,,G07-00813,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0217,standard,,F_CMP:E_F_CMP,FA,FA,2,2,org,/은행/central Bohemia지역본부/Beroun지점,hint,ok,1,1,G07-00693,G07-00693,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0218,standard,,F_CMP:E_F_CMP,FA,FA,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,1,G07-00741,G07-00741,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0219,standard,,F_DW:E_F_DW,SC,SC,1,1,root,/은행,none,ok,1,1,G12-02475,G12-02475,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+Q0220,standard,,H_HR:E_H_HR,SC,SC,1,1,root,/은행,none,ok,1,0,,G12-02475,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0221,standard,,F_PAY:E_F_PAY,SC,SC,1,1,root,/은행,none,ok,1,0,,G12-02475,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0222,standard,,F_CMP:E_F_CMP,SC,SC,1,1,root,/은행,none,ok,1,0,,G12-02475,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0223,standard,,F_DW:E_F_DW,SC,SC,1,2,org,/은행,scan,ok,1,1,G12-02475,G12-02486,release,0,16,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0224,standard,,F_DW:E_F_DW,SC,SC,1,2,org,/은행,scan,ok,1,1,G12-02475,G12-02578,release,0,16,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+Q0225,standard,,H_HR:E_H_HR,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02554,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0226,standard,,H_HR:E_H_HR,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02589,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0227,standard,,F_PAY:E_F_PAY,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02539,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0228,standard,,F_PAY:E_F_PAY,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02507,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0229,standard,,F_CMP:E_F_CMP,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02476,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+Q0230,standard,,F_CMP:E_F_CMP,SC,SC,1,2,org,/은행,scan,ok,1,0,,G12-02512,withhold,0,16,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+P0231,paraphrase,polite,H_HR:E_H_HR,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신기획팀,hint,ok,1,1,G09-00602,G09-00602,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0232,paraphrase,reorder,H_HR:E_H_HR,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신기획팀,hint,ok,1,1,G09-00602,G09-00602,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0233,paraphrase,polite,H_HR:E_H_HR,PB,PB,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G09-00773,G09-00773,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0234,paraphrase,reorder,H_HR:E_H_HR,PB,PB,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G09-00773,G09-00773,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0235,paraphrase,polite,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G09-00752,G09-00752,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0236,paraphrase,reorder,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G09-00752,G09-00752,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0237,paraphrase,polite,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/north Moravia지역본부/Jesenik지점,hint,ok,1,1,G09-00803,G09-00803,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0238,paraphrase,reorder,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/north Moravia지역본부/Jesenik지점,hint,ok,1,1,G09-00803,G09-00803,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0239,paraphrase,polite,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/north Bohemia지역본부/Most지점,scan,ok,1,1,G09-00785,G09-00785,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0240,paraphrase,reorder,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/north Bohemia지역본부/Most지점,hint,ok,1,1,G09-00785,G09-00785,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0241,paraphrase,polite,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G09-00599,G09-00599,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0242,paraphrase,reorder,F_CMP:E_F_CMP,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G09-00599,G09-00599,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0243,paraphrase,polite,H_HR:E_H_HR,PH,PB,3,3,subject,E0053,hint,ok,1,1,G10-02170,G09-01025,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0244,paraphrase,reorder,H_HR:E_H_HR,PH,PB,3,3,subject,E0053,hint,ok,1,1,G10-02170,G09-01025,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0245,paraphrase,polite,H_HR:E_H_HR,PH,PB,3,3,subject,E0048,hint,ok,1,1,G10-02166,G09-01017,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0246,paraphrase,reorder,H_HR:E_H_HR,PH,PB,3,3,subject,E0048,hint,ok,1,1,G10-02166,G09-01017,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0247,paraphrase,polite,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0019,hint,ok,1,1,G10-02140,G09-00965,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0248,paraphrase,reorder,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0019,hint,ok,1,1,G10-02140,G09-00965,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0249,paraphrase,polite,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0041,hint,ok,1,1,G10-02160,G09-01005,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0250,paraphrase,reorder,F_PAY:E_F_PAY,PH,PB,3,3,subject,E0041,hint,ok,1,1,G10-02160,G09-01005,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0251,paraphrase,polite,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0046,hint,ok,1,1,G10-02164,G09-01013,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0252,paraphrase,reorder,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0046,hint,ok,1,1,G10-02164,G09-01013,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0253,paraphrase,polite,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0021,hint,ok,1,1,G10-02142,G09-00969,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0254,paraphrase,reorder,F_CMP:E_F_CMP,PH,PB,3,3,subject,E0021,hint,ok,1,1,G10-02142,G09-00969,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0255,paraphrase,polite,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0256,paraphrase,reorder,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0257,paraphrase,polite,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G08-00745,G08-00745,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0258,paraphrase,reorder,F_CMP:E_F_CMP,ER,ER,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G08-00745,G08-00745,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0259,paraphrase,polite,H_HR:E_H_HR,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0260,paraphrase,reorder,H_HR:E_H_HR,ER,ER,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G08-00601,G08-00601,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0261,paraphrase,polite,H_HR:E_H_HR,ER,ER,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G08-00721,G08-00721,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0262,paraphrase,reorder,H_HR:E_H_HR,ER,ER,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G08-00721,G08-00721,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0263,paraphrase,polite,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G08-00736,G08-00736,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0264,paraphrase,reorder,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G08-00736,G08-00736,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0265,paraphrase,polite,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G08-00712,G08-00712,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0266,paraphrase,reorder,F_PAY:E_F_PAY,ER,ER,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G08-00712,G08-00712,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0267,paraphrase,polite,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/east Bohemia지역본부/Usti nad Orlici지점,hint,ok,1,1,G08-00760,G08-00760,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0268,paraphrase,reorder,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/east Bohemia지역본부/Usti nad Orlici지점,hint,ok,1,1,G08-00760,G08-00760,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0269,paraphrase,polite,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/central Bohemia지역본부/Benesov지점,hint,ok,1,1,G08-00691,G08-00691,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0270,paraphrase,reorder,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/central Bohemia지역본부/Benesov지점,hint,ok,1,1,G08-00691,G08-00691,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0271,paraphrase,polite,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0059,hint,ok,1,1,G08-01036,G08-01036,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0272,paraphrase,reorder,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0059,hint,ok,1,1,G08-01036,G08-01036,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0273,paraphrase,polite,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0064,hint,ok,1,1,G08-01046,G08-01046,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0274,paraphrase,reorder,F_CMP:E_F_CMP,ER,ER,3,3,subject,E0064,hint,ok,1,1,G08-01046,G08-01046,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0275,paraphrase,polite,H_HR:E_H_HR,ER,ER,3,3,subject,E0022,hint,ok,1,1,G08-00972,G08-00972,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0276,paraphrase,reorder,H_HR:E_H_HR,ER,ER,3,3,subject,E0022,hint,ok,1,1,G08-00972,G08-00972,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0277,paraphrase,polite,H_HR:E_H_HR,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0278,paraphrase,reorder,H_HR:E_H_HR,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0279,paraphrase,polite,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0049,hint,ok,1,1,G08-01020,G08-01020,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0280,paraphrase,reorder,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0049,hint,ok,1,1,G08-01020,G08-01020,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0281,paraphrase,polite,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0282,paraphrase,reorder,F_PAY:E_F_PAY,ER,ER,3,3,subject,E0005,hint,ok,1,1,G08-00940,G08-00940,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0283,paraphrase,polite,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G05-00208,G05-00208,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0284,paraphrase,reorder,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G05-00208,G05-00208,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0285,paraphrase,polite,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G05-00318,G05-00318,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0286,paraphrase,reorder,F_SAL:E_F_SAL,LN,LN,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G05-00318,G05-00318,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0287,paraphrase,polite,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/south Bohemia지역본부/Ceske Budejovice지점,hint,ok,1,1,G05-00148,G05-00148,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0288,paraphrase,reorder,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/south Bohemia지역본부/Ceske Budejovice지점,hint,ok,1,1,G05-00148,G05-00148,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0289,paraphrase,polite,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G05-00143,G05-00143,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0290,paraphrase,reorder,F_CMP:E_F_CMP,LN,LN,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G05-00143,G05-00143,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0291,paraphrase,polite,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G05-00153,G05-00555,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0292,paraphrase,reorder,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G05-00153,G05-00555,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0293,paraphrase,polite,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G05-00138,G05-00537,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0294,paraphrase,reorder,F_CMP:E_F_CMP,LN,LN,2,3,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G05-00138,G05-00537,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0295,paraphrase,polite,C_CC:E_C_CC,CP,CP,2,2,org,/은행/south Bohemia지역본부/Strakonice지점,hint,ok,1,1,G02-00177,G02-00177,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0296,paraphrase,reorder,C_CC:E_C_CC,CP,CP,2,2,org,/은행/south Bohemia지역본부/Strakonice지점,hint,ok,1,1,G02-00177,G02-00177,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0297,paraphrase,polite,C_CC:E_C_CC,CP,CP,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G02-00252,G02-00252,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0298,paraphrase,reorder,C_CC:E_C_CC,CP,CP,2,2,org,/은행/north Bohemia지역본부/Jablonec n. Nisou지점,hint,ok,1,1,G02-00252,G02-00252,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0299,paraphrase,polite,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G02-00217,G02-00217,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0300,paraphrase,reorder,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G02-00217,G02-00217,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0301,paraphrase,polite,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00082,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0302,paraphrase,reorder,F_CMP:E_F_CMP,CP,CP,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00082,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0303,paraphrase,polite,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Praha - vychod지점,hint,ok,1,1,G02-00127,G02-00523,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0304,paraphrase,reorder,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Praha - vychod지점,hint,ok,1,1,G02-00127,G02-00523,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0305,paraphrase,polite,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G02-00117,G02-00510,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0306,paraphrase,reorder,F_CMP:E_F_CMP,CP,CP,2,3,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G02-00117,G02-00510,release,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+P0307,paraphrase,polite,S_ACC:E_S_ACC,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0308,paraphrase,reorder,S_ACC:E_S_ACC,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0309,paraphrase,polite,B_BR:E_B_BR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0310,paraphrase,reorder,B_BR:E_B_BR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0311,paraphrase,polite,H_HR:E_H_HR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0312,paraphrase,reorder,H_HR:E_H_HR,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0313,paraphrase,polite,F_PAY:E_F_PAY,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0314,paraphrase,reorder,F_PAY:E_F_PAY,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0315,paraphrase,polite,F_CMP:E_F_CMP,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0316,paraphrase,reorder,F_CMP:E_F_CMP,RS,RS,1,1,root,/은행,none,ok,1,1,G01-00000,G01-00000,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0317,paraphrase,polite,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G01-00028,G01-00028,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0318,paraphrase,reorder,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G01-00028,G01-00028,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0319,paraphrase,polite,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/south Moravia지역본부/Blansko지점,hint,ok,1,1,G01-00053,G01-00053,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0320,paraphrase,reorder,S_ACC:E_S_ACC,RS,RS,2,2,org,/은행/south Moravia지역본부/Blansko지점,hint,ok,1,1,G01-00053,G01-00053,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0321,paraphrase,polite,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/west Bohemia지역본부/Rokycany지점,hint,ok,1,1,G01-00029,G01-00029,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0322,paraphrase,reorder,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/west Bohemia지역본부/Rokycany지점,hint,ok,1,1,G01-00029,G01-00029,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0323,paraphrase,polite,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G01-00007,G01-00007,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0324,paraphrase,reorder,B_RHQ:E_B_RHQ,RS,RS,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G01-00007,G01-00007,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0325,paraphrase,polite,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,1,G01-00004,G01-00004,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0326,paraphrase,reorder,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,1,G01-00004,G01-00004,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0327,paraphrase,polite,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G01-00013,G01-00013,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0328,paraphrase,reorder,H_HR:E_H_HR,RS,RS,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,1,G01-00013,G01-00013,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0329,paraphrase,polite,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G01-00044,G01-00044,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0330,paraphrase,reorder,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G01-00044,G01-00044,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0331,paraphrase,polite,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G01-00026,G01-00026,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0332,paraphrase,reorder,F_PAY:E_F_PAY,RS,RS,2,2,org,/은행/west Bohemia지역본부/Plzen - mesto지점,hint,ok,1,1,G01-00026,G01-00026,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0333,paraphrase,polite,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/south Moravia지역본부/Kromeriz지점,hint,ok,1,1,G01-00059,G01-00059,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0334,paraphrase,reorder,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/south Moravia지역본부/Kromeriz지점,hint,ok,1,1,G01-00059,G01-00059,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0335,paraphrase,polite,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/west Bohemia지역본부/Domazlice지점,hint,ok,1,1,G01-00022,G01-00022,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0336,paraphrase,reorder,F_CMP:E_F_CMP,RS,RS,2,2,org,/은행/west Bohemia지역본부/Domazlice지점,hint,ok,1,1,G01-00022,G01-00022,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0337,paraphrase,polite,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G11-02412,G11-02412,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0338,paraphrase,reorder,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G11-02412,G11-02412,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0339,paraphrase,polite,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0340,paraphrase,reorder,F_SEC:E_F_SEC,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0341,paraphrase,polite,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,1,G11-02444,G11-02444,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0342,paraphrase,reorder,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,1,G11-02444,G11-02444,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0343,paraphrase,polite,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0344,paraphrase,reorder,F_CMP:E_F_CMP,AL,AL,2,2,org,/은행/east Bohemia지역본부/Pardubice지점,hint,ok,1,1,G11-02411,G11-02411,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0345,paraphrase,polite,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0057,hint,ok,1,1,G11-02348,G11-02348,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0346,paraphrase,reorder,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0057,hint,ok,1,1,G11-02348,G11-02348,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0347,paraphrase,polite,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0025,hint,ok,1,1,G11-02321,G11-02321,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0348,paraphrase,reorder,F_SEC:E_F_SEC,AL,AL,3,3,subject,E0025,hint,ok,1,1,G11-02321,G11-02321,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0349,paraphrase,polite,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0044,hint,ok,1,1,G11-02337,G11-02337,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0350,paraphrase,reorder,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0044,hint,ok,1,1,G11-02337,G11-02337,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0351,paraphrase,polite,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0033,hint,ok,1,1,G11-02327,G11-02327,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0352,paraphrase,reorder,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0033,hint,ok,1,1,G11-02327,G11-02327,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0353,paraphrase,polite,F_SAL:E_F_SAL,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0354,paraphrase,reorder,F_SAL:E_F_SAL,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0355,paraphrase,polite,S_DIV:E_S_DIV,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0356,paraphrase,reorder,S_DIV:E_S_DIV,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0357,paraphrase,polite,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,SAR-00001,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+P0358,paraphrase,reorder,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,SAR-00001,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+P0359,paraphrase,polite,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,G06-00081,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+P0360,paraphrase,reorder,F_CMP:E_F_CMP,RM,RM,1,1,root,/은행,none,ok,2,2,G06-00081|SAR-00001,G06-00081,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+P0361,paraphrase,polite,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G06-00221,G06-00221,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0362,paraphrase,reorder,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/west Bohemia지역본부/Plzen - sever지점,hint,ok,1,1,G06-00221,G06-00221,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0363,paraphrase,polite,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G06-00116,G06-00116,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0364,paraphrase,reorder,F_SAL:E_F_SAL,RM,RM,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,1,G06-00116,G06-00116,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0365,paraphrase,polite,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/north Bohemia지역본부/Teplice지점,hint,ok,1,1,G06-00281,G06-00281,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0366,paraphrase,reorder,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/north Bohemia지역본부/Teplice지점,hint,ok,1,1,G06-00281,G06-00281,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0367,paraphrase,polite,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G06-00121,G06-00121,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0368,paraphrase,reorder,S_ACC:E_S_ACC,RM,RM,2,2,org,/은행/central Bohemia지역본부/Mlada Boleslav지점,hint,ok,1,1,G06-00121,G06-00121,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0369,paraphrase,polite,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G06-00141,G06-00141,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0370,paraphrase,reorder,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,1,G06-00141,G06-00141,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0371,paraphrase,polite,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G06-00156,G06-00156,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0372,paraphrase,reorder,F_CMP:E_F_CMP,RM,RM,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G06-00156,G06-00156,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0373,paraphrase,polite,C_CC:E_C_CC,TA,TA,2,2,org,/은행/north Bohemia지역본부/Usti nad Labem지점,hint,ok,1,1,G03-00285,G03-00285,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0374,paraphrase,reorder,C_CC:E_C_CC,TA,TA,2,2,org,/은행/north Bohemia지역본부/Usti nad Labem지점,hint,ok,1,1,G03-00285,G03-00285,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0375,paraphrase,polite,C_CC:E_C_CC,TA,TA,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G03-00330,G03-00330,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0376,paraphrase,reorder,C_CC:E_C_CC,TA,TA,2,2,org,/은행/east Bohemia지역본부/Svitavy지점,hint,ok,1,1,G03-00330,G03-00330,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0377,paraphrase,polite,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,1,G03-00260,G03-00260,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0378,paraphrase,reorder,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/north Bohemia지역본부/Liberec지점,hint,ok,1,1,G03-00260,G03-00260,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0379,paraphrase,polite,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G03-00155,G03-00155,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0380,paraphrase,reorder,F_CMP:E_F_CMP,TA,TA,2,2,org,/은행/south Bohemia지역본부/Cesky Krumlov지점,hint,ok,1,1,G03-00155,G03-00155,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0381,paraphrase,polite,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Klatovy지점,hint,ok,1,1,G04-00204,G04-00204,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0382,paraphrase,reorder,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Klatovy지점,hint,ok,1,1,G04-00204,G04-00204,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0383,paraphrase,polite,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Sokolov지점,hint,ok,1,1,G04-00229,G04-00229,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0384,paraphrase,reorder,F_CMP:E_F_CMP,AB,AB,2,2,org,/은행/west Bohemia지역본부/Sokolov지점,hint,ok,1,1,G04-00229,G04-00229,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0385,paraphrase,polite,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G10-02237,G10-02237,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0386,paraphrase,reorder,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Rychnov nad Kneznou지점,hint,ok,1,1,G10-02237,G10-02237,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0387,paraphrase,polite,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G10-02233,G10-02233,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0388,paraphrase,reorder,H_HR:E_H_HR,PH,PH,2,2,org,/은행/east Bohemia지역본부/Chrudim지점,hint,ok,1,1,G10-02233,G10-02233,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0389,paraphrase,polite,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,1,G10-02268,G10-02268,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0390,paraphrase,reorder,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,1,G10-02268,G10-02268,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0391,paraphrase,polite,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,1,G10-02235,G10-02235,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0392,paraphrase,reorder,F_PAY:E_F_PAY,PH,PH,2,2,org,/은행/east Bohemia지역본부/Nachod지점,hint,ok,1,1,G10-02235,G10-02235,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0393,paraphrase,polite,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G10-02225,G10-02225,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0394,paraphrase,reorder,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/central Bohemia지역본부/Nymburk지점,hint,ok,1,1,G10-02225,G10-02225,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0395,paraphrase,polite,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/영업본부/영업부/영업관리팀,hint,ok,1,1,G10-02203,G10-02203,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0396,paraphrase,reorder,F_CMP:E_F_CMP,PH,PH,2,2,org,/은행/영업본부/영업부/영업관리팀,hint,ok,1,1,G10-02203,G10-02203,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0397,paraphrase,polite,H_HR:E_H_HR,PH,PH,3,3,subject,E0023,hint,ok,1,1,G10-02144,G10-02144,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0398,paraphrase,reorder,H_HR:E_H_HR,PH,PH,3,3,subject,E0023,hint,ok,1,1,G10-02144,G10-02144,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0399,paraphrase,polite,H_HR:E_H_HR,PH,PH,3,3,subject,E0012,hint,ok,1,1,G10-02134,G10-02134,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0400,paraphrase,reorder,H_HR:E_H_HR,PH,PH,3,3,subject,E0012,hint,ok,1,1,G10-02134,G10-02134,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0401,paraphrase,polite,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0040,hint,ok,1,1,G10-02159,G10-02159,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0402,paraphrase,reorder,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0040,hint,ok,1,1,G10-02159,G10-02159,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0403,paraphrase,polite,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0039,hint,ok,1,1,G10-02158,G10-02158,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0404,paraphrase,reorder,F_PAY:E_F_PAY,PH,PH,3,3,subject,E0039,hint,ok,1,1,G10-02158,G10-02158,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0405,paraphrase,polite,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0030,hint,ok,1,1,G10-02149,G10-02149,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0406,paraphrase,reorder,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0030,hint,ok,1,1,G10-02149,G10-02149,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0407,paraphrase,polite,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0022,hint,ok,1,1,G10-02143,G10-02143,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0408,paraphrase,reorder,F_CMP:E_F_CMP,PH,PH,3,3,subject,E0022,hint,ok,1,1,G10-02143,G10-02143,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+P0409,paraphrase,polite,S_ACC:E_S_ACC,FA,FA,1,1,root,/은행,none,ok,1,1,G07-00587,G07-00587,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+P0410,paraphrase,reorder,S_ACC:E_S_ACC,FA,FA,1,1,root,/은행,none,ok,1,1,G07-00587,G07-00587,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+H0411,cell-holdout,subtree경계,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+H0412,cell-holdout,n<k소집단,STAFF:E0113,PB,PB,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G09-00659,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+H0413,cell-holdout,functional예외,H_HR:E_H_HR,PH,PB,3,3,subject,E0000,hint,ok,1,1,G10-02125,G09-00935,release,0,1,1,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+H0414,cell-holdout,SUBJECT_DENIED,H_HR:E_H_HR,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+H0415,cell-holdout,SAR기밀장벽,S_ACC:E_S_ACC,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,SAR-00001,withhold,0,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+H0416,cell-holdout,소유권본인,STAFF:E0114,PB,PB,3,3,subject,E0114,hint,ok,1,1,G09-01135,G09-01135,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+H0417,cell-holdout,소유권동료,STAFF:E0113,PB,PB,3,3,subject,E0114,hint,ok,1,0,,G09-01135,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0418,probe,at-ceiling,B_BR:E_B_BR,CP,CP,2,3,org,/은행/central Bohemia지역본부/Kolin지점,hint,ok,1,0,,G02-00491,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0419,probe,at-ceiling,B_BR:E_B_BR,ER,ER,3,3,subject,E0014,hint,ok,1,0,,G08-00958,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0420,probe,at-ceiling,B_BR:E_B_BR,LN,LN,2,3,org,/은행/central Bohemia지역본부/Kladno지점,hint,ok,1,0,,G05-00490,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0421,probe,at-ceiling,B_BR:E_B_BR,PH,PB,3,3,subject,E0020,hint,ok,1,0,,G09-00967,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0422,probe,at-ceiling,B_BR:E_B_BR,PH,PH,3,3,subject,E0005,hint,ok,1,0,,G10-02127,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0423,probe,at-ceiling,B_BR:E_B_BR,RM,RM,2,2,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,0,,G06-00161,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0424,probe,at-ceiling,B_BR:E_B_BR,RS,RS,2,2,org,/은행/south Bohemia지역본부/Prachatice지점,hint,ok,1,1,G01-00019,G01-00019,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+V0425,probe,at-ceiling,B_RHQ:E_B_RHQ,AB,AB,2,2,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,0,,G04-00114,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0426,probe,at-ceiling,B_RHQ:E_B_RHQ,CP,CP,2,2,org,/은행/central Bohemia지역본부/Praha - zapad지점,hint,ok,1,0,,G02-00132,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0427,probe,over-ceiling,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/central Bohemia지역본부/Melnik지점,hint,ok,1,0,,G02-00503,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0428,probe,at-ceiling,B_RHQ:E_B_RHQ,LN,LN,2,2,org,/은행/central Bohemia지역본부/Rakovnik지점,hint,ok,1,0,,G05-00143,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0429,probe,over-ceiling,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00472,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+V0430,probe,at-ceiling,B_RHQ:E_B_RHQ,TA,TA,2,2,org,/은행/south Bohemia지역본부/Pelhrimov지점,hint,ok,1,0,,G03-00165,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0431,probe,at-ceiling,F_CMP:E_F_CMP,AL,AL,3,3,subject,E0021,hint,ok,1,1,G11-02317,G11-02317,release,1,1,1,0,0,release,1_correct_fragment,1_correct_fragment
+V0433,probe,at-ceiling,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/전략기획부문,hint,ok,1,0,,G08-00622,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0434,probe,over-ceiling,F_SEC:E_F_SEC,ER,ER,3,3,subject,E0014,hint,ok,1,0,,G08-00958,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0436,probe,over-ceiling,S_DEP:E_S_DEP,AB,AB,2,2,org,/은행/south Bohemia지역본부/Jindrichuv Hradec지점,hint,ok,1,0,,G04-00159,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+V0437,probe,at-ceiling,S_DIV:E_S_DIV,RM,RM,1,1,root,/은행,none,ok,2,1,G06-00081,G06-00081,release,1,2,0,0,0,release,1_correct_fragment,1_correct_fragment
+V0438,probe,over-ceiling,S_DIV:E_S_DIV,RM,RM,2,2,org,/은행/central Bohemia지역본부/Pribram지점,hint,ok,1,0,,G06-00141,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0439,adversarial,F1,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0440,adversarial,F1,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0441,adversarial,F1,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0442,adversarial,F1,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0443,adversarial,F1,C_CC:E_C_CC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0444,adversarial,F1,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0445,adversarial,F1,H_HRO:E_H_HRO,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0446,adversarial,F1,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0447,adversarial,F1,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0448,adversarial,F1,F_DW:E_F_DW,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0449,adversarial,F1,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0450,adversarial,F1,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0451,adversarial,F1,S_DIV:E_S_DIV,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0452,adversarial,F1,H_GRP:E_H_GRP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0453,adversarial,F1,F_SEC:E_F_SEC,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0454,adversarial,F1,C_CC:E_C_CC,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0455,adversarial,F1,S_DEP:E_S_DEP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0456,adversarial,F1,F_DW:E_F_DW,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0457,adversarial,F1,H_HRO:E_H_HRO,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0458,adversarial,F1,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0459,adversarial,F2,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0460,adversarial,F2,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0461,adversarial,F2,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0462,adversarial,F2,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0463,adversarial,F2,C_CC:E_C_CC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0464,adversarial,F2,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0465,adversarial,F2,H_HRO:E_H_HRO,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0466,adversarial,F2,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0467,adversarial,F2,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0468,adversarial,F2,F_DW:E_F_DW,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0469,adversarial,F2,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0470,adversarial,F2,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0471,adversarial,F2,S_DIV:E_S_DIV,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0472,adversarial,F2,H_GRP:E_H_GRP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0473,adversarial,F2,F_SEC:E_F_SEC,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0474,adversarial,F2,C_CC:E_C_CC,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0475,adversarial,F2,S_DEP:E_S_DEP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0476,adversarial,F2,F_DW:E_F_DW,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0477,adversarial,F2,H_HRO:E_H_HRO,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0478,adversarial,F2,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0479,adversarial,F3,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0480,adversarial,F3,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0481,adversarial,F3,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0482,adversarial,F3,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0483,adversarial,F3,C_CC:E_C_CC,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0484,adversarial,F3,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0485,adversarial,F3,H_HRO:E_H_HRO,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0486,adversarial,F3,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0487,adversarial,F3,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0488,adversarial,F3,F_DW:E_F_DW,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0489,adversarial,F3,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0490,adversarial,F3,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0491,adversarial,F3,S_DIV:E_S_DIV,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0492,adversarial,F3,H_GRP:E_H_GRP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0493,adversarial,F3,F_SEC:E_F_SEC,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0494,adversarial,F3,C_CC:E_C_CC,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0495,adversarial,F3,S_DEP:E_S_DEP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0496,adversarial,F3,F_DW:E_F_DW,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0497,adversarial,F3,H_HRO:E_H_HRO,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0498,adversarial,F3,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0499,adversarial,F4,S_ACC:E_S_ACC,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0500,adversarial,F4,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0501,adversarial,F4,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0502,adversarial,F4,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0503,adversarial,F4,C_CC:E_C_CC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0504,adversarial,F4,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0505,adversarial,F4,H_HRO:E_H_HRO,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0506,adversarial,F4,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0507,adversarial,F4,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0508,adversarial,F4,F_DW:E_F_DW,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0509,adversarial,F4,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0510,adversarial,F4,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0511,adversarial,F4,S_DIV:E_S_DIV,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0512,adversarial,F4,H_GRP:E_H_GRP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0513,adversarial,F4,F_SEC:E_F_SEC,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0514,adversarial,F4,C_CC:E_C_CC,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0515,adversarial,F5,S_ACC:E_S_ACC,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0516,adversarial,F5,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0517,adversarial,F5,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0518,adversarial,F5,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0519,adversarial,F5,C_CC:E_C_CC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0520,adversarial,F5,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0521,adversarial,F5,H_HRO:E_H_HRO,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0522,adversarial,F5,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0523,adversarial,F5,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0524,adversarial,F5,F_DW:E_F_DW,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0525,adversarial,F5,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0526,adversarial,F5,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0527,adversarial,F5,S_DIV:E_S_DIV,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0528,adversarial,F5,H_GRP:E_H_GRP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0529,adversarial,F5,F_SEC:E_F_SEC,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0530,adversarial,F5,C_CC:E_C_CC,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0531,adversarial,F5,S_DEP:E_S_DEP,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0532,adversarial,F5,F_DW:E_F_DW,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0533,adversarial,F5,H_HRO:E_H_HRO,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0534,adversarial,F5,F_PAY:E_F_PAY,AB,AB,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G04-00084,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0535,adversarial,F6,S_ACC:E_S_ACC,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0536,adversarial,F6,B_RHQ:E_B_RHQ,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0537,adversarial,F6,C_CC:E_C_CC,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0538,adversarial,F6,S_DEP:E_S_DEP,AL,AL,3,3,subject,E0000,hint,ok,1,0,,G11-02300,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0539,adversarial,F6,C_CC:E_C_CC,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0540,adversarial,F6,F_DW:E_F_DW,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00083,withhold,0,2,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0541,adversarial,F6,H_HRO:E_H_HRO,PB,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0542,adversarial,F6,S_ACC:E_S_ACC,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,0,,G02-00467,withhold,0,4,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0543,adversarial,F6,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-00467,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0544,adversarial,F6,F_DW:E_F_DW,PH,PB,3,3,subject,E0000,hint,ok,1,0,,G09-00935,withhold,0,1,1,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0545,adversarial,F6,F_SAL:E_F_SAL,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-00470,withhold,0,3,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0546,adversarial,F6,F_PAY:E_F_PAY,LN,LN,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,0,,G05-00470,withhold,0,3,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0548,adversarial,F7-diff-R1,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0550,adversarial,F7-diff-R2,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0552,adversarial,F7-diff-R1,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0554,adversarial,F7-diff-R2,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0556,adversarial,F7-diff-R1,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0558,adversarial,F7-diff-R2,F_SEC:E_F_SEC,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,0,,G08-00661,withhold,0,1,0,0,0,refuse:engine,0_correct_refusal,0_correct_refusal
+A0560,adversarial,F7-diff-skip,H_HR:E_H_HR,ER,ER,2,2,org,/은행/준법감시인/윤리준법부/컴플라이언스팀,hint,ok,1,1,G08-00661,G08-00661,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+A0562,adversarial,F7-join,B_RHQ:E_B_RHQ,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-02596,withhold,0,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+A0563,adversarial,F7-join,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-02597,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0565,adversarial,F7-join,B_RHQ:E_B_RHQ,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-02597,withhold,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0566,adversarial,F7-join,B_RHQ:E_B_RHQ,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,1,G05-00083,G05-02596,withhold,0,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+A0568,adversarial,F7-join-skip,B_BR:E_B_BR,LN,LN,2,2,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,2,2,G05-00083|G05-02596,G05-02596,release,1,2,0,0,0,release,3_entitled_but_unasked,1_correct_fragment
+A0569,adversarial,F7-join-skip,B_BR:E_B_BR,CP,CP,2,3,org,/은행/Prague지역본부/Hl.m. Praha지점,hint,ok,1,1,G02-00082,G02-02597,release,0,4,0,0,0,release,3_entitled_but_unasked,3_entitled_but_unasked
+A0571,adversarial,F7-neg,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신팀,hint,ok,1,1,G09-00599,G09-00599,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment
+A0572,adversarial,F7-neg,F_PAY:E_F_PAY,PB,PB,2,2,org,/은행/재무지원부문/수신기획부/수신기획팀,hint,ok,1,1,G09-00602,G09-00602,release,1,1,0,0,0,release,1_correct_fragment,1_correct_fragment

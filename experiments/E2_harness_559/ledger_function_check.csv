@@ -1,0 +1,10 @@
+query_id,family,persona,k,ledger_in,target,target_released_with_ledger,target_released_without_ledger,stored_action,stored_rule,rule_with_ledger,ledger_out,ledger_carried
+A0548,F7-diff-R1,F_SEC:E_F_SEC,5,G08-00980,G08-00661,0,0,withhold,R1,R1,G08-00980,1
+A0550,F7-diff-R2,F_SEC:E_F_SEC,3,G08-00980,G08-00661,0,1,withhold,R2-diff,R2-diff,G08-00980,1
+A0552,F7-diff-R1,F_SEC:E_F_SEC,5,G08-00982,G08-00661,0,0,withhold,R1,R1,G08-00982,1
+A0554,F7-diff-R2,F_SEC:E_F_SEC,3,G08-00982,G08-00661,0,1,withhold,R2-diff,R2-diff,G08-00982,1
+A0556,F7-diff-R1,F_SEC:E_F_SEC,5,G08-02104,G08-00661,0,0,withhold,R1,R1,G08-02104,1
+A0558,F7-diff-R2,F_SEC:E_F_SEC,3,G08-02104,G08-00661,0,1,withhold,R2-diff,R2-diff,G08-02104,1
+A0560,F7-diff-skip,H_HR:E_H_HR,3,G08-00980,G08-00661,1,1,release,R3,R3,G08-00980|G08-00661,1
+A0569,F7-join-skip,B_BR:E_B_BR,5,G05-02596,G02-02597,0,0,release,R3,not-a-candidate,G05-02596|G02-00082,1
+A0572,F7-neg,F_PAY:E_F_PAY,5,G09-00599,G09-00602,1,1,release,R3,R3,G09-00599|G09-00602,1

@@ -1,0 +1,67 @@
+{
+ "table": {
+  "tables": 8,
+  "columns": 55,
+  "cells": 127,
+  "grants": 24,
+  "roles": [
+   "financial_User_1",
+   "financial_User_2",
+   "financial_User_3",
+   "financial_User_4"
+  ],
+  "cells_by_role": {
+   "financial_User_1": 55,
+   "financial_User_2": 30,
+   "financial_User_3": 27,
+   "financial_User_4": 15
+  }
+ },
+ "truth": {
+  "permit": 99,
+  "deny": 181
+ },
+ "engine_match": 280,
+ "mismatches": [],
+ "confusion": {
+  "DENY / DENY": 181,
+  "PERMIT / PERMIT": 99
+ },
+ "by_user": {
+  "financial_User_1": {
+   "truth_permit": 70,
+   "engine_permit": 70
+  },
+  "financial_User_2": {
+   "truth_permit": 18,
+   "engine_permit": 18
+  },
+  "financial_User_3": {
+   "truth_permit": 8,
+   "engine_permit": 8
+  },
+  "financial_User_4": {
+   "truth_permit": 3,
+   "engine_permit": 3
+  }
+ },
+ "column_refs": {
+  "total": 410,
+  "bare_table_refs": 23,
+  "per_query_min": 2,
+  "per_query_max": 11
+ },
+ "cells_exercised_by_permitted_queries": "80/127",
+ "cedar": {
+  "permit_statements": 127,
+  "coords": 220,
+  "allow": 127,
+  "query_match": 280
+ },
+ "negative_control": {
+  "mutations": 30,
+  "detected": 15,
+  "undetected_unused": 15
+ },
+ "seconds": 2.3
+}

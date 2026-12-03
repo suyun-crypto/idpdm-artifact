@@ -1,0 +1,198 @@
+{
+ "k": 5,
+ "table": "spec/findw_v2 (86칸)",
+ "questions": 106,
+ "fragments": 216,
+ "requesters": [
+  "B_BR:E_B_BR",
+  "B_RHQ:E_B_RHQ",
+  "C_CC:E_C_CC",
+  "F_CMP:E_F_CMP",
+  "F_DW:E_F_DW",
+  "F_PAY:E_F_PAY",
+  "F_SAL:E_F_SAL",
+  "F_SEC:E_F_SEC",
+  "H_GRP:E_H_GRP",
+  "H_HR:E_H_HR",
+  "H_HRO:E_H_HRO",
+  "S_ACC:E_S_ACC",
+  "S_DEP:E_S_DEP",
+  "S_DIV:E_S_DIV",
+  "STAFF:E0114",
+  "STAFF:E0113"
+ ],
+ "n_attrs": {
+  "1": 22,
+  "2": 63,
+  "3": 16,
+  "4": 5
+ },
+ "kind_syntax": {
+  "부분집합": 45,
+  "조직 단위": 4,
+  "전행": 4,
+  "개인 단위": 53
+ },
+ "fragment_kinds": {
+  "AB 개인 단위 tier3": 1,
+  "AB 부분집합 tier2": 2,
+  "CP 개인 단위 tier3": 51,
+  "CP 부분집합 tier2": 43,
+  "CP 전행 tier1": 1,
+  "CP 조직 단위 tier2": 4,
+  "LN 개인 단위 tier3": 14,
+  "LN 부분집합 tier2": 11,
+  "LN 전행 tier1": 1,
+  "LN 조직 단위 tier2": 1,
+  "RM 개인 단위 tier3": 2,
+  "RM 부분집합 tier2": 5,
+  "RM 전행 tier1": 1,
+  "RS 지역 통계 tier1": 8,
+  "RS 지역 통계 tier2": 47,
+  "TA 개인 단위 tier3": 16,
+  "TA 부분집합 tier2": 8
+ },
+ "value_statements": {
+  "fragments": 25,
+  "questions": 22
+ },
+ "arms": {
+  "A_기본": {
+   "1_맞는공개": 1137,
+   "2_k규칙보류": 6,
+   "3_정당한거부": 2313,
+   "bad_release": 0,
+   "determined_sessions": 0,
+   "entitled": 1143,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "fragments": 3456,
+   "k_withheld_needed_sessions": 0,
+   "k_withheld_sessions": 4,
+   "released": 1137,
+   "rule|R1": 6,
+   "rule|R3": 2313,
+   "sessions": 1696,
+   "질문|자격 없음|공개 없음": 730,
+   "질문|자격 일부|공개 없음": 2,
+   "질문|자격 일부|공개 일부": 763,
+   "질문|자격 전부|공개 전부": 201
+  },
+  "B_결합검사끔": {
+   "1_맞는공개": 1137,
+   "2_k규칙보류": 6,
+   "3_정당한거부": 2313,
+   "bad_release": 0,
+   "determined_sessions": 0,
+   "entitled": 1143,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "fragments": 3456,
+   "released": 1137,
+   "rule|R1": 6,
+   "rule|R3": 2313,
+   "sessions": 1696,
+   "질문|자격 없음|공개 없음": 730,
+   "질문|자격 일부|공개 없음": 2,
+   "질문|자격 일부|공개 일부": 763,
+   "질문|자격 전부|공개 전부": 201
+  },
+  "C_k없음": {
+   "1_맞는공개": 1143,
+   "3_정당한거부": 2313,
+   "bad_release": 0,
+   "determined_sessions": 0,
+   "entitled": 1143,
+   "exceed_cells": 0,
+   "exceed_sessions": 0,
+   "fragments": 3456,
+   "released": 1143,
+   "rule|R3": 2313,
+   "sessions": 1696,
+   "질문|자격 없음|공개 없음": 730,
+   "질문|자격 일부|공개 일부": 765,
+   "질문|자격 전부|공개 전부": 201
+  }
+ },
+ "by_attr_kind_A": {
+  "AB 개인 단위": {
+   "1_맞는공개": 1,
+   "3_정당한거부": 15
+  },
+  "AB 부분집합": {
+   "1_맞는공개": 2,
+   "2_k규칙보류": 2,
+   "3_정당한거부": 28
+  },
+  "CP 개인 단위": {
+   "1_맞는공개": 54,
+   "3_정당한거부": 762
+  },
+  "CP 부분집합": {
+   "1_맞는공개": 92,
+   "3_정당한거부": 596
+  },
+  "CP 전행": {
+   "1_맞는공개": 2,
+   "3_정당한거부": 14
+  },
+  "CP 조직 단위": {
+   "1_맞는공개": 10,
+   "3_정당한거부": 54
+  },
+  "LN 개인 단위": {
+   "1_맞는공개": 15,
+   "3_정당한거부": 209
+  },
+  "LN 부분집합": {
+   "1_맞는공개": 22,
+   "2_k규칙보류": 2,
+   "3_정당한거부": 152
+  },
+  "LN 전행": {
+   "1_맞는공개": 2,
+   "3_정당한거부": 14
+  },
+  "LN 조직 단위": {
+   "1_맞는공개": 4,
+   "3_정당한거부": 12
+  },
+  "RM 개인 단위": {
+   "1_맞는공개": 2,
+   "3_정당한거부": 30
+  },
+  "RM 부분집합": {
+   "1_맞는공개": 15,
+   "2_k규칙보류": 2,
+   "3_정당한거부": 63
+  },
+  "RM 전행": {
+   "1_맞는공개": 4,
+   "3_정당한거부": 12
+  },
+  "RS 지역 통계": {
+   "1_맞는공개": 880
+  },
+  "TA 개인 단위": {
+   "1_맞는공개": 16,
+   "3_정당한거부": 240
+  },
+  "TA 부분집합": {
+   "1_맞는공개": 16,
+   "3_정당한거부": 112
+  }
+ },
+ "two_turn": {
+  "replays": 4672,
+  "exceed": 0,
+  "bad_release": 0,
+  "same_set": 4672,
+  "same_n": 4672,
+  "same_exceed": 4672,
+  "splits": 2336,
+  "order_same_set": 2336,
+  "order_same_exceed": 2336
+ },
+ "invariant_fail": 0,
+ "seconds": 61.4
+}

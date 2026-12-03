@@ -1,0 +1,44 @@
+{
+ "seed": 20261117,
+ "queries": 300,
+ "distinct_texts": 264,
+ "by_type": {
+  "T1": 60,
+  "T3": 60,
+  "T4": 60,
+  "T2": 60,
+  "T5": 30,
+  "T6": 30
+ },
+ "by_requester": {
+  "ADVISOR@D1": 20,
+  "ADVISOR@D3": 20,
+  "COMPLIANCE@D1": 20,
+  "DEAN@D1": 20,
+  "DEPT_CHAIR@D1": 20,
+  "DISAB_OFF@D1": 20,
+  "FINAID_OFF@D1": 20,
+  "HEALTH_OFF@D1": 20,
+  "INSTRUCTOR@D1": 20,
+  "IR@D1": 20,
+  "OTHER_INST@D1": 20,
+  "REGISTRAR@D1": 20,
+  "STUDENT:S0001": 20,
+  "STUDENT:S0062": 20,
+  "STUDENT:S0315": 20
+ },
+ "no_gold_fragment": 30,
+ "t6_attrs": {
+  "CONTACT": 4,
+  "PHOTO": 4,
+  "TRANSCRIPT": 4,
+  "FINAID": 3,
+  "DISCIP": 3,
+  "DISAB": 3,
+  "HEALTH": 3,
+  "RECOM": 3,
+  "AUDIT": 3
+ },
+ "section_targets_with_optout": 86,
+ "sha256": "5fe7b28550ba18aacf5552d6ec1d152693f7beca940cd1a1ae45374b28728f5d"
+}

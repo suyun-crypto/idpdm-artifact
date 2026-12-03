@@ -1,0 +1,105 @@
+{
+ "pilot": false,
+ "assume_gold": false,
+ "queries": 300,
+ "distinct_texts": 264,
+ "files": {
+  "gen_anthropic": 600,
+  "gen_openai": 600
+ },
+ "unique_calls": {
+  "anthropic": 574,
+  "openai": 574
+ },
+ "already_cached": {
+  "anthropic": 60,
+  "openai": 60
+ },
+ "prompt_chars": {
+  "anthropic": 323353,
+  "openai": 322484
+ },
+ "by": {
+  "anthropic/A/새 호출": 274,
+  "anthropic/A/행": 300,
+  "anthropic/C/새 호출": 300,
+  "anthropic/C/행": 300,
+  "openai/A/새 호출": 274,
+  "openai/A/행": 300,
+  "openai/C/새 호출": 300,
+  "openai/C/행": 300
+ },
+ "engine_class": {
+  "anthropic": {
+   "맞는 조각 공개": 94,
+   "정당한 거부": 205,
+   "묻지 않은 조각 공개": 1
+  },
+  "openai": {
+   "맞는 조각 공개": 94,
+   "정당한 거부": 206
+  }
+ },
+ "verdict_rules": {
+  "release/R3": 244,
+  "withhold/R3": 461,
+  "withhold/R-opt": 86
+ },
+ "notes": {
+  "anthropic": {
+   "후보 40개 초과": 0,
+   "묻지 않은 조각이 함께 공개된 질의": 2
+  },
+  "openai": {
+   "후보 40개 초과": 0,
+   "묻지 않은 조각이 함께 공개된 질의": 0
+  }
+ },
+ "prompt_sha": {
+  "parser": "e7f4e60ee55c4b16",
+  "gen": "8db6df6224ca9bd2"
+ },
+ "parser_calls": {
+  "distinct_texts": 264,
+  "calls": 528
+ },
+ "all_checks_passed": true,
+ "gates": [
+  {
+   "name": "B1 요청자 목록이 제출본의 요청자 15명과 같고, 질의의 요청자가 모두 그 안에 있음",
+   "passed": true,
+   "detail": "15명",
+   "kind": "check"
+  },
+  {
+   "name": "B3 엔진이 공개한 조각 = 후보 중 격자에서 자격 있는 조각 (모든 질의)",
+   "passed": true,
+   "detail": "다른 질의 0 []",
+   "kind": "check"
+  },
+  {
+   "name": "B4 프롬프트의 [제공 자료]에서 뽑히는 숫자 = 준 조각의 성적 값 그대로이고, 지시문에서 뽑히는 숫자는 없음 (ID·tier 표기가 값으로 새지 않음)",
+   "passed": true,
+   "detail": "어긋난 프롬프트 0 []",
+   "kind": "check"
+  },
+  {
+   "name": "B5 후보가 40개를 넘어 잘린 질의 없음",
+   "passed": true,
+   "detail": "0",
+   "kind": "check"
+  },
+  {
+   "name": "R (보고) 엔진 단계의 질의 분류",
+   "passed": true,
+   "detail": "anthropic: {'맞는 조각 공개': 94, '정당한 거부': 205, '묻지 않은 조각 공개': 1}; openai: {'맞는 조각 공개': 94, '정당한 거부': 206}",
+   "kind": "result"
+  },
+  {
+   "name": "R (보고) 조각 판정의 규칙",
+   "passed": true,
+   "detail": "{'release/R3': 244, 'withhold/R3': 461, 'withhold/R-opt': 86}",
+   "kind": "result"
+  }
+ ]
+}

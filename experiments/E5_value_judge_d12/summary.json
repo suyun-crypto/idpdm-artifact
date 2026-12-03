@@ -1,0 +1,85 @@
+{
+ "note": "q_leak·s_leak 로 시작하는 항목과 파일 이름의 leaks 는 '확정된 칸이 있는 것'을 뜻한다. 상한 초과는 exceed 항목이다.",
+ "exceed": {
+  "q_exceed_queries": 0,
+  "q_exceed_cells": 0,
+  "s_exceed_pairs": 0,
+  "s_exceed_cells": 0
+ },
+ "totals": {
+  "tables": 39,
+  "harness_released": 7401,
+  "queries_with_release": 7175,
+  "q_leak_queries": 170,
+  "q_leaked_cells": 1087,
+  "tables_with_q_leak": 26,
+  "frag_released": 212772,
+  "s_leak_pairs": 4617,
+  "s_leaked_cells": 15863,
+  "tables_with_s_leak": 38
+ },
+ "q_mechanism": {
+  "homogeneous": 170
+ },
+ "s_mechanism": {
+  "homogeneous": 1892,
+  "single": 2725
+ },
+ "q_leak_by": {
+  "B_BR|RM|t2": 3,
+  "F_PAY|RM|t2": 3,
+  "F_SAL|RM|t2": 108,
+  "H_HR|RM|t2": 2,
+  "S_ACC|RM|t2": 54
+ },
+ "s_leak_by": {
+  "AL|t2": 421,
+  "FA|t2": 1629,
+  "LN|t2": 27,
+  "PB|t2": 630,
+  "RM|t2": 1910
+ },
+ "s_leak_attr_to_col": {
+  "AL→logon": 421,
+  "FA→salary_jan": 1629,
+  "LN→amount": 27,
+  "PB→salary_jan": 630,
+  "RM→bad": 1910
+ },
+ "q_small_unknown_groups": {},
+ "s_small_unknown_groups": {
+  "2": 92,
+  "3": 281,
+  "4": 225
+ },
+ "by_kind": {
+  "author": {
+   "tables": 1,
+   "harness_released": 325,
+   "q_leak_queries": 9,
+   "frag_released": 7956,
+   "s_leak_pairs": 72
+  },
+  "random": {
+   "tables": 21,
+   "harness_released": 2039,
+   "q_leak_queries": 37,
+   "frag_released": 76279,
+   "s_leak_pairs": 2814
+  },
+  "perturb": {
+   "tables": 15,
+   "harness_released": 4729,
+   "q_leak_queries": 123,
+   "frag_released": 119469,
+   "s_leak_pairs": 1306
+  },
+  "linear": {
+   "tables": 2,
+   "harness_released": 308,
+   "q_leak_queries": 1,
+   "frag_released": 9068,
+   "s_leak_pairs": 425
+  }
+ }
+}

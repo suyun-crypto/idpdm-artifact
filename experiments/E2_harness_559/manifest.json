@@ -1,0 +1,40 @@
+{
+ "experiment": "E2_harness_559",
+ "run_at": "2026-11-19T09:19:06.543509+00:00",
+ "seed": null,
+ "model": {
+  "parser": "gpt-4.1-2025-04-14",
+  "prompt_hash": "0203837a48f29e21",
+  "source": "저장된 파서 출력(parser_out_legacy.jsonl), 이번 실행에서 호출 0",
+  "temperature": 0
+ },
+ "k": 5,
+ "inputs": {
+  "data/queries/template/query_set_v2.csv": "eb2d628722503d0efd72bf704ef42bc7aab8abd052e6ada26461865827284838",
+  "data/queries/template/parser_out_legacy.jsonl": "fea6ddc0e548fc92ba4d0f76fb9db6237e157f06b2d655ddd056d2df1d797828",
+  "spec/parser/constitution_v2.txt": "4d4d016811d0dcf4a5ab00158f8d5ab2d3e0ead16e22641060949a19177e2c25",
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "oracle/grid/findw_grid.csv": "835ddb232d140830583ac1c9d43f16ebbcfb3a53365aecceb9d96a92e25f700b",
+  "spec/findw/policy_cell.csv": "2e35b26904f52e92f4a8a4ac3b8c0ed95601692efeea68409731092b27877506",
+  "spec/findw/policy_rules.json": "1a27050f0423c8e84e6c1f2f8478f5a927ffed051e437138356c7ca6ea9ceb92",
+  "spec/findw/policy_attr.csv": "332f8415678ed831595acb454fc1dc5018f309313f91c9f46b62c9bddafdef62",
+  "spec/findw/policy_clearance.csv": "466b0afab6abf38684222d1d84288985694052ef0835f56556022ed46bc48dd2"
+ },
+ "fragset_hash": "f8e3611da9d8e1d8",
+ "code": {
+  "engine/decide/core.py": "890943bca23fb29dac2e7cca5e74cfa740769dd37516fa8d5db06e6791195b09",
+  "engine/decide/policy.py": "9599b887d5c4a1041452f2480d5e19c1724ae9f5d2f275ae94a3e74944c24c1b",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "8c485e493690a127021fc211209f50ca6def1739b4d2237502dea06e4ba9469f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "432bbdd3dad63e37eccea3ec71622976bf729a0e9e24ce21f263d5ac29720cd8",
+  "engine/setlevel/rules.py": "c0c14a73d0ceb7276717d33dcfae9005050d4afb78830db42b1bf9783d401ef2",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "f62b8da97eb13a4d73a0e5ac07e75f2d945ea19abb9f6225608e94a81ceb9a68",
+  "oracle/grid_oracle.py": "0b816b9441fbee621b41cb62d14cedcb651cbe7e70173145c348cba2759dfd05"
+ },
+ "versions": {
+  "python": "3.12.16",
+  "duckdb": "1.1.3"
+ }
+}

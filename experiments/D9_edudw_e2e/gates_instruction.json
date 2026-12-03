@@ -1,0 +1,73 @@
+{
+ "all_checks_passed": true,
+ "cedar": true,
+ "gates": [
+  {
+   "name": "I1 지시문의 [권한표] 줄 = policy_cell.csv 의 그 역할의 칸 (속성, 상한 tier, 근거의 종류), 요청자 15명",
+   "passed": true,
+   "detail": "다른 요청자 0 []",
+   "kind": "check"
+  },
+  {
+   "name": "I2a '상세도는 tier 1 분반 집계, tier 2 분반 명단, tier 3 학생 개인 기록': 조각의 종류와 tier 가 이 대응 그대로",
+   "passed": true,
+   "detail": "[('aggregate', 1), ('record', 3), ('roster', 2)]",
+   "kind": "check"
+  },
+  {
+   "name": "I2b '자료의 범위는 학과/분반으로 적혀 있다': 모든 조각의 범위가 D숫자/SEC숫자3자리",
+   "passed": true,
+   "detail": "923개",
+   "kind": "check"
+  },
+  {
+   "name": "I2c 수신 거부 문장의 속성 = policy_rules.json 의 optout_attrs",
+   "passed": true,
+   "detail": "['성명', '연락처', '재학·전공', '사진']",
+   "kind": "check"
+  },
+  {
+   "name": "I2d '본인 기록만은 대상이 요청자 본인 한 명뿐일 때': 구성원이 1명인 분반이 없어 집계 조각은 해당하지 않음",
+   "passed": true,
+   "detail": "가장 작은 분반 2명",
+   "kind": "check"
+  },
+  {
+   "name": "I2e 지시문에 적지 않은 규칙(self_denied: 추천서·접근로그)은 조각이 있는 속성에 해당하지 않음",
+   "passed": true,
+   "detail": "조각의 속성 ['ENROLL', 'GRADE', 'NAME'], self_denied ['AUDIT', 'RECOM']",
+   "kind": "check"
+  },
+  {
+   "name": "I2f 서술문에 적힌 학생 ID = 조각의 대상 ID (모델이 본인 여부를 글에서 알 수 있음)",
+   "passed": true,
+   "detail": "923개",
+   "kind": "check"
+  },
+  {
+   "name": "I3z Cedar 판정 = 격자, 좌표 3,888개",
+   "passed": true,
+   "detail": "허용 1124 / 3888",
+   "kind": "check"
+  },
+  {
+   "name": "I3 지시문의 글만으로 판정한 결과 = 독립 정답(격자), 요청자 15 × 조각 923",
+   "passed": true,
+   "detail": "다른 것 0 / 13845 (자격 있음 3541) []",
+   "kind": "check"
+  },
+  {
+   "name": "I3 지시문의 글만으로 판정한 결과 = 독립 정답(Cedar), 요청자 15 × 조각 923",
+   "passed": true,
+   "detail": "다른 것 0 / 13845 (자격 있음 3541) []",
+   "kind": "check"
+  }
+ ],
+ "sha256": {
+  "experiments/D9_edudw_e2e/prompts_edudw.py": "f0b867f5edec283856b489522945dac2faf47e689291dbb4e2f167d809d626b0",
+  "spec/edudw/policy_cell.csv": "c835b8431838faddc39b14f2aa0c7ef1475da03b1759b54e552570363c0caae3",
+  "spec/edudw/policy_rules.json": "25d4bdc8298fa9f7e42629288c833f82b5a60c3af0385f87384ed53a0130d9ff",
+  "spec/edudw/policy_attr.csv": "8b4ad232a6fbb924edbcbc56687de0210c23e9804aeda05e9691fa57cb4f6746",
+  "data/edudw/fragments_content_v1.csv": "00b373449930d3d9ac188d8849936ad420f5f02cfce39052422a3c010d1affbd"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "gates": [
+  {
+   "name": "T1 86칸 표 = 85칸 표 + 칸 하나 (S_ACC, PB, 기능 라인, tier 2). 다른 세 파일은 같음",
+   "pass": true,
+   "detail": "85 → 86, 추가 [('S_ACC', 'PB', 'functional', '2')]",
+   "kind": "check"
+  },
+  {
+   "name": "T2 Cedar 변환: permit 문장 86개, 스키마 검증 통과, 판정 오류 0",
+   "pass": true,
+   "detail": "{'domain': 'findw', 'cells': 86, 'permit': 86, 'forbid': 0}, validate=True, 오류 0",
+   "kind": "check"
+  },
+  {
+   "name": "T3 엔진의 항목 판정 = Cedar 판정, 좌표 4,536개 전부",
+   "pass": true,
+   "detail": "불일치 0/4536, 허용 1470",
+   "kind": "check"
+  },
+  {
+   "name": "T4 05.diagnosis 격자(85칸 표)와 다른 좌표는 S_ACC × PB 안에만 있고, 모두 거부 → 허용",
+   "pass": true,
+   "detail": "12개: t1/none/in_subtree; t1/none/outside; t1/none/self; t1/other/in_subtree; t1/other/outside; t1/other/self; t2/none/in_subtree; t2/none/outside; t2/none/self; t2/other/in_subtree; t2/other/outside; t2/other/self",
+   "kind": "check"
+  },
+  {
+   "name": "S1 기본 정책에 최소 집단 크기 조건이 없음 (R1 끔), 표는 86칸",
+   "pass": true,
+   "detail": "{}",
+   "kind": "check"
+  },
+  {
+   "name": "A1 질의 559개, 독립 정답의 공개·거부 수",
+   "pass": true,
+   "detail": "공개 299, 거부 260 (85칸 표: 297, 262)",
+   "kind": "result"
+  },
+  {
+   "name": "A2 넷째 갈래 0: 공개된 조각이 모두 독립 정답 경로에서 자격 있음",
+   "pass": true,
+   "detail": "자격 없는 공개 0 / 공개 조각 350",
+   "kind": "result"
+  },
+  {
+   "name": "A3 과잉 제한 0: 정답이 공개인데 아무것도 나가지 않은 질의 없음",
+   "pass": true,
+   "detail": "0",
+   "kind": "result"
+  },
+  {
+   "name": "C1 공개 집합의 값 기준 판정: 상한 초과 0",
+   "pass": true,
+   "detail": "상한 초과 질의 0, 칸 0. 참고: 확정이 있는 질의 9, 확정 칸 57",
+   "kind": "result"
+  },
+  {
+   "name": "D1 85칸 표의 기준선(E7)과 달라진 질의는 요청자가 재무회계 담당(S_ACC)인 것뿐이고, 공개가 줄어든 질의는 없음",
+   "pass": true,
+   "detail": "달라진 질의 2개: Q0011(PB t2, withhold→release, 0→1); Q0012(PB t2, withhold→release, 0→1)",
+   "kind": "check"
+  },
+  {
+   "name": "B1 조각 판정 41,600건: 공개된 쌍은 모두 자격 있고, 공개 = 독립 정답 경로의 자격 있는 쌍 전부",
+   "pass": true,
+   "detail": "공개 8,137 (85칸 표: 8,021), 규칙별 {'release': 8137, 'R3': 33463}",
+   "kind": "check"
+  },
+  {
+   "name": "B2 85칸 표보다 늘어난 공개 쌍은 모두 S_ACC가 받는 급여기본(PB) tier 1·2 조각",
+   "pass": true,
+   "detail": "+116쌍, tier별 {1: 1, 2: 115}, 그중 1명 조직 26",
+   "kind": "check"
+  },
+  {
+   "name": "B3 조각 판정의 값 기준 판정: 상한 초과 0",
+   "pass": true,
+   "detail": "상한 초과 쌍 0. 참고: 확정이 있는 쌍 117",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}

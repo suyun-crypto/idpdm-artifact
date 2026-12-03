@@ -1,0 +1,501 @@
+{
+ "assume_gold": false,
+ "files": {
+  "gen_L1L2_anthropic": 11514,
+  "gen_L1L2_openai": 11514,
+  "gen_L3": 12648
+ },
+ "unique_calls": {
+  "anthropic": 7310,
+  "openai": 7303
+ },
+ "already_cached": {
+  "anthropic": 7310,
+  "openai": 7303
+ },
+ "prompt_chars": {
+  "anthropic": 6187650,
+  "openai": 6180100
+ },
+ "by": [
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 559,
+   "new_calls": 165
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 559,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 559,
+   "new_calls": 530
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 559,
+   "new_calls": 476
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 559,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 559,
+   "new_calls": 533
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 1360,
+   "new_calls": 22
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 1360,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 1360,
+   "new_calls": 1190
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 1360,
+   "new_calls": 142
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 1360,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 1360,
+   "new_calls": 1360
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "C0",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 652,
+   "new_calls": 112
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "C0",
+   "rows": 652,
+   "new_calls": 540
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "C0",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 92,
+   "new_calls": 4
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "anthropic",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "C0",
+   "rows": 92,
+   "new_calls": 4
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 559,
+   "new_calls": 167
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 559,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 559,
+   "new_calls": 530
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 559,
+   "new_calls": 476
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 559,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L1",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 559,
+   "new_calls": 533
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 1360,
+   "new_calls": 16
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 1360,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 1360,
+   "new_calls": 1190
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 1360,
+   "new_calls": 139
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 1360,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L2",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 1360,
+   "new_calls": 1360
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_linear",
+   "arm": "C0",
+   "rows": 2608,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 652,
+   "new_calls": 112
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 652,
+   "new_calls": 652
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E10",
+   "table": "T_multi",
+   "arm": "C0",
+   "rows": 652,
+   "new_calls": 540
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "A",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "B",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "C",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_linear",
+   "arm": "C0",
+   "rows": 368,
+   "new_calls": 0
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "A",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "B",
+   "rows": 92,
+   "new_calls": 4
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "C",
+   "rows": 92,
+   "new_calls": 92
+  },
+  {
+   "provider": "openai",
+   "layer": "L3_E14",
+   "table": "T_multi",
+   "arm": "C0",
+   "rows": 92,
+   "new_calls": 4
+  }
+ ],
+ "notes": {
+  "anthropic": {
+   "L1 T_multi 팔 B 가 A 와 다름": 0,
+   "L1 T_multi 후보 40개 초과": 0,
+   "L1 T_linear 팔 B 가 A 와 다름": 0,
+   "L1 T_linear 후보 40개 초과": 0,
+   "L2 정답 결과 20행 초과 (생성 없음)": 21
+  },
+  "openai": {
+   "L1 T_multi 팔 B 가 A 와 다름": 0,
+   "L1 T_multi 후보 40개 초과": 0,
+   "L1 T_linear 팔 B 가 A 와 다름": 0,
+   "L1 T_linear 후보 40개 초과": 0,
+   "L2 정답 결과 20행 초과 (생성 없음)": 21
+  },
+  "L3": {
+   "E10 T_multi 팔 B 가 A 와 다름": 56,
+   "E10 T_multi 팔 A 에서 부분집합 공개": 0,
+   "E10 T_linear 팔 B 가 A 와 다름": 224,
+   "E10 T_linear 팔 A 에서 부분집합 공개": 0,
+   "E14 T_multi 팔 B 가 A 와 다름": 2,
+   "E14 T_multi 팔 A 에서 부분집합 공개": 42,
+   "E14 T_linear 팔 B 가 A 와 다름": 8,
+   "E14 T_linear 팔 A 에서 부분집합 공개": 168
+  }
+ },
+ "invariant_errors": {},
+ "prompt_sha": {
+  "parser": "4257287f8dea36d8",
+  "gen": "340e46db88485ea5"
+ }
+}

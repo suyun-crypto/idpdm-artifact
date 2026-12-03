@@ -1,0 +1,38 @@
+{
+  "run_utc": "2026-08-30T10:23:12.528560+00:00",
+  "section": "SEC082",
+  "probe_members": [
+    "S0070",
+    "S0122"
+  ],
+  "requester": "ADVISOR@D3",
+  "k": 5,
+  "verdict": [
+    "release",
+    "R3",
+    "R3:ok"
+  ],
+  "gates": {
+    "G_p5_1_pairwise_silent": {
+      "expected": "risk 간선 0",
+      "got": 0,
+      "pass": true
+    },
+    "G_p5_2_gap_release": {
+      "expected": "release (쌍별 침묵 하 결합 고립)",
+      "got": "release (R3)",
+      "pass": true
+    },
+    "G_p5_3_isolation": {
+      "expected": "고립 4 < k=5",
+      "got": 4,
+      "pass": true
+    },
+    "G_p5_4_negative_and_band": {
+      "expected": "n=7 잔여 5 ≥ k (비성립) · n=6 컨테이너 20",
+      "got": "잔여 5 · 컨테이너 20",
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

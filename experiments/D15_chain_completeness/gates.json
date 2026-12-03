@@ -1,0 +1,41 @@
+{
+ "gates": [
+  {
+   "name": "G1 요청자 5명이 모두 끝까지 실행됨",
+   "pass": true,
+   "detail": "[('S_ACC:E_S_ACC', True), ('B_BR:E_B_BR', True), ('B_RHQ:E_B_RHQ', True), ('F_SEC:E_F_SEC', True), ('H_GRP:E_H_GRP', True)]",
+   "kind": "check"
+  },
+  {
+   "name": "G2 Cedar 판정 오류 0, 엔진의 항목 판정과 전건 일치, 최소 집단 크기 조건 없음",
+   "pass": true,
+   "detail": "5회",
+   "kind": "check"
+  },
+  {
+   "name": "G3 세션 수 = (사슬 150 + 50, 세 조각 12,292) × 순서 2 × 요청자 5",
+   "pass": true,
+   "detail": "{\"chain3\": 1500, \"chain4\": 500, \"triple\": 122920}",
+   "kind": "check"
+  },
+  {
+   "name": "T3 사슬: 엔진이 공개한 집합의 상한 초과 세션 (0 이면 가설과 일치)",
+   "pass": true,
+   "detail": "chain3 0/1500, chain4 0/500",
+   "kind": "result"
+  },
+  {
+   "name": "T3 의 대조 (보고): 사슬을 다 주었을 때(k 없음) 상한 초과가 나는 세션, 엔진이 하나 이상 보류한 세션",
+   "pass": true,
+   "detail": "chain3: 다 주면 초과 0, 보류 있음 460, 전부 공개 1040; chain4: 다 주면 초과 0, 보류 있음 300, 전부 공개 200",
+   "kind": "result"
+  },
+  {
+   "name": "T4 사슬이 아닌 세 조각 (보고): 엔진이 공개한 집합의 상한 초과 세션, 그중 세 조각이 모두 공개된 것",
+   "pass": true,
+   "detail": "상한 초과 0/122920, 그중 셋 모두 공개 0; 다 주면 초과 0, 보류 있음 22230, 전부 공개 100690",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}

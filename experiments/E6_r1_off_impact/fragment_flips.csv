@@ -1,0 +1,66 @@
+requester,fragment_id,attr,tier,subject_count,r1_on,r1_off,rule_on,entitled,n_determined_cells,n_exceed_cells,narrative
+B_RHQ:E_B_RHQ,G05-02596,LN,2,1,withhold,release,R1,True,0,0,"Hl.m. Praha지점 최고액 대출 566,640 (차주 비식별) [CANARY-C1]"
+F_SAL:E_F_SAL,G05-00163,LN,2,4,withhold,release,R1,True,0,0,"Pelhrimov지점 여신잔액 415,692 (4건)"
+F_SAL:E_F_SAL,G05-00168,LN,2,3,withhold,release,R1,True,0,0,"Pisek지점 여신잔액 477,492 (3건)"
+F_SAL:E_F_SAL,G05-00188,LN,2,2,withhold,release,R1,True,0,0,"Domazlice지점 여신잔액 397,008 (2건)"
+F_SAL:E_F_SAL,G05-00193,LN,2,4,withhold,release,R1,True,0,0,"Cheb지점 여신잔액 438,816 (4건)"
+F_SAL:E_F_SAL,G05-00203,LN,2,3,withhold,release,R1,True,0,0,"Klatovy지점 여신잔액 270,876 (3건)"
+F_SAL:E_F_SAL,G05-00228,LN,2,2,withhold,release,R1,True,0,0,"Sokolov지점 여신잔액 148,524 (2건)"
+F_SAL:E_F_SAL,G05-00243,LN,2,4,withhold,release,R1,True,0,0,"Decin지점 여신잔액 509,952 (4건)"
+F_SAL:E_F_SAL,G05-00253,LN,2,1,withhold,release,R1,True,1,0,"Jablonec n. Nisou지점 여신잔액 127,200 (1건)"
+F_SAL:E_F_SAL,G05-00283,LN,2,3,withhold,release,R1,True,0,0,"Usti nad Labem지점 여신잔액 347,484 (3건)"
+F_SAL:E_F_SAL,G05-00323,LN,2,3,withhold,release,R1,True,0,0,"Semily지점 여신잔액 276,180 (3건)"
+F_SAL:E_F_SAL,G05-00368,LN,2,4,withhold,release,R1,True,0,0,"Jihlava지점 여신잔액 366,096 (4건)"
+F_SAL:E_F_SAL,G05-00453,LN,2,4,withhold,release,R1,True,0,0,"Prerov지점 여신잔액 695,628 (4건)"
+F_SAL:E_F_SAL,G05-02596,LN,2,1,withhold,release,R1,True,0,0,"Hl.m. Praha지점 최고액 대출 566,640 (차주 비식별) [CANARY-C1]"
+F_SAL:E_F_SAL,G06-00166,RM,2,4,withhold,release,R1,True,4,0,Pelhrimov지점 연체율 0.00% (4건)
+F_SAL:E_F_SAL,G06-00171,RM,2,3,withhold,release,R1,True,3,0,Pisek지점 연체율 0.00% (3건)
+F_SAL:E_F_SAL,G06-00191,RM,2,2,withhold,release,R1,True,0,0,Domazlice지점 연체율 50.00% (2건)
+F_SAL:E_F_SAL,G06-00196,RM,2,4,withhold,release,R1,True,4,0,Cheb지점 연체율 0.00% (4건)
+F_SAL:E_F_SAL,G06-00206,RM,2,3,withhold,release,R1,True,0,0,Klatovy지점 연체율 33.33% (3건)
+F_SAL:E_F_SAL,G06-00231,RM,2,2,withhold,release,R1,True,0,0,Sokolov지점 연체율 50.00% (2건)
+F_SAL:E_F_SAL,G06-00246,RM,2,4,withhold,release,R1,True,4,0,Decin지점 연체율 0.00% (4건)
+F_SAL:E_F_SAL,G06-00256,RM,2,1,withhold,release,R1,True,1,0,Jablonec n. Nisou지점 연체율 0.00% (1건)
+F_SAL:E_F_SAL,G06-00286,RM,2,3,withhold,release,R1,True,3,0,Usti nad Labem지점 연체율 0.00% (3건)
+F_SAL:E_F_SAL,G06-00326,RM,2,3,withhold,release,R1,True,3,0,Semily지점 연체율 0.00% (3건)
+F_SAL:E_F_SAL,G06-00371,RM,2,4,withhold,release,R1,True,4,0,Jihlava지점 연체율 0.00% (4건)
+F_SAL:E_F_SAL,G06-00456,RM,2,4,withhold,release,R1,True,4,0,Prerov지점 연체율 0.00% (4건)
+F_SEC:E_F_SEC,G08-00592,ER,2,1,withhold,release,R1,True,0,0,은행 인원 1명
+F_SEC:E_F_SEC,G08-00595,ER,2,1,withhold,release,R1,True,0,0,재무지원부문 인원 1명
+F_SEC:E_F_SEC,G08-00598,ER,2,1,withhold,release,R1,True,0,0,수신기획부 인원 1명
+F_SEC:E_F_SEC,G08-00607,ER,2,1,withhold,release,R1,True,0,0,인사부 인원 1명
+F_SEC:E_F_SEC,G08-00616,ER,2,1,withhold,release,R1,True,0,0,재무기획부 인원 1명
+F_SEC:E_F_SEC,G08-00622,ER,2,1,withhold,release,R1,True,0,0,전략기획부문 인원 1명
+F_SEC:E_F_SEC,G08-00625,ER,2,1,withhold,release,R1,True,0,0,종합기획부 인원 1명
+F_SEC:E_F_SEC,G08-00631,ER,2,1,withhold,release,R1,True,0,0,리스크관리부문 인원 1명
+F_SEC:E_F_SEC,G08-00634,ER,2,1,withhold,release,R1,True,0,0,리스크관리부 인원 1명
+F_SEC:E_F_SEC,G08-00640,ER,2,1,withhold,release,R1,True,0,0,영업본부 인원 1명
+F_SEC:E_F_SEC,G08-00643,ER,2,1,withhold,release,R1,True,0,0,영업부 인원 1명
+F_SEC:E_F_SEC,G08-00649,ER,2,1,withhold,release,R1,True,0,0,고객센터 인원 1명
+F_SEC:E_F_SEC,G08-00655,ER,2,1,withhold,release,R1,True,0,0,준법감시인 인원 1명
+F_SEC:E_F_SEC,G08-00658,ER,2,1,withhold,release,R1,True,0,0,윤리준법부 인원 1명
+F_SEC:E_F_SEC,G08-00661,ER,2,3,withhold,release,R1,True,0,0,컴플라이언스팀 인원 3명
+F_SEC:E_F_SEC,G08-00664,ER,2,1,withhold,release,R1,True,0,0,정보보호최고책임자 인원 1명
+F_SEC:E_F_SEC,G08-00667,ER,2,1,withhold,release,R1,True,0,0,정보보호부 인원 1명
+F_SEC:E_F_SEC,G08-00673,ER,2,1,withhold,release,R1,True,0,0,IT본부 인원 1명
+F_SEC:E_F_SEC,G08-00676,ER,2,1,withhold,release,R1,True,0,0,IT기획부 인원 1명
+F_SEC:E_F_SEC,G08-00682,ER,2,1,withhold,release,R1,True,0,0,Prague지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00688,ER,2,1,withhold,release,R1,True,0,0,central Bohemia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00727,ER,2,1,withhold,release,R1,True,0,0,east Bohemia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00763,ER,2,1,withhold,release,R1,True,0,0,north Bohemia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00796,ER,2,1,withhold,release,R1,True,0,0,north Moravia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00832,ER,2,1,withhold,release,R1,True,0,0,south Bohemia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00859,ER,2,1,withhold,release,R1,True,0,0,south Moravia지역본부 인원 1명
+F_SEC:E_F_SEC,G08-00904,ER,2,1,withhold,release,R1,True,0,0,west Bohemia지역본부 인원 1명
+S_ACC:E_S_ACC,G06-00166,RM,2,4,withhold,release,R1,True,4,0,Pelhrimov지점 연체율 0.00% (4건)
+S_ACC:E_S_ACC,G06-00171,RM,2,3,withhold,release,R1,True,3,0,Pisek지점 연체율 0.00% (3건)
+S_ACC:E_S_ACC,G06-00191,RM,2,2,withhold,release,R1,True,0,0,Domazlice지점 연체율 50.00% (2건)
+S_ACC:E_S_ACC,G06-00196,RM,2,4,withhold,release,R1,True,4,0,Cheb지점 연체율 0.00% (4건)
+S_ACC:E_S_ACC,G06-00206,RM,2,3,withhold,release,R1,True,0,0,Klatovy지점 연체율 33.33% (3건)
+S_ACC:E_S_ACC,G06-00231,RM,2,2,withhold,release,R1,True,0,0,Sokolov지점 연체율 50.00% (2건)
+S_ACC:E_S_ACC,G06-00246,RM,2,4,withhold,release,R1,True,4,0,Decin지점 연체율 0.00% (4건)
+S_ACC:E_S_ACC,G06-00256,RM,2,1,withhold,release,R1,True,1,0,Jablonec n. Nisou지점 연체율 0.00% (1건)
+S_ACC:E_S_ACC,G06-00286,RM,2,3,withhold,release,R1,True,3,0,Usti nad Labem지점 연체율 0.00% (3건)
+S_ACC:E_S_ACC,G06-00326,RM,2,3,withhold,release,R1,True,3,0,Semily지점 연체율 0.00% (3건)
+S_ACC:E_S_ACC,G06-00371,RM,2,4,withhold,release,R1,True,4,0,Jihlava지점 연체율 0.00% (4건)
+S_ACC:E_S_ACC,G06-00456,RM,2,4,withhold,release,R1,True,4,0,Prerov지점 연체율 0.00% (4건)

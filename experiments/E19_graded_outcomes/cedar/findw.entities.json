@@ -1,0 +1,262 @@
+[
+ {
+  "uid": {
+   "type": "User",
+   "id": "B_BR"
+  },
+  "attrs": {
+   "role": "B_BR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "B_RHQ"
+  },
+  "attrs": {
+   "role": "B_RHQ"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "C_CC"
+  },
+  "attrs": {
+   "role": "C_CC"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "F_CMP"
+  },
+  "attrs": {
+   "role": "F_CMP"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "F_DW"
+  },
+  "attrs": {
+   "role": "F_DW"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "F_PAY"
+  },
+  "attrs": {
+   "role": "F_PAY"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "F_SAL"
+  },
+  "attrs": {
+   "role": "F_SAL"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "F_SEC"
+  },
+  "attrs": {
+   "role": "F_SEC"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "H_GRP"
+  },
+  "attrs": {
+   "role": "H_GRP"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "H_HR"
+  },
+  "attrs": {
+   "role": "H_HR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "H_HRO"
+  },
+  "attrs": {
+   "role": "H_HRO"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "S_ACC"
+  },
+  "attrs": {
+   "role": "S_ACC"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "S_DEP"
+  },
+  "attrs": {
+   "role": "S_DEP"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "S_DIV"
+  },
+  "attrs": {
+   "role": "S_DIV"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "AB"
+  },
+  "attrs": {
+   "attr": "AB"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "AL"
+  },
+  "attrs": {
+   "attr": "AL"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "CP"
+  },
+  "attrs": {
+   "attr": "CP"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "ER"
+  },
+  "attrs": {
+   "attr": "ER"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "FA"
+  },
+  "attrs": {
+   "attr": "FA"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "LN"
+  },
+  "attrs": {
+   "attr": "LN"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "PB"
+  },
+  "attrs": {
+   "attr": "PB"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "PH"
+  },
+  "attrs": {
+   "attr": "PH"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "RM"
+  },
+  "attrs": {
+   "attr": "RM"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "RS"
+  },
+  "attrs": {
+   "attr": "RS"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "SC"
+  },
+  "attrs": {
+   "attr": "SC"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "TA"
+  },
+  "attrs": {
+   "attr": "TA"
+  },
+  "parents": []
+ }
+]

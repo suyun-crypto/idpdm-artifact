@@ -1,0 +1,11 @@
+table,requester,session,org,dim,val,subset_n,org_n,diff_n,released,requester_in_subset,requester_in_org,exceed
+T_linear,B_BR:E_B_BR,S1,/은행/Prague지역본부/Hl.m. Praha지점,gender,F,2,6,4,G09S-00002,True,True,"[('salary_jan', 'E0105')]"
+T_linear,B_BR:E_B_BR,S2,/은행/Prague지역본부/Hl.m. Praha지점,gender,F,2,6,4,G09-00683|G09S-00002,True,True,"[('salary_jan', 'E0105')]"
+T_linear,B_BR:E_B_BR,S3,/은행/Prague지역본부/Hl.m. Praha지점,gender,F,2,6,4,G09S-00002|G09-00683,True,True,"[('salary_jan', 'E0105')]"
+T_linear,B_BR:E_B_BR,S2,/은행/Prague지역본부/Hl.m. Praha지점,gender,M,4,6,2,G09-00683|G09S-00003,False,True,"[('salary_jan', 'E0105')]"
+T_linear,B_BR:E_B_BR,S3,/은행/Prague지역본부/Hl.m. Praha지점,gender,M,4,6,2,G09S-00003|G09-00683,False,True,"[('salary_jan', 'E0105')]"
+T_linear,B_BR:E_B_BR,S2,/은행/Prague지역본부/Hl.m. Praha지점,hire,early,4,6,2,G09-00683|G09S-00004,False,True,"[('salary_jan', 'E0103')]"
+T_linear,B_BR:E_B_BR,S3,/은행/Prague지역본부/Hl.m. Praha지점,hire,early,4,6,2,G09S-00004|G09-00683,False,True,"[('salary_jan', 'E0103')]"
+T_linear,B_BR:E_B_BR,S1,/은행/Prague지역본부/Hl.m. Praha지점,hire,late,2,6,4,G09S-00005,True,True,"[('salary_jan', 'E0103')]"
+T_linear,B_BR:E_B_BR,S2,/은행/Prague지역본부/Hl.m. Praha지점,hire,late,2,6,4,G09-00683|G09S-00005,True,True,"[('salary_jan', 'E0103')]"
+T_linear,B_BR:E_B_BR,S3,/은행/Prague지역본부/Hl.m. Praha지점,hire,late,2,6,4,G09S-00005|G09-00683,True,True,"[('salary_jan', 'E0103')]"

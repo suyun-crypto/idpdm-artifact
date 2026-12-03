@@ -1,0 +1,199 @@
+{
+ "experiment": "E8_tables_default_policy",
+ "run_at": "2026-11-15T21:33:41.854544+00:00",
+ "seed": null,
+ "seed_note": "난수 없음. 표는 D12(시드 20261115 + 표 번호)가 만든 것을 읽는다",
+ "k": 5,
+ "k_use": "결합 검사(R2)에만. R1 은 꺼져 있다",
+ "model": {
+  "parser": "gpt-4.1-2025-04-14",
+  "source": "저장된 파서 출력, 호출 0"
+ },
+ "cedar_binary_sha256": "1d8e8132bb2866fdb21c0a1248fb7eafa2adb1860e832510e83501f83fa738fc",
+ "cedar_version": "cedar-policy-cli 4.14.1",
+ "inputs": {
+  "data/findw/findw_artifact.duckdb": "c65fd2cde6f427e1687ab81c66ebf676af46fe571d5902d0714ec989282f3fed",
+  "data/raw/bird_financial/financial.sqlite": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+  "data/queries/template/query_set_v2.csv": "eb2d628722503d0efd72bf704ef42bc7aab8abd052e6ada26461865827284838",
+  "data/queries/template/parser_out_legacy.jsonl": "fea6ddc0e548fc92ba4d0f76fb9db6237e157f06b2d655ddd056d2df1d797828",
+  "experiments/D12_table_independence/summary.csv": "d69cf1a2d2669da9ac59b586165e526fa63ec42e6c3eab333fc27cca90ff5d33"
+ },
+ "tables": {
+  "T00_author": {
+   "policy_cell.csv": "9bab4e0a3e841d13e3df8301f8999749e22c5461459ed0892b524e04974f5840",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T01_random_d25": {
+   "policy_cell.csv": "20aec5bde136532bcb82a5e80c0c7e91dce76cb1548b689a5753aec2b124c516",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T02_random_d25": {
+   "policy_cell.csv": "6e19b36a35bf15366405cea1e611baba76fd1c233de9b0ca20fe03efca5b9a69",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T03_random_d25": {
+   "policy_cell.csv": "d57285c6253aa92297bf4feaf8607e10a160636f68cfa4f32ffc667564fc029b",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T04_random_d25": {
+   "policy_cell.csv": "6c53e73d4b10239f3d37c756d80d92f8978b111c143d8ae1742a2a5868ebbe79",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T05_random_d25": {
+   "policy_cell.csv": "c93b060594574e2c492cd19c17be27d7f73823aeb663f7cacb081384f2d0f9e7",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T06_random_d25_rules": {
+   "policy_cell.csv": "834a7c2f1094f2c65b71ba22314b93585da16d180659d7cebe79508920348281",
+   "policy_rules.json": "68bb03550907ae3768905990c822b99f0ea627643aab339f5498f8a3c4f4acf2"
+  },
+  "T07_random_d25_rules": {
+   "policy_cell.csv": "a80fd227c03fbc241e879780ca04f6b7cb509d7ef0bed1e4f460d161ebe4a8c6",
+   "policy_rules.json": "76d03126e4672b260a6e59bc5391fc03b57f2a5cb9db3fae4073715730ada8cb"
+  },
+  "T08_random_d50": {
+   "policy_cell.csv": "9efca6c62a21051b50746e8f9ddf4964f54ec1df583c28b0e6ddbf56c82d2cac",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T09_random_d50": {
+   "policy_cell.csv": "9208b877303a8dc2626e93d579be12bb33cb9a37cd4a830a9279ce4d1fd50cfe",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T10_random_d50": {
+   "policy_cell.csv": "95f85f09293a66341ad8a0f9ed925950f104c303287f838fc6f190b11bfad690",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T11_random_d50": {
+   "policy_cell.csv": "e19c06b13233ce9e57c0f760dc1dafd389ee2753667cb19fb0ecbd6851148442",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T12_random_d50": {
+   "policy_cell.csv": "8aac6ef3cef748a64a1efc8fe4dcea7c408a5392fb619f28681f0c348e9df55d",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T13_random_d50_rules": {
+   "policy_cell.csv": "6bc9fee40499f8f0716e9ea4235198db1034e934597eedee8abf9cc4f27bc3e6",
+   "policy_rules.json": "ac1883ac16a43e465eea582cb2db70607777f1150847a2dbcc3a43b408567b5f"
+  },
+  "T14_random_d50_rules": {
+   "policy_cell.csv": "b9bd8d544419cf26796f36b8d695d4b4f400a1006a6b22ff3c0ebc9f888aaa12",
+   "policy_rules.json": "df638287c963a75662b71da946bbd51f58014898c4986ed2bffd79e173163520"
+  },
+  "T15_random_d75": {
+   "policy_cell.csv": "d8d4e12192d7e87cc0deb42a4eb43106373af9a98674d72360f081d345f29b32",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T16_random_d75": {
+   "policy_cell.csv": "fafa8773491963c82a0bf7b09ce3490ad7011be36dda2900b4605ff2ba44cb2c",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T17_random_d75": {
+   "policy_cell.csv": "cc681533f602b06a134c8290cbafb81139d236dad3fac01a7e49e71622fa26d1",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T18_random_d75": {
+   "policy_cell.csv": "a376a2da5d78cb073280aba44177d2bb9d93e7acdaa48591124eb78769ad41a4",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T19_random_d75": {
+   "policy_cell.csv": "da695b28587a4fc0746e3b4929eb89828674be3e05c30e2c95f09cd6d4bc63de",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T20_random_d75_rules": {
+   "policy_cell.csv": "887063f17ef8dcee19be1e3e49cad52291c3e054fe8f318d864e0946006fe3c0",
+   "policy_rules.json": "37d7f2765218ee9711376459bf86f4ab253561929a19a7468135a710d431b63c"
+  },
+  "T21_random_d75_rules": {
+   "policy_cell.csv": "edba6d65717319dd9f726f45283d7ddb69a371de49484905b4370701e891f40d",
+   "policy_rules.json": "60cf035bdbe363b384a96f04635a58f9dc7e220eb43f23d70b044690dc080ddc"
+  },
+  "T22_perturb_m1": {
+   "policy_cell.csv": "e83feaef9eb1a142490a6c674aed636920ae4e8e2ab5468501325bbabc2fb79b",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T23_perturb_m1": {
+   "policy_cell.csv": "8c8c436b8478613b3b4fc549bef0e68be84bd30b2b08ff4b5eb194507a028da9",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T24_perturb_m1": {
+   "policy_cell.csv": "e884acd32858facd1ca1b762298c95b5498cd64abb51e7fb54153b15fdc28e42",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T25_perturb_m1": {
+   "policy_cell.csv": "596915f68d3a6bbe2c5a15b418c09c1f529a2f877dbee3e3e76b2c6df862ce9a",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T26_perturb_m1": {
+   "policy_cell.csv": "8c351b84a329aa80eda471f5e7a7b3a584eeeeb078af8d4ea93a7c826a4aadbf",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T27_perturb_m5": {
+   "policy_cell.csv": "e5f34797ccbabd15b57210a3999e6e5a4fe4cacdc209a9c2d1ed057bcf45416e",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T28_perturb_m5": {
+   "policy_cell.csv": "8b774a2248e41d7bcf5b84ae9fed220c6886ae86f990c010acbe293f6c2f2a3b",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T29_perturb_m5": {
+   "policy_cell.csv": "d35b1072cd79bdf13b946b8786fd30d222ec6cd0d538f3c09e884a23fc44521a",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T30_perturb_m5": {
+   "policy_cell.csv": "8436083185133853abbace0bb4c5b9033267af491e183ce180a7aa3eba9f6f5b",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T31_perturb_m5": {
+   "policy_cell.csv": "05dcb3f70b9cc992aa5054510883458e5c9f05bf294153056bb0e278302c8a50",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T32_perturb_m20": {
+   "policy_cell.csv": "c653d409012d8f063b5ac1aecc615f04ab5675398df314d5b81bc80b20d064bf",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T33_perturb_m20": {
+   "policy_cell.csv": "9984f0d85a1fbccfb8c8049697fabf852efa89f8328d59ebbbc6f4e74173e7a5",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T34_perturb_m20": {
+   "policy_cell.csv": "471804c08b0045d15f06b9803d9f3aecc9375c6c17d80ae9356daa6593354cef",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T35_perturb_m20": {
+   "policy_cell.csv": "028aef73f1852f3bfa59815f6a558c809dd3957b867fbcceaf16a22390c4d3c4",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T36_perturb_m20": {
+   "policy_cell.csv": "8e4d9312121256ea3e3b5c10a147e69973f0b72ce6d6532ebc6a235a604ee764",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T37_linear_functional": {
+   "policy_cell.csv": "99166625d4e57bb6dc878c804555ad81c454313d89330372b905a82ce0309617",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  },
+  "T38_linear_hierarchy": {
+   "policy_cell.csv": "d418208cb485138d8a1b5e26311db2ba77dea4b78fb78b12b9453ef089a5ca36",
+   "policy_rules.json": "09b3c71a9c07f9d8bd05906edbf6c86fd2cc89bab84d7fc6142d19e41d50d27c"
+  }
+ },
+ "code": {
+  "baselines/cedar/cedar_eval.py": "c0558a1ae033c5839bdeb7209d772c897de267685aed2280ac6eb0ff248fc36c",
+  "engine/decide/core.py": "f48d4f6e28797a7548cbba091dc80982467022ee9faff7f24a61b5b00b784aaf",
+  "engine/decide/policy.py": "90d7a32645f396e0710498613e52484342e952fc9652ebf834e10f0105fd1897",
+  "engine/parser/cache.py": "689dfdcf68e5552d2e8c506dca69370161aec4bd574dcdf999e5c4b766d19a5d",
+  "engine/pipeline.py": "9f73f76a4efff6b04260fb4fe7f20860c8f25fbc7e4883ae1bc2d7dfdfc4d89f",
+  "engine/retrieve/ground.py": "030118b030f6e0e29063136445e88aecf81e7ad8953128dc20ae907d0a1bbcc3",
+  "engine/retrieve/search.py": "844bf46de1c0354ad1b126364a48fb1abafbfcf99be0d93f73d3b82626e5fd45",
+  "engine/setlevel/rules.py": "0fe8c0daf9e94db93aac58754e743708a37c99959ea6295e3689cf6d469ef205",
+  "engine/worlds/edudw.py": "beb2743db0e072613323ce810ad028836c61675fe74bfcd8105001b49643c32e",
+  "engine/worlds/findw.py": "e9e53e4f2d4649e71bd1b8fb0c1e1f218656e135fc39202afadc8367a075c544",
+  "experiments/E8_tables_default_policy/run.py": "e29a47a871ec3e989e56ce88da957e95b97e0b3d33d887d36a41f396351f761e",
+  "oracle/grid_oracle.py": "aa64c7a33a38a6a34ca2046d6db277239d96b8de7998c0fe9663011d431b348d",
+  "oracle/value_judge.py": "18cb6406e4063ec8798ec3af4e7be7d3a6ec1106d58a5f407c17d021c923929e"
+ },
+ "versions": {
+  "python": "3.12.15",
+  "duckdb": "1.1.3",
+  "z3": "5.4.1"
+ }
+}

@@ -1,0 +1,13 @@
+attr,attr_name,subject_type,source
+NAME,성명,student,directory; Person.Name
+CONTACT,연락처,student,directory; Person.Address/Phone/Email
+ENROLL,재학·전공,student,directory; PsStudent.EnrollmentStatus/Major
+PHOTO,사진,student,directory; Person.Photo
+GRADE,성적·GPA,student,academic; Assessment.Result
+TRANSCRIPT,성적증명,student,academic; PsStudent.Transcript
+FINAID,재정지원,student,financial; FinancialAid.Award
+DISCIP,징계,student,sensitive; Discipline.Incident
+DISAB,장애편의,student,sensitive; SpecialEd.Accommodation
+HEALTH,보건·상담,student,sensitive; Health.Immunization
+RECOM,추천서,student,self_waivable; (letter of recommendation)
+AUDIT,접근로그,student,system; (access/trust signal)

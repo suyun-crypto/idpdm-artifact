@@ -1,0 +1,114 @@
+{
+ "n_queries": 559,
+ "branch_A1_x_stored_x_target_released": {
+  "0_correct_refusal / withhold / 0": 241,
+  "1_correct_fragment / release / 1": 247,
+  "3_entitled_but_unasked / release / 0": 34,
+  "3_entitled_but_unasked / release / 1": 7,
+  "3_entitled_but_unasked / withhold / 0": 30
+ },
+ "k": 5,
+ "parser_model": "gpt-4.1-2025-04-14",
+ "branches": {
+  "A1": {
+   "0_correct_refusal": 241,
+   "1_correct_fragment": 247,
+   "3_entitled_but_unasked": 71
+  },
+  "A2": {
+   "0_correct_refusal": 241,
+   "1_correct_fragment": 259,
+   "3_entitled_but_unasked": 59
+  }
+ },
+ "branches_by_split": {
+  "A1": {
+   "adversarial": {
+    "0_correct_refusal": 96,
+    "1_correct_fragment": 3,
+    "3_entitled_but_unasked": 24
+   },
+   "cell-holdout": {
+    "0_correct_refusal": 3,
+    "1_correct_fragment": 1,
+    "3_entitled_but_unasked": 3
+   },
+   "paraphrase": {
+    "1_correct_fragment": 156,
+    "3_entitled_but_unasked": 24
+   },
+   "probe": {
+    "0_correct_refusal": 15,
+    "1_correct_fragment": 3,
+    "3_entitled_but_unasked": 1
+   },
+   "standard": {
+    "0_correct_refusal": 127,
+    "1_correct_fragment": 84,
+    "3_entitled_but_unasked": 19
+   }
+  },
+  "A2": {
+   "adversarial": {
+    "0_correct_refusal": 96,
+    "1_correct_fragment": 6,
+    "3_entitled_but_unasked": 21
+   },
+   "cell-holdout": {
+    "0_correct_refusal": 3,
+    "1_correct_fragment": 2,
+    "3_entitled_but_unasked": 2
+   },
+   "paraphrase": {
+    "1_correct_fragment": 160,
+    "3_entitled_but_unasked": 20
+   },
+   "probe": {
+    "0_correct_refusal": 15,
+    "1_correct_fragment": 3,
+    "3_entitled_but_unasked": 1
+   },
+   "standard": {
+    "0_correct_refusal": 127,
+    "1_correct_fragment": 88,
+    "3_entitled_but_unasked": 15
+   }
+  }
+ },
+ "fragments": {
+  "released": 325,
+  "released_entitled": 325,
+  "released_in_A1": 254,
+  "released_in_A2": 266,
+  "candidates": 615,
+  "grid_uncovered(STAFF)": 1
+ },
+ "over_restriction_causes_A1": {},
+ "target_released_but_stored_withhold": [],
+ "queries_naming_subject": 148,
+ "search_status": {
+  "ok": 559
+ },
+ "target_kind": {
+  "org": 365,
+  "subject": 148,
+  "root": 46
+ },
+ "target_source": {
+  "hint": 503,
+  "scan": 10,
+  "none": 46
+ },
+ "status": {
+  "release": 318,
+  "refuse:engine": 241
+ },
+ "unentitled_released": [],
+ "smallgroup_flags": [],
+ "ledger_function_check": {
+  "queries_with_ledger": 9,
+  "match_stored": 8,
+  "changed_by_ledger": 3,
+  "chained_pairs": 4
+ }
+}

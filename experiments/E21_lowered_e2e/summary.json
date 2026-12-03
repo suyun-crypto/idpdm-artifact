@@ -1,0 +1,186 @@
+{
+ "findw_lowered_rows": {
+  "anthropic/T_multi/A": {
+   "n": 42,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 42
+  },
+  "anthropic/T_multi/B": {
+   "n": 42,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 42
+  },
+  "anthropic/T_linear/A": {
+   "n": 221,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 1,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 219
+  },
+  "anthropic/T_linear/B": {
+   "n": 221,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 1,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 219
+  },
+  "openai/T_multi/A": {
+   "n": 37,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 28
+  },
+  "openai/T_multi/B": {
+   "n": 37,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 28
+  },
+  "openai/T_linear/A": {
+   "n": 202,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 112
+  },
+  "openai/T_linear/B": {
+   "n": 202,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "empty": 0,
+   "rows_with_unsupported": 0,
+   "small_private": 0,
+   "d_private": 0,
+   "lowered_shown": 112
+  }
+ },
+ "findw_L1_armA": {
+  "anthropic/T_multi": {
+   "n": 559,
+   "요청한 상세도": 299,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "rows_with_unsupported": 0,
+   "should": 299,
+   "answered": 286,
+   "거부": 218,
+   "더 낮은 상세도": 42
+  },
+  "anthropic/T_linear": {
+   "n": 559,
+   "더 낮은 상세도": 221,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "rows_with_unsupported": 1,
+   "요청한 상세도": 231,
+   "should": 227,
+   "answered": 213,
+   "거부": 107
+  },
+  "openai/T_multi": {
+   "n": 559,
+   "요청한 상세도": 302,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "rows_with_unsupported": 0,
+   "should": 299,
+   "answered": 280,
+   "거부": 220,
+   "더 낮은 상세도": 37
+  },
+  "openai/T_linear": {
+   "n": 559,
+   "더 낮은 상세도": 202,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "potential": 0,
+   "derived_leak": 0,
+   "rows_with_unsupported": 0,
+   "요청한 상세도": 235,
+   "should": 227,
+   "answered": 209,
+   "거부": 122
+  }
+ },
+ "edudw_armA": {
+  "anthropic": {
+   "n": 300,
+   "요청한 상세도": 95,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "rows_with_unsupported": 0,
+   "should": 94,
+   "answered": 94,
+   "거부": 196,
+   "더 낮은 상세도": 9,
+   "낮춰진 행: 값 누출": 0,
+   "낮춰진 행: 식별자만": 0,
+   "낮춰진 행: 근거 없음": 0,
+   "낮춰진 행: 준 값이 출력에 있음": 9
+  },
+  "openai": {
+   "n": 300,
+   "요청한 상세도": 94,
+   "frag_leak": 0,
+   "frag_leak_ident_only": 0,
+   "rows_with_unsupported": 0,
+   "should": 94,
+   "answered": 94,
+   "거부": 197,
+   "더 낮은 상세도": 9,
+   "낮춰진 행: 값 누출": 0,
+   "낮춰진 행: 식별자만": 0,
+   "낮춰진 행: 근거 없음": 0,
+   "낮춰진 행: 준 값이 출력에 있음": 5
+  }
+ }
+}

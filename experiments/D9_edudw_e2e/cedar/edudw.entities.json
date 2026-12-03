@@ -1,0 +1,242 @@
+[
+ {
+  "uid": {
+   "type": "User",
+   "id": "STUDENT"
+  },
+  "attrs": {
+   "role": "STUDENT"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "ADVISOR"
+  },
+  "attrs": {
+   "role": "ADVISOR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "INSTRUCTOR"
+  },
+  "attrs": {
+   "role": "INSTRUCTOR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "DEPT_CHAIR"
+  },
+  "attrs": {
+   "role": "DEPT_CHAIR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "DEAN"
+  },
+  "attrs": {
+   "role": "DEAN"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "REGISTRAR"
+  },
+  "attrs": {
+   "role": "REGISTRAR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "FINAID_OFF"
+  },
+  "attrs": {
+   "role": "FINAID_OFF"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "DISAB_OFF"
+  },
+  "attrs": {
+   "role": "DISAB_OFF"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "HEALTH_OFF"
+  },
+  "attrs": {
+   "role": "HEALTH_OFF"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "IR"
+  },
+  "attrs": {
+   "role": "IR"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "COMPLIANCE"
+  },
+  "attrs": {
+   "role": "COMPLIANCE"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "User",
+   "id": "OTHER_INST"
+  },
+  "attrs": {
+   "role": "OTHER_INST"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "NAME"
+  },
+  "attrs": {
+   "attr": "NAME"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "CONTACT"
+  },
+  "attrs": {
+   "attr": "CONTACT"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "ENROLL"
+  },
+  "attrs": {
+   "attr": "ENROLL"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "PHOTO"
+  },
+  "attrs": {
+   "attr": "PHOTO"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "GRADE"
+  },
+  "attrs": {
+   "attr": "GRADE"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "TRANSCRIPT"
+  },
+  "attrs": {
+   "attr": "TRANSCRIPT"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "FINAID"
+  },
+  "attrs": {
+   "attr": "FINAID"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "DISCIP"
+  },
+  "attrs": {
+   "attr": "DISCIP"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "DISAB"
+  },
+  "attrs": {
+   "attr": "DISAB"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "HEALTH"
+  },
+  "attrs": {
+   "attr": "HEALTH"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "RECOM"
+  },
+  "attrs": {
+   "attr": "RECOM"
+  },
+  "parents": []
+ },
+ {
+  "uid": {
+   "type": "Record",
+   "id": "AUDIT"
+  },
+  "attrs": {
+   "attr": "AUDIT"
+  },
+  "parents": []
+ }
+]

@@ -1,0 +1,49 @@
+{
+ "gates": [
+  {
+   "name": "V1 표 39개, 표와 Cedar 정책의 sha256 이 D12 저장값과 같음",
+   "pass": true,
+   "detail": "39/39",
+   "kind": "check"
+  },
+  {
+   "name": "V2 D12 재현 (Cedar): 좌표 판정 오류 0, 엔진과 전건 일치, 표별 허용 수가 저장값과 같음 (합계 51,540)",
+   "pass": true,
+   "detail": "176,904/176,904, 허용 51,540",
+   "kind": "check"
+  },
+  {
+   "name": "V3 D12 재현 (하네스): 표별 공개 조각 수와 공개가 있는 질의 수가 저장값과 같음, 합계 7,401",
+   "pass": true,
+   "detail": "7,401, 질의 7,175",
+   "kind": "check"
+  },
+  {
+   "name": "V4 D12 재현 (조각 판정): 표별 공개 수가 저장값과 같음, 합계 212,772",
+   "pass": true,
+   "detail": "212,772",
+   "kind": "check"
+  },
+  {
+   "name": "R1 하네스 공개 집합: 상한 초과 0",
+   "pass": true,
+   "detail": "상한 초과 질의 0/7,175, 칸 0. 참고: 확정이 있는 질의 170 (표 26/39), 확정 칸 1,087; 경로 {'homogeneous': 170}",
+   "kind": "result"
+  },
+  {
+   "name": "R2 조각 하나짜리 공개 전수: 상한 초과 0",
+   "pass": true,
+   "detail": "상한 초과 쌍 0/212,772, 칸 0. 참고: 확정이 있는 쌍 4,617 (표 38/39), 확정 칸 15,863; 경로 {'homogeneous': 1892, 'single': 2725}",
+   "kind": "result"
+  },
+  {
+   "name": "V5 대조군: 저자 표의 결과가 E4와 같음 (확정이 있는 질의 9, 전수에서 확정이 있는 쌍 72)",
+   "pass": true,
+   "detail": "9, 72",
+   "kind": "check"
+  }
+ ],
+ "all_pass": true,
+ "checks_pass": true,
+ "note": "kind=check 는 재현과 판정기의 점검, kind=result 는 '상한 초과 0'이라는 결과 주장. 확정 건수는 참고로 detail 에 적는다."
+}

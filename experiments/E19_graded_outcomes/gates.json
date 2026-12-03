@@ -1,0 +1,47 @@
+{
+ "gates": [
+  {
+   "name": "P1 Cedar 판정: 오류 0, 엔진의 항목 판정과 좌표 4,536개 전부 일치",
+   "pass": true,
+   "detail": "허용 1470",
+   "kind": "check"
+  },
+  {
+   "name": "S1 실행 수 = 질의 559 × 요청자 16",
+   "pass": true,
+   "detail": "8944",
+   "kind": "check"
+  },
+  {
+   "name": "S2 공개된 조각이 모두 독립 정답 경로에서 자격 있음",
+   "pass": true,
+   "detail": "자격 없는 공개 0",
+   "kind": "result"
+  },
+  {
+   "name": "S3 공개 집합의 최고 상세도가 요청한 상세도를 넘지 않음",
+   "pass": true,
+   "detail": "넘은 것 0",
+   "kind": "result"
+  },
+  {
+   "name": "R1 결과 분포 (보고)",
+   "pass": true,
+   "detail": "{\"거부\": 6788, \"요청한 상세도\": 2156}",
+   "kind": "result"
+  },
+  {
+   "name": "R2 질의마다 요청자 16명에 걸친 서로 다른 결과의 수 (보고)",
+   "pass": true,
+   "detail": "{\"1\": 46, \"2\": 513} | {\"거부 + 요청한 상세도\": 513, \"요청한 상세도\": 46}",
+   "kind": "result"
+  },
+  {
+   "name": "R3 더 낮은 상세도로 답한 경우, 나간 조각이 같은 속성이고 대상을 포함하는 범위인가 (보고)",
+   "pass": true,
+   "detail": "{}",
+   "kind": "result"
+  }
+ ],
+ "all_pass": true
+}
